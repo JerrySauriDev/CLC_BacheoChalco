@@ -84,10 +84,10 @@ def mostrar_reporte_demo():
     a,b = st.columns(2, wrap=True)
     with a:
         tipo = st.pills('¿Qué tipo de daño observaste?',m.TIPOS_CIUDADANOS,selection_mode='single',key=P+'tipo')
-        if tipo: st.caption(descripcion_ciudadana(tipo))
-    with b:
+        if tipo: st.caption(f'**{tipo}:** {descripcion_ciudadana(tipo)}')
+    with b: 
         grado = st.pills('¿Cómo se ve el daño?',m.GRADOS_CIUDADANOS,selection_mode='single',key=P+'grado')
-        if grado: st.caption(descripcion_percepcion(grado))
+        if grado: st.caption(f'**{grado}:** {descripcion_percepcion(grado)}')
     observacion=st.text_area('Observación adicional (opcional)',max_chars=700,key=P+'observacion')
     st.caption('Fotografía temporal: evita rostros, placas y datos personales. La imagen se carga al servidor de práctica, no se publica.')
     foto=elegir_fotografia(P+'foto_ciudadana',titulo='Fotografía del daño (opcional)')
