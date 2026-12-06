@@ -1,0 +1,18 @@
+[theme]
+primaryColor = "#862536"
+font = "sans serif"
+baseFontSize = 15
+baseRadius = "0.6rem"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#862536"
+backgroundColor = "#F7F7F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#242429"
+
+[theme.dark]
+primaryColor = "#A94D61"
+backgroundColor = "#19171B"
+secondaryBackgroundColor = "#262329"
+textColor = "#F4EEF1"

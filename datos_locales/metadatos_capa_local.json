@@ -1,0 +1,10 @@
+{
+  "capa": "red_vial_chalco",
+  "total_registros": 13600,
+  "vialidades_con_nombre": 10408,
+  "sin_nombre": 3192,
+  "geometrias_omitidas": 0,
+  "archivo_generado": "C:\\Users\\gejxi\\Desktop\\CLC_BacheoChalco\\datos_locales\\vialidades_chalco.geojson",
+  "segmentos_con_nombre": 10408,
+  "recorte_municipal_con_poligono": true
+}

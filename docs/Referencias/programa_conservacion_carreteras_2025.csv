@@ -1,0 +1,677 @@
+periodo,entidad,programa,subprograma,tramo,km_inicial,km_final,meta,monto_contrato,avance_fisico_porcentaje,avance_fisico_unidad,avance_financiero_porcentaje
+Enero-julio 2025,Aguascalientes,CP,FCA,Aguascalientes - Lim. Edos. Ags./Zac.,8.3,10.5,2.2,5268062.92,100.0,2.2,20.0
+Enero-julio 2025,Aguascalientes,CP,FCA,Rincon de Romos - Cosio (Cpo. B),46,51,5,11893746.61,54.21,2.7105,32.8
+Enero-julio 2025,Aguascalientes,CP,FCA,Rincon de Romos - Cienega Grande,0,3.9,3.9,11980382.39,53.49,2.08611,31.8
+Enero-julio 2025,Aguascalientes,PCO,PCO,Ags. - Lim. Edos. Ags./Zac.,49,50,1,2116754.72,0.0,0.0,0.0
+Enero-julio 2025,Aguascalientes,PCO,PCO,Ribier - Lim. Edos. Ags/Zac,0.48,1.48,1,2510488.44,0.0,0.0,0.0
+Enero-julio 2025,Aguascalientes,CRU,CRT,Conservacion Rutinaria de Tramos 1,sin dato,sin dato,250,6887548.29,24.88,62.2,6.72
+Enero-julio 2025,Aguascalientes,CRU,CRT,Conservacion Rutinaria de Tramos 2,sin dato,sin dato,231.05,10200514.46,29.95,69.199475,3.1
+Enero-julio 2025,Aguascalientes,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,273,4606342.44,8.42,22.9866,0.0
+Enero-julio 2025,Aguascalientes,SEV/BP,SEV,Señalamiento Vertical,sin dato,sin dato,226,1221615.93,0.0,0.0,0.0
+Enero-julio 2025,Aguascalientes,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,75,1206667.7,0.0,0.0,0.0
+Enero-julio 2025,Baja California,RCP,RCP,Punta Prieta - Bahia de los Angeles (Agua Amarga),45,sin dato,1,29656117.66,44.0,,40.06
+Enero-julio 2025,Baja California,FIN,FIN,Agua Amarga (2023-02-CB-A-016-W-00-2023) finiquito (of. 1066 DT),sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Baja California,CP,FCA,Tecate - El Sauzal (Cpo. A),94,101.3,7.3,17786172.29,91.53,6.68169,32.96
+Enero-julio 2025,Baja California,CP,FCA,Tecate - El Sauzal (Cpo. B),94,101.5,7.5,18144038.79,9.0,0.675,22.56
+Enero-julio 2025,Baja California,CP,FCA,Mexicali - San Felipe (Cpo. A),0,3.5,3.5,13446316.49,92.55,3.23925,92.45
+Enero-julio 2025,Baja California,CP,FCA,Mexicali - San Felipe (Cpo. B),0,5,5,18516699.06,72.7,3.635,28.27
+Enero-julio 2025,Baja California,CP,BMIC,Ensenada - El Chinero,82,89,7,16159786.63,100.0,7.0,68.92
+Enero-julio 2025,Baja California,CP,MAG,Jaramillo - Lazaro Cardenas (Cpo. A),193.4,196,2.6,2836362.27,5.89,0.15314,21.15
+Enero-julio 2025,Baja California,PCO,PCO,Cañon Buenavista - Santo Tomas,47,48,1,1840319.24,24.84,0.2484,0.0
+Enero-julio 2025,Baja California,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,312.29,10773222.33,15.5,48.40495,4.49
+Enero-julio 2025,Baja California,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,216.052,7408919.79,52.01,112.3686452,30.83
+Enero-julio 2025,Baja California,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,262.24,9254510.87,27.88,73.112512,11.06
+Enero-julio 2025,Baja California,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,258,9493926.48,16.0,41.28,2.12
+Enero-julio 2025,Baja California,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,258.56,9510493.52,32.05,82.86848,4.09
+Enero-julio 2025,Baja California,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,201.76,7907262.84,19.99,40.331824,8.84
+Enero-julio 2025,Baja California,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,204.54,7639938.78,13.43,27.469722,7.31
+Enero-julio 2025,Baja California,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,200.96,7849938.28,23.0,46.2208,7.94
+Enero-julio 2025,Baja California,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Baja California,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,626.55,9456478.02,30.11,188.654205,0.0
+Enero-julio 2025,Baja California,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,529.73,8005070.6,0.0,0.0,0.0
+Enero-julio 2025,Baja California,SEV/BP,SEV,Señalamiento Vertical/ Barrera de Proteccion,sin dato,sin dato,678,5003148.89,0.0,0.0,0.0
+Enero-julio 2025,Baja California,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,170,2684628.33,24.49,41.633,0.0
+Enero-julio 2025,Baja California,EMER,EMER,"Obras de Emergencias por el Ciclon Tropical ""Kay"" en 2022 (Reconstruccion )",sin dato,sin dato,sin dato,,0.0,0.0,0.0
+Enero-julio 2025,Baja California,EMER,EMER,"Obras de Emergencias por el Ciclon Tropical ""Kay"" en 2022 (supervision )",sin dato,sin dato,sin dato,,0.0,0.0,0.0
+Enero-julio 2025,Baja California,EMER,EMER,"Obras de Emergencias por el Ciclon Tropical ""Kay"" en 2022 (Estudios y Proyectos )",sin dato,sin dato,sin dato,3782659.86,34.62,0.0,0.0
+Enero-julio 2025,Baja California,EMER,EMER,"Obras de Emergencias por el Ciclon Tropical ""Hilary"" en 2023 (Reconstruccion )",sin dato,sin dato,sin dato,49067018.19,0.0,0.0,0.0
+Enero-julio 2025,Baja California,EMER,EMER,"Obras de Emergencias por el Ciclon Tropical ""Hilary"" en 2023 (Reconstruccion )",sin dato,sin dato,sin dato,,0.0,0.0,0.0
+Enero-julio 2025,Baja California,EMER,EMER,"Obras de Emergencias por el Ciclon Tropical ""Hilary"" en 2023 (supervision )",sin dato,sin dato,sin dato,,0.0,0.0,0.0
+Enero-julio 2025,Baja California,EMER,EMER,"Obras de Emergencias por el Ciclon Tropical ""Hilary"" en 2023 (Estudios y Proyectos )",sin dato,sin dato,sin dato,6779532.56,34.62,0.0,0.0
+Enero-julio 2025,Baja California Sur,CP,FCA,La Paz - Cd. Insurgentes (Cpo. A),73,81,8,21970333.53,99.0,7.92,99.0
+Enero-julio 2025,Baja California Sur,CP,FCA,Loreto - Santa Rosalia,189,193,4,10600000.0,100.0,4.0,100.0
+Enero-julio 2025,Baja California Sur,CP,FCA,Loreto - Santa Rosalia,68,69.3,1.3,3491006.41,100.0,1.3,100.0
+Enero-julio 2025,Baja California Sur,CP,FCA,San Pedro - Todos Santos - Cabo San Lucas (Cpo. A),6.5,13,6.5,23890173.31,99.0,6.435,99.0
+Enero-julio 2025,Baja California Sur,CP,BCA,Cabo San Lucas - La Paz (Cpo. A),1.8,5,3.2,10842209.09,100.0,3.2,100.0
+Enero-julio 2025,Baja California Sur,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,243.816,8637416.99,40.36,98.4041376,40.36
+Enero-julio 2025,Baja California Sur,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,239.64,8642480.3,37.0,88.6668,37.0
+Enero-julio 2025,Baja California Sur,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,224.18,7861613.43,34.5,77.3421,34.5
+Enero-julio 2025,Baja California Sur,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,219.1,7660754.92,32.0,70.112,32.0
+Enero-julio 2025,Baja California Sur,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,211.7,7384588.19,51.7,109.4489,51.7
+Enero-julio 2025,Baja California Sur,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,274.2,9978597.4,46.0,126.132,46.0
+Enero-julio 2025,Baja California Sur,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Baja California Sur,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,910.2,13615255.56,44.0,400.488,44.0
+Enero-julio 2025,Baja California Sur,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,712,3575746.17,22.0,156.64,22.0
+Enero-julio 2025,Baja California Sur,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,165,2721681.98,32.0,52.8,32.0
+Enero-julio 2025,Baja California Sur,EMER,EMER,Emergencias,sin dato,sin dato,sin dato,14681615.24,0.0,0.0,0.0
+Enero-julio 2025,Baja California Sur,EMER,EMER,Emergencias,sin dato,sin dato,sin dato,40984315.12,0.0,0.0,0.0
+Enero-julio 2025,Baja California Sur,EMER,EMER,Emergencias,sin dato,sin dato,sin dato,44037512.75,0.0,0.0,0.0
+Enero-julio 2025,Baja California Sur,EMER,EMER,Emergencias,sin dato,sin dato,sin dato,1409717.43,0.0,0.0,0.0
+Enero-julio 2025,Campeche,CP,FCA,Lim. Edos. Tab./Cam. - Fco. Escarcega,205,210.5,5.5,25353509.38,98.0,5.39,61.8885379
+Enero-julio 2025,Campeche,CP,FCA,Lim. Edos. Tab./Cam. - Fco. Escarcega,216.5,220,3.5,16963741.45,98.87,3.46045,86.9294526
+Enero-julio 2025,Campeche,CP,MAG,Haltunchen- Campeche,160,169.5,9.5,6602090.758,100.0,9.5,92.01030541
+Enero-julio 2025,Campeche,CP,MAG,Haltunchen- Campeche,183,186,3,2143747.42,100.0,3.0,88.56758134
+Enero-julio 2025,Campeche,PCO,PCO,Universidad Autonoma del Carmen - T.C. (Libramiento de Campeche),sin dato,sin dato,1,503508.09,1.0,,0.0
+Enero-julio 2025,Campeche,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,186.079,5085923.87,2.43,4.5217197,0.0
+Enero-julio 2025,Campeche,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,152.5,4749516.458,27.0,41.175,4.715399386
+Enero-julio 2025,Campeche,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,141.1,4468973.034,24.0,33.864,0.0
+Enero-julio 2025,Campeche,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,136.36,4408184.544,15.0,20.454,0.0
+Enero-julio 2025,Campeche,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,199.1,3941574.684,1.5,2.9865,0.0
+Enero-julio 2025,Campeche,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,169.28,4202806.811,31.82,53.864896,0.0
+Enero-julio 2025,Campeche,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,170.85,4165877.573,23.7,40.49145,0.0
+Enero-julio 2025,Campeche,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,53.99548573
+Enero-julio 2025,Campeche,AFG,AFG,Isla Aguada - Champoton,78.8,79.2,1,14488632.0,100.0,1.0,76.27554499
+Enero-julio 2025,Campeche,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,728,9194637.69,0.0,0.0,0.0
+Enero-julio 2025,Campeche,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,957,2692775.49,,0.0,0.0
+Enero-julio 2025,Campeche,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,90,1366217.21,16.0,14.4,0.0
+Enero-julio 2025,Campeche,APP,APP,APP Campeche - Merida,sin dato,sin dato,413.45,,,,
+Enero-julio 2025,Coahuila,CP,FCA,Monclova - Piedras Negras,178,182.5,4.5,9626689.02,0.0,0.0,20.0
+Enero-julio 2025,Coahuila,CP,FCA,Monclova - Piedras Negras (Cpo. B),74.6,78,3.4,6801185.2,100.0,3.4,93.12
+Enero-julio 2025,Coahuila,CP,FCA,Monclova - Piedras Negras (Cpo. B),69.14,72.74,3.6,7201666.76,99.77,3.59172,20.0
+Enero-julio 2025,Coahuila,CP,FCA,Monclova - Piedras Negras (Cpo. B),96.5,104,7.5,16044481.7,96.06,7.2045,70.81
+Enero-julio 2025,Coahuila,CP,FCA,Torreon - San Pedro de las Colonias (Cpo. B),42.2,48.2,6,16493508.72,100.0,6.0,92.6
+Enero-julio 2025,Coahuila,CP,MAG,Ojo Caliente - Santa Cruz,1,26,25,22883139.49,22.23,5.5575,29.71
+Enero-julio 2025,Coahuila,CP,MAG,Lim. Edos. Nuevo Leon/Coahuila - Castaños,145.9,155.9,10,9152615.08,0.0,0.0,20.0
+Enero-julio 2025,Coahuila,PCO,PCO,Monclova - Piedras Negras,87.7,89.7,2,1864015.07,0.0,0.0,0.0
+Enero-julio 2025,Coahuila,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,395.06,14643028.64,25.2,99.55512,5.86
+Enero-julio 2025,Coahuila,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,352.08,12138729.31,16.85,59.32548,6.17
+Enero-julio 2025,Coahuila,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,347.23,11499359.2,15.22,52.848406,6.7
+Enero-julio 2025,Coahuila,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,429.48,14868135.02,24.53,105.351444,10.48
+Enero-julio 2025,Coahuila,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,408.62,13788409.89,30.79,125.814098,10.87
+Enero-julio 2025,Coahuila,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Coahuila,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,534.6,7193631.41,5.95,31.8087,0.0
+Enero-julio 2025,Coahuila,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,696.4,9075544.47,14.17,98.67988,0.0
+Enero-julio 2025,Coahuila,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1149,4436649.08,1.72,19.7628,0.0
+Enero-julio 2025,Coahuila,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,235,3459918.23,14.37,33.7695,0.0
+Enero-julio 2025,Colima,CP,BCA,Lim. Edos. Mic./Col. - Ent. a Poblado Tecoman,237,238.5,1.5,6388754.64,100.0,1.5,97.47
+Enero-julio 2025,Colima,CP,BCA,Lim. Edos. Jal./Col. - T. Libramiento de Colima,205.4,206.9,1.5,3608749.5,100.0,1.5,100.0
+Enero-julio 2025,Colima,CP,RES,Colima - Lim. Edos. Col/Jal (Cuerpo B),3.6,5,1.4,1532030.27,100.0,1.4,100.0
+Enero-julio 2025,Colima,CP,RES,Lim. Edos. Mich./Col. - Cof. Morelos,242,251.5,9.5,8604364.87,100.0,9.5,91.04
+Enero-julio 2025,Colima,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,367.263,13537128.23,19.0,69.77997,0.0
+Enero-julio 2025,Colima,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Colima,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,268,3090628.89,50.0,134.0,0.0
+Enero-julio 2025,Colima,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,128,889797.62,50.0,,0.0
+Enero-julio 2025,Colima,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,75,1050374.2,0.0,0.0,0.0
+Enero-julio 2025,Chiapas,RCP,RCP,Tuxtla Gutierrez - Chiapa de Corzo (Santo Domingo),13.8,sin dato,1,9050341.04,64.5,0.645,53.2
+Enero-julio 2025,Chiapas,RCP,RCP,Ixhuatan-Tapilula (El Salvador),130.5,sin dato,1,18578131.33,10.0,0.1,5.0
+Enero-julio 2025,Chiapas,CP,BCA,Comitan - Cd. Cuauhtemoc,181,186,5,11606320.99,100.0,5.0,97.67
+Enero-julio 2025,Chiapas,CP,BCA,Escopetazo - San Cristobal,48,55,7,16222866.71,82.73,5.7911,58.88
+Enero-julio 2025,Chiapas,CP,BCA,Motozintla - Comalapa - El Jocote,108,111.3,3.3,8413791.209,100.0,3.3,92.48
+Enero-julio 2025,Chiapas,CP,BCA,Huixtla - Motozintla,27,32,5,11572744.65,100.0,5.0,100.0
+Enero-julio 2025,Chiapas,CP,BCA,Lim. Edos. Oax./Cha. - Arriaga,31,38,7,16811509.55,75.25,5.2675,20.0
+Enero-julio 2025,Chiapas,CP,MAG,San Cristobal - Teopisca,87.9,96.9,9,7762390.56,100.0,9.0,82.56
+Enero-julio 2025,Chiapas,CP,MAG,Ocozocoautla - Tuxtla Gutierrez,127.9,131,3.1,2900000.0,100.0,3.1,97.32
+Enero-julio 2025,Chiapas,CP,MAG,Ocozocoautla - Tuxtla Gutierrez (Cpo. A y B),131,139,16,14075643.16,92.99,14.8784,77.89
+Enero-julio 2025,Chiapas,FIN,FIN,Conservacion Periodica de Tramos (2022),sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Chiapas,PCO,PCO,Comitan - Cd. Cuauhtemoc,174.2,177.3,1,1559648.11,0.0,0.0,0.0
+Enero-julio 2025,Chiapas,FIN,FIN,Puntos de Conflicto (2023-07-CB-A-517-W-00-2023) finiquito,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,201.9,7133213.73,24.43,49.32417,8.42
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,191,6751248.58,31.06,59.3246,12.53
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,163.709,5848739.06,29.36,48.0649624,14.33
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,168.816,5934569.91,29.01,48.9735216,16.27
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,153.1,5334013.33,32.67,50.01777,15.23
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,131.72,4633679.8,33.57,44.218404,14.01
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,153.3,5332371.33,32.64,50.03712,14.76
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,153.69,5334428.39,31.59,48.550671,13.89
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,156,5523427.86,34.54,53.8824,16.12
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,146.3,5187674.52,37.3,54.5699,17.57
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,151.24,5436456.07,30.63,46.324812,11.23
+Enero-julio 2025,Chiapas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,150,5365669.16,31.25,46.875,11.53
+Enero-julio 2025,Chiapas,FIN,FIN,Conservacion Rutinaria de Tramos (finiquito of 1204),sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Chiapas,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Chiapas,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,677.1,10184665.03,0.0,0.0,0.0
+Enero-julio 2025,Chiapas,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,593.9,8072552.43,0.0,0.0,0.0
+Enero-julio 2025,Chiapas,SEV/BP,SEV,Señalamiento Vertical/Barrera de Protecion,sin dato,sin dato,1284,5142482.99,0.0,0.0,0.0
+Enero-julio 2025,Chiapas,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,165,2345959.71,16.98,28.017,0.0
+Enero-julio 2025,Chiapas,APP,APP,APP Arriaga - Tapachula,sin dato,sin dato,486.93,,0.0,0.0,0.0
+Enero-julio 2025,Chiapas,EMER,EMER,Lim de Edos. Tab/Chis - Pichucalco,61.55,76,7,5990201.4,27.34,1.9138,0.0
+Enero-julio 2025,Chiapas,EMER,EMER,Ramal a Estacion Suspiro (lluvia severa 2022),0,3.5,3.5,4027946.6,50.89,1.78115,0.0
+Enero-julio 2025,Chiapas,EMER,EMER,Pichucalco - Ent. Escopetazo (lluvia severa 2022),86.8,100.6,7,7911547.37,32.68,2.2876,0.0
+Enero-julio 2025,Chiapas,EMER,EMER,Lluvias severas en febrero de 2023 (muros),4,4,4,4231356.57,33.07,1.3228,0.0
+Enero-julio 2025,Chiapas,EMER,EMER,Lluvias severas en febrero de 2023 (muros),sin dato,sin dato,sin dato,4516573.22,42.21,0.0,0.0
+Enero-julio 2025,Chiapas,EMER,EMER,"Pichucalco - Ent. Escpetazo ( Lluvias severas en febrero de 2023, muro)",sin dato,116.5,1,13374014.15,26.42,0.2642,0.0
+Enero-julio 2025,Chiapas,EMER,EMER,"Pichucalco - Ent. Escpetazo ( Lluvias severas en febrero de 2023, muro)",sin dato,121.1,1,6069370.41,25.01,0.2501,0.0
+Enero-julio 2025,Chihuahua,CP,FCA,Delicias - Chihuahua (Cpo. A),187,194,7,19674274.83,57.3,4.011,35.86
+Enero-julio 2025,Chihuahua,CP,FCA,Delicias - Chihuahua (Cpo. B),155.5,164,8.5,21314713.61,7.6,0.646,20.0
+Enero-julio 2025,Chihuahua,CP,FCA,Altavista - Saucillo,73,76.4,3.4,10676125.21,100.0,3.4,100.0
+Enero-julio 2025,Chihuahua,CP,RES,Lim. Edos. Dgo./Chi. - Jimenez,155,174,19,15217099.8,88.79,16.8701,57.41
+Enero-julio 2025,Chihuahua,CP,MAG,Paso por Delicias - Meoqui (Cpo. A),142.2,146.8,4.6,4370000.0,0.0,0.0,20.0
+Enero-julio 2025,Chihuahua,CP,MAG,Chihuahua - El Sueco (Cpo A),80,100,20,14689055.2,97.0,19.4,25.63
+Enero-julio 2025,Chihuahua,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,305,11421423.06,41.34,126.087,18.43
+Enero-julio 2025,Chihuahua,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,330,12112375.39,33.61,110.913,17.22
+Enero-julio 2025,Chihuahua,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,303.12,11297788.58,27.02,81.903024,1.13
+Enero-julio 2025,Chihuahua,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.02,10578144.89,51.7,155.11034,34.37
+Enero-julio 2025,Chihuahua,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,344.6,12080943.34,33.88,116.75048,14.38
+Enero-julio 2025,Chihuahua,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,376.9,13478023.27,38.16,143.82504,12.56
+Enero-julio 2025,Chihuahua,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,303.23,10948348.13,28.5,86.42055,5.43
+Enero-julio 2025,Chihuahua,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,364.37,13429615.65,16.32,59.465184,3.31
+Enero-julio 2025,Chihuahua,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Chihuahua,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,589.26,12485310.7,2.5,14.7315,0.0
+Enero-julio 2025,Chihuahua,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,561.4,6380209.84,5.5,30.877,0.0
+Enero-julio 2025,Chihuahua,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,484.34,6444912.67,20.5,99.2897,0.0
+Enero-julio 2025,Chihuahua,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1496,5871362.12,52.13,779.8648,0.0
+Enero-julio 2025,Chihuahua,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,275,4262912.3,12.53,34.4575,0.0
+Enero-julio 2025,Durango ,RCP,RCP,J. Guadalupe Aguilera - La Zarca (Molino de Cilindros),142.5,sin dato,1,34115889.69,59.0,0.59,63.0
+Enero-julio 2025,Durango ,CP,FCA,Cuencame - Torreon (Cpo. A),211,218,7,13970530.37,100.0,7.0,100.0
+Enero-julio 2025,Durango ,CP,FCA,Gomez Palacio - Bermejillo (Cpo. B),26,30.8,4.8,13150470.11,100.0,4.8,100.0
+Enero-julio 2025,Durango ,CP,FCA,Durango - Lim Edos. Dgo./Chih.,39,45,6,22471920.9,100.0,6.0,85.43
+Enero-julio 2025,Durango ,CP,FCA,Gomez Palacio - Bermejillo (Cpo. A),20,26.5,6.5,17292668.23,100.0,6.5,57.08
+Enero-julio 2025,Durango ,CP,MAG,Lim. De Edos Zac/Dgo - Cuencame,150,157,7,7825172.544,50.65,3.5455,59.31
+Enero-julio 2025,Durango ,CP,MAG,Libr. Sur de Durango,9,15,6,7600639.812,12.3,0.738,20.0
+Enero-julio 2025,Durango ,PCO,PCO,Durango - Mazatlan,28,30,1,5065582.75,0.0,0.0,0.0
+Enero-julio 2025,Durango ,PCO,PCO,Durango - Mezquital,27,30,1,6327389.14,9.78,0.0978,0.0
+Enero-julio 2025,Durango ,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.85,10229611.5,8.11,24.398935,4.099266526
+Enero-julio 2025,Durango ,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.655,10121251.27,23.21,69.7820255,19.2503303
+Enero-julio 2025,Durango ,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,297.077,9903930.31,24.5,72.783865,8.393491008
+Enero-julio 2025,Durango ,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.1,10493762.04,18.29,54.88829,4.241152966
+Enero-julio 2025,Durango ,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.5,10176822.66,15.49,46.54745,1.908286569
+Enero-julio 2025,Durango ,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,299.237,10091747.32,21.96,65.7124452,2.986118166
+Enero-julio 2025,Durango ,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.4,10446903.18,20.66,62.06264,11.86055081
+Enero-julio 2025,Durango ,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Durango ,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,685,8767389.04,0.0,0.0,0.0
+Enero-julio 2025,Durango ,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,656,8607425.04,0.0,0.0,0.0
+Enero-julio 2025,Durango ,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1058,5188275.17,0.0,0.0,0.0
+Enero-julio 2025,Durango ,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,235,3624661.7,19.39,,0.0
+Enero-julio 2025,Guanajuato,RCP,RCP,Silao - Leon -(Silao),152.1,sin dato,1,20758476.23,53.19,,53.19
+Enero-julio 2025,Guanajuato,CP,RPC,Acambaro-Salvatierra,66,70,4,7395885.35,93.3,3.732,93.3
+Enero-julio 2025,Guanajuato,CP,RES,Lim. Edos. Mic./Gto. - Acambaro,11.3,22.5,11.2,10503397.85,47.66,5.33792,47.66
+Enero-julio 2025,Guanajuato,CP,RES,Dolores Hidalgo - San Felipe,89,113,24,19892930.78,67.99,16.3176,67.99
+Enero-julio 2025,Guanajuato,CP,BCA,Lim. Edos. Qro./Gto. - Celaya (Cpo. A),47,48.6,1.6,6051905.1,97.58,1.56128,97.58
+Enero-julio 2025,Guanajuato,CP,MAG,Marfil - Santa Teresa,5.8,11.8,6,7217863.36,29.53,1.7718,29.53
+Enero-julio 2025,Guanajuato,PCO,PCO,Lim. Edos. Qro./Gto. - Celaya,14.5,15.5,1,3286277.57,0.0,,0.0
+Enero-julio 2025,Guanajuato,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,381.469,13659545.62,32.16,122.6804304,32.16
+Enero-julio 2025,Guanajuato,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,286.813,10300345.2,15.98,45.8327174,15.98
+Enero-julio 2025,Guanajuato,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,346.976,12335513.03,41.01,142.2948576,41.01
+Enero-julio 2025,Guanajuato,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Guanajuato,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,632,8574017.88,0.0,0.0,0.0
+Enero-julio 2025,Guanajuato,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,495.3,2238516.99,39.83,197.27799,0.0
+Enero-julio 2025,Guanajuato,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,170,,0.0,0.0,0.0
+Enero-julio 2025,Guanajuato,APP,APP,APP Queretaro - San Luis Potosi,sin dato,sin dato,324.82,,,,
+Enero-julio 2025,Guerrero,RCP,RCP,Acapulco - Zihuatanejo (Juluchuca de Erasmo Morales),195.888,sin dato,1,41672306.98,60.0,,70.0
+Enero-julio 2025,Guerrero,RCP,EMER,"Chilpancingo - Acapulco, en el km., puente ""Ing. Alfredo Mendizabal""",114.49,sin dato,1,66933700.87,5.0,,9.76
+Enero-julio 2025,Guerrero,RCP,EMER,"Chilpancingo - Acapulco, tramo Tierra Colorada - Cruz Grande, puente ""Omitlan""",5.9,sin dato,1,145079028.8,27.4,,42.83
+Enero-julio 2025,Guerrero,RCP,EMER,"Iguala - Chilpancingo, puente ""La Olla reparado""",187.18,sin dato,1,35234556.1,29.6,,44.67
+Enero-julio 2025,Guerrero,RCP,EMER,"Chilpancingo - Acatlan de Osorio, puente ""Tlapaneco I""",169,sin dato,1,36569394.1,54.02,,65.02
+Enero-julio 2025,Guerrero,RCP,EMER,"Chilpancingo - Acapulco, obra de drenaje colapsada del puente ""Acahuizotla""",30.9,sin dato,1,38894108.96,45.0,,57.5
+Enero-julio 2025,Guerrero,CP,FCA,Iguala - Cd. Altamirano,49,53,4,11757142.86,0.0,0.0,20.0
+Enero-julio 2025,Guerrero,CP,FCA,Tierra Colorada - Cruz Grande,91,95,4,11757142.86,0.0,0.0,20.0
+Enero-julio 2025,Guerrero,CP,FCA,Tecpan de Galeana - Petatlan,152.5,156.5,4,10155773.87,97.87,3.9148,100.0
+Enero-julio 2025,Guerrero,CP,FCA,Lim. Edos. Mor./Gro. - Iguala,80,82,2,5967895.08,100.0,2.0,100.0
+Enero-julio 2025,Guerrero,CP,BCA,Iguala - Cd. Altamirano,7.8,10,2.2,4904388.893,99.0,2.178,0.0
+Enero-julio 2025,Guerrero,CP,BCA,Chilpancingo - Acapulco,60,63.2,3.2,7167126.133,98.0,3.136,0.0
+Enero-julio 2025,Guerrero,CP,REC,Cd. Altamirano - Zihuatanejo,17,22,5,14760591.04,100.0,5.0,100.0
+Enero-julio 2025,Guerrero,CP,MAG,Pie de La Cuesta - Zihuatanejo,36,45,9,8550000.0,79.0,7.11,79.45
+Enero-julio 2025,Guerrero,CP,MAG,Pie de La Cuesta - Zihuatanejo,142,152,10,7736259.73,6.45,0.645,0.0
+Enero-julio 2025,Guerrero,RCT,EMER,Ramal Libramiento Norte de Acapulco,0,8.3,1,17036247.71,40.14,0.4014,53.45
+Enero-julio 2025,Guerrero,RCT,EMER,Ramal Libramiento Norte de Acapulco,8.3,21.1,1,17429781.04,58.74,0.5874,68.95
+Enero-julio 2025,Guerrero,RCT,EMER,Iguala - Chilpancingo,160,190,1,8963220.04,46.46,0.4646,58.72
+Enero-julio 2025,Guerrero,RCT,EMER,Iguala - Chilpancingo y Ramal Chilpancingo - Chichihualco - Carrizal,190,223,1,4671024.37,31.23,0.3123,46.03
+Enero-julio 2025,Guerrero,RCT,EMER,Chilpancingo - Acapulco,0,75,1,13883607.11,83.52,0.8352,89.6
+Enero-julio 2025,Guerrero,RCT,EMER,Chilpancingo - Acapulco,75,102,1,10919700.61,42.0,0.42,55.0
+Enero-julio 2025,Guerrero,RCT,EMER,Chilpancingo - Acapulco,102,116.5,1,11837483.24,65.0,0.65,74.17
+Enero-julio 2025,Guerrero,RCT,EMER,Las Cruces - Lim. Edos. Gro./Oax. y Ramal a Ometepec,16,80,1,4403475.48,53.0,0.53,64.17
+Enero-julio 2025,Guerrero,RCT,EMER,Chilpancingo - Tlapa - Lim. Gro./Pue.,24,126,1,10449914.89,85.92,0.8592,91.6
+Enero-julio 2025,Guerrero,RCT,EMER,Tierra Colorada - Cruz Grande,6,111,1,6301817.76,59.2,0.592,69.33
+Enero-julio 2025,Guerrero,RCT,EMER,"Lim. Edos. Mex./Gro.-""T"" Axixintla y Lim. Edos. Mro./Gro.-G. de Cacahuamilpa",113,115,1,5128680.53,41.4,0.414,54.5
+Enero-julio 2025,Guerrero,RCT,EMER,Pie de la Cuesta - Zihuatanejo,35,36,1,12939075.81,66.0,0.66,75.0
+Enero-julio 2025,Guerrero,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,351.3,11708729.54,31.6,111.0108,0.0
+Enero-julio 2025,Guerrero,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,326.89,10909914.61,31.3,102.31657,0.0
+Enero-julio 2025,Guerrero,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,354.66,12057166.22,31.86,112.994676,0.0
+Enero-julio 2025,Guerrero,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,374.2,12784339.0,32.87,122.99954,0.0
+Enero-julio 2025,Guerrero,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,333.89,11259015.24,30.2,100.83478,0.0
+Enero-julio 2025,Guerrero,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,303.2,9428408.4,15.2,46.0864,0.0
+Enero-julio 2025,Guerrero,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Guerrero,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,622.21,8356085.29,12.8,79.64288,0.0
+Enero-julio 2025,Guerrero,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,656.14,9356659.96,0.0,0.0,0.0
+Enero-julio 2025,Guerrero,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1001,4983505.7,0.0,0.0,0.0
+Enero-julio 2025,Guerrero,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,320,5096159.69,20.07,64.224,0.0
+Enero-julio 2025,Hidalgo,CP,FCA,T. Portezuelo - Lim. Edos. Hgo./Qro. (Cpo. B),67.7,71.5,3.8,9868300.96,99.0,3.762,20.0
+Enero-julio 2025,Hidalgo,CP,FCA,T. Tejocotal Lim. Edos. Hgo./Pue.,70,75,5,10631330.81,100.0,5.0,100.0
+Enero-julio 2025,Hidalgo,CP,BCA,Pachuca - Lim. Edos. Hgo./Ver.,170,175,5,11221667.24,85.2,4.26,81.8
+Enero-julio 2025,Hidalgo,CP,MAG,T Colonias - T Portezuelo (Cpo B),18.4,27,8.6,6437970.38,0.0,0.0,0.0
+Enero-julio 2025,Hidalgo,CP,MAG,Cd. Sahagun - Emiliano Zapata (Cpo. A),4,5.9,1.9,1800000.0,14.74,0.28006,0.0
+Enero-julio 2025,Hidalgo,PCO,PCO,Pachuca-Lim. Edos. Hgo./Pue.,36.5,39,1,2757363.64,24.41,0.2441,0.0
+Enero-julio 2025,Hidalgo,PCO,PCO,Pachuca-Lim. Edos. Hgo./Ver.,182,184,1,3885137.95,29.95,0.2995,0.0
+Enero-julio 2025,Hidalgo,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,312.58,11181517.94,40.06,125.219548,21.14859461
+Enero-julio 2025,Hidalgo,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.1,10975728.14,32.81,98.46281,20.09046272
+Enero-julio 2025,Hidalgo,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,343.8,11682333.09,32.31,111.08178,19.89648551
+Enero-julio 2025,Hidalgo,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Hidalgo,AFG,AFG,Pachuca-Lim. Edos. Hgo./Ver.,177.1,177.1,1,18556968.21,11.66,0.1166,0.0
+Enero-julio 2025,Hidalgo,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,587,9745763.76,7.37,43.2619,0.0
+Enero-julio 2025,Hidalgo,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,453,2210714.98,74.0,335.22,0.0
+Enero-julio 2025,Hidalgo,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,185,2915054.7,18.8,34.78,0.0
+Enero-julio 2025,Hidalgo,APP,APP,APP Piramides - Tulancingo - Pachuca,sin dato,sin dato,183,,,,
+Enero-julio 2025,Jalisco,RCP,RCP,Tepatitlan - Zapotlalejo (PSV Zapotlalejo),157.8,sin dato,1,18898016.6,41.89,,49.32233889
+Enero-julio 2025,Jalisco,CP,FCA,Lim. Edos. Mich./Jal. - Ent. El Mirador,41,45,4,8688893.592,100.0,4.0,59.07976932
+Enero-julio 2025,Jalisco,CP,FCA,Lim. Edos. Mic./Jal. - Zapotlanejo,141,144,3,6612777.2,38.4,1.152,20.0
+Enero-julio 2025,Jalisco,CP,FCA,Santa Rosa - La Barca,66,68,2,6457958.078,100.0,2.0,99.17895413
+Enero-julio 2025,Jalisco,CP,FCA,Lim. Edos. Mic./Jal. - T. Acatlan (Cpo. A),42,46,4,8829066.252,76.0,3.04,21.55471774
+Enero-julio 2025,Jalisco,CP,FCA,Ramal La Barca - Atotonilco,10,14,4,11040856.86,100.0,4.0,87.92674785
+Enero-julio 2025,Jalisco,CP,REC,T. Melaque - Puerto Vallarta,193,197.5,4.5,11560788.4,100.0,4.5,99.66112169
+Enero-julio 2025,Jalisco,CP,MAG,Lagos de Moreno - El Salvador,91,96.5,5.5,7181251.486,94.76,5.2118,67.24058278
+Enero-julio 2025,Jalisco,CP,MAG,Guadalajara - T. Santa Rosa (Cpo. B),16.6,25.8,9.2,9995733.108,83.3,7.6636,63.22625966
+Enero-julio 2025,Jalisco,CP,MAG,Lim. Edos. Mich./Jal.-Zapotlanejo,124,132,8,6893388.601,65.01,5.2008,28.99339448
+Enero-julio 2025,Jalisco,CP,MAG,Ojuelos-Lim. Edos. Jal./Ags. (T.A.)*,21,33,6,5157046.8,39.47,2.3682,48.86710064
+Enero-julio 2025,Jalisco,CP,MAG,Ent. Ameca-Ameca (Cpo. A),45,59,14,12451295.56,58.02,8.1228,23.20342222
+Enero-julio 2025,Jalisco,CP,MAG,Ent. Acatlan-Guadalajara (Cpo. A),118.9,135.7,16.8,12303166.25,100.0,16.8,84.42411962
+Enero-julio 2025,Jalisco,PCO,PCO,Guadalajara - Lim. Edos. Jal/Nay,83,84,1,1012687.45,49.73,0.4973,0.0
+Enero-julio 2025,Jalisco,PCO,PCO,Ojuelos - Lim. Edos. Jal/Ags,36,37,1,1311789.54,1.56,0.0156,0.0
+Enero-julio 2025,Jalisco,PCO,PCO,Ojuelos - Lim. Edos. Jal/Ags,6,7,1,1863252.32,1.23,0.0123,0.0
+Enero-julio 2025,Jalisco,PCO,PCO,Ent. Acatlan - Guadalajara,118,119,1,13122960.31,4.56,0.0456,0.0
+Enero-julio 2025,Jalisco,CRU,CRT,Conservacion Rutinaria de Tramos,,,326.47,11893419.17,35.92,117.268024,11.97172116
+Enero-julio 2025,Jalisco,CRU,CRT,Conservacion Rutinaria de Tramos,,,317.495,12586044.47,37.67,119.6003665,22.73126014
+Enero-julio 2025,Jalisco,CRU,CRT,Conservacion Rutinaria de Tramos,,,300.12,11838040.79,37.95,113.89554,21.1640243
+Enero-julio 2025,Jalisco,CRU,CRT,Conservacion Rutinaria de Tramos,,,300,11046725.47,34.6,103.8,16.40879449
+Enero-julio 2025,Jalisco,CRU,CRT,Conservacion Rutinaria de Tramos,,,300,11895437.87,39.55,118.65,26.05393172
+Enero-julio 2025,Jalisco,CRU,CRT,Conservacion Rutinaria de Tramos,,,331.76,12102397.0,30.64,101.651264,17.09673803
+Enero-julio 2025,Jalisco,CRU,CRT,Conservacion Rutinaria de Tramos,,,301.5,11674888.28,22.9,69.0435,8.770401527
+Enero-julio 2025,Jalisco,FIN,FIN,Conservacion Rutinaria de Tramos (finiquitos of. 1195),sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Jalisco,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Jalisco,SEH,SEH,Señalamiento Horizontal,,,673.32,8045121.42,9.0,60.5988,0.0
+Enero-julio 2025,Jalisco,SEH,SEH,Señalamiento Horizontal,,,762.41,9395891.84,21.51,163.994391,0.0
+Enero-julio 2025,Jalisco,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,,,1144,5851047.76,10.5,120.12,0.0
+Enero-julio 2025,Jalisco,CRP,CRP,Conservacion Rutinaria de Puentes,,,270,4252382.17,28.9,78.03,0.0
+Enero-julio 2025,Estado de México,RCP,RCP,San Bernardino - Guadalupe Victoria (PSV Autopista Mexico Piramides Der.),41.7,sin dato,1,42724047.64,43.19,,60.0
+Enero-julio 2025,Estado de México,CP,FCA,San Bernardino - Gpe. Victoria (Cpo. A),40,42,2,5191864.04,100.0,2.0,100.0
+Enero-julio 2025,Estado de México,CP,FCA,Atlacomulco - Lim. Edos. Mex./Qro. (Cpo. A y Cpo. B) T.A,73,74.3,1.3,4565340.14,100.0,1.3,100.0
+Enero-julio 2025,Estado de México,CP,FCA,Libramiento de Acambay,3.5,6.5,3,11828037.17,100.0,3.0,100.0
+Enero-julio 2025,Estado de México,CP,FCA,Chamapa-Toluca (Cpo. B),47.8,51,3.2,11699725.73,100.0,3.2,99.0
+Enero-julio 2025,Estado de México,CP,FCA,Mexico - La Marquesa (Cpo. A),29,34,5,13558053.56,100.0,5.0,100.0
+Enero-julio 2025,Estado de México,CP,MAG,Ecatepec - Lim. Edos. Mex./Hgo.,31,45.5,14.5,12401732.28,93.27,13.52415,67.0
+Enero-julio 2025,Estado de México,CP,ET,Tenango-Tenancingo,38.2,sin dato,1,32430450.67,13.2,0.132,20.0
+Enero-julio 2025,Estado de México,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,316.91,9940589.28,55.7,176.51887,35.0
+Enero-julio 2025,Estado de México,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,331.79,11712195.57,42.6,141.34254,17.0
+Enero-julio 2025,Estado de México,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,274.76,9612232.33,30.19,82.950044,18.0
+Enero-julio 2025,Estado de México,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,223.17,8582020.29,42.1,93.95457,26.0
+Enero-julio 2025,Estado de México,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Estado de México,PCO,PCO,La Marquesa - Lerma,31.12,39.9,1,,0.0,0.0,0.0
+Enero-julio 2025,Estado de México,PCO,PCO,La Marquesa - Lerma,39.9,44.5,1,,0.0,0.0,0.0
+Enero-julio 2025,Estado de México,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,728.9,11794972.73,17.39,126.75571,0.0
+Enero-julio 2025,Estado de México,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,587,,0.0,0.0,0.0
+Enero-julio 2025,Estado de México,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,265,3997483.97,15.67,41.5255,0.0
+Enero-julio 2025,Michoacán,RCP,RCP,Morelia - Patzcuaro (Cointzio Der.),9.177,sin dato,1,15236947.41,27.46,0.2746,33.78
+Enero-julio 2025,Michoacán,RCP,RCP,Uruapan - Arteaga (Cuate II),160.512,sin dato,1,32332681.29,21.02,0.2102,31.72
+Enero-julio 2025,Michoacán,CP,FCA,Morelia - Patzcuaro (Cpo. B),14,26,12,36404701.43,79.42,9.5304,47.0
+Enero-julio 2025,Michoacán,CP,FCA,Morelia - Patzcuaro (Cpo. B),26,38,12,34566190.57,44.76,5.3712,23.0
+Enero-julio 2025,Michoacán,CP,FCA,Par Vial Querendaro,165,167.15,4.3,9806850.95,89.18,3.83474,57.0
+Enero-julio 2025,Michoacán,CP,MAG,Morelia - Patzcuaro Cpo. A,14,43,29,20291064.4,28.6,8.294,12.52
+Enero-julio 2025,Michoacán,PCO,PCO,Morelia - Uruapan,39,40,1,4319792.5,0.0,0.0,0.0
+Enero-julio 2025,Michoacán,PCO,PCO,La Piedad - Numaran,5,6,1,11998888.24,2.0,0.02,0.0
+Enero-julio 2025,Michoacán,PCO,PCO,Jiquilpan - Lim. Edos. Mich./Jal.,15,22,1,1213235.04,45.66,0.4566,45.66
+Enero-julio 2025,Michoacán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,399.44,13704965.61,40.07,160.055608,40.07
+Enero-julio 2025,Michoacán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,337.55,11685587.32,31.44,106.12572,31.44
+Enero-julio 2025,Michoacán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,400,15021777.76,39.56,158.24,39.56
+Enero-julio 2025,Michoacán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,408.37,15363538.56,28.03,114.466111,28.03
+Enero-julio 2025,Michoacán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,381.553,13720826.2,49.95,190.5857235,27.05
+Enero-julio 2025,Michoacán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,299.72,10128581.02,39.29,117.759988,39.29
+Enero-julio 2025,Michoacán,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Michoacán,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,793,12673752.32,0.0,0.0,0.0
+Enero-julio 2025,Michoacán,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,585,8463880.41,7.14,41.769,7.14
+Enero-julio 2025,Michoacán,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1139,5959819.49,42.59,726.16,42.59
+Enero-julio 2025,Michoacán,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,365,5807130.15,0.0,0.0,0.0
+Enero-julio 2025,Michoacán,EMER,EMER,Sismo en septiembre de 2022 (15 taludes y una falla geologica),15,16,sin dato,,0.0,0.0,0.0
+Enero-julio 2025,Michoacán,EMER,EMER,Playa Azul - Lim. Edos. Mich./Col,104.1,104.21,sin dato,3924746.8,13.84,13.84,0.0
+Enero-julio 2025,Michoacán,EMER,EMER,Playa Azul - Lim. Edos. Mich./Col,117.8,125.9,sin dato,2659861.64,33.01,18.32,0.0
+Enero-julio 2025,Michoacán,EMER,EMER,Playa Azul - Lim. Edos. Mich./Col,126.5,129.4,sin dato,3702283.9,14.61,14.61,14.61
+Enero-julio 2025,Michoacán,EMER,EMER,Playa Azul - Lim. Edos. Mich./Col,207,214.5,sin dato,2130316.83,0.0,0.0,0.0
+Enero-julio 2025,Michoacán,EMER,EMER,Sismo en septiembre de 2022 (Seguimiento y Control),sin dato,sin dato,sin dato,,0.0,0.0,0.0
+Enero-julio 2025,Morelos,CP,FCA,Cuautla - Lim. Edos. Mor./Pue. (Cpo. A),77.1,81,3.9,10335000.0,98.0,3.822,90.0
+Enero-julio 2025,Morelos,CP,FCA,Cuautla - Lim. Edos. Mor./Pue. (Cpo. B),77.1,81,3.9,8373484.15,85.0,3.315,64.0
+Enero-julio 2025,Morelos,CP,MAG,Cuernavaca-Cuautlixco (Cpo A),17,24,7,6415591.98,98.0,6.86,49.0
+Enero-julio 2025,Morelos,PCO,PCO,Tlalpan - Lim. Edos. CDMX/Mor,21,28,1,2365295.76,50.0,0.5,0.0
+Enero-julio 2025,Morelos,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,203.79,7425583.09,38.0,77.4402,19.0
+Enero-julio 2025,Morelos,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,229.18,8210059.92,38.0,87.0884,19.0
+Enero-julio 2025,Morelos,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Morelos,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,251,4291994.9,16.5,41.415,16.0
+Enero-julio 2025,Morelos,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,188,1020411.9,11.0,20.68,0.0
+Enero-julio 2025,Morelos,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,105,1694466.79,30.0,31.5,0.0
+Enero-julio 2025,Nayarit,RCP,RCP,Tepic - Lim. Nay/Sin Ramal Santiago - Los Corchos (Llamarada),0.18,sin dato,1,11545884.0,79.4,0.794,68.57
+Enero-julio 2025,Nayarit,CP,FCA,Tepic - Lim. Edos. Nay./Jal.,52,57,5,11476309.99,90.8,4.54,63.6
+Enero-julio 2025,Nayarit,CP,REC,Tepic - Lim. Edos. Nay./Jal.,11,14,3,6648519.468,100.0,3.0,98.14
+Enero-julio 2025,Nayarit,CP,REC,Tepic - Lim. Edos. Nay./Jal.,99,105,6,12394847.31,94.2,5.652,64.21
+Enero-julio 2025,Nayarit,CP,REC,Cruz de Huanacatle-Punta de Mita,15.6,17.6,2,3624815.885,100.0,2.0,98.01
+Enero-julio 2025,Nayarit,CP,MAG,Lim. Edos. Jal./Nay. - Tepic,186,188.4,2.4,2155461.006,100.0,2.4,29.59
+Enero-julio 2025,Nayarit,PCO,PCO,T. C. Tepic - Mazatlan - El Novillero,33,34,1,1805110.94,5.53,0.0553,0.0
+Enero-julio 2025,Nayarit,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,212.61,7604844.22,64.22,136.538142,26.42
+Enero-julio 2025,Nayarit,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,203.963,7248015.31,56.35,114.9331505,24.31
+Enero-julio 2025,Nayarit,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,200.565,7291782.1,62.15,124.6511475,28.18
+Enero-julio 2025,Nayarit,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,201.335,6711698.66,65.97,132.8206995,31.48
+Enero-julio 2025,Nayarit,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Nayarit,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,528,7874913.58,6.0,31.68,0.0
+Enero-julio 2025,Nayarit,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,370,1904478.23,0.0,0.0,0.0
+Enero-julio 2025,Nayarit,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,105,1663933.77,33.83,35.5215,0.0
+Enero-julio 2025,Nuevo León,CP,FCA,Monterrey - Lim. Edos. N.L./Coah.,21,27.5,6.5,24296529.31,40.59,2.63835,19.99999995
+Enero-julio 2025,Nuevo León,CP,REC,Allende - Monterrey (Cpo. A),254.6,257.6,3,12835420.9,33.9,1.017,19.99999992
+Enero-julio 2025,Nuevo León,CP,MAG,"Monterrey-Lim. Edos. N.L./Tamps. (Cpo. ""A"")",26,28,2,2012505.46,26.0,0.52,38.49516682
+Enero-julio 2025,Nuevo León,CP,MAG,"Monterrey-Lim. Edos. N.L./Tamps. (Cpo. ""B"")",24,28,4,4718092.0,0.0,0.0,0.0
+Enero-julio 2025,Nuevo León,PCO,PCO,La Laja - Montemorelos,217.3,218.5,1,1543497.833,32.29,0.3229,0.0
+Enero-julio 2025,Nuevo León,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.785,11008134.48,42.21,126.9613485,11.32334304
+Enero-julio 2025,Nuevo León,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,350.54,12120382.72,43.79,153.501466,20.49867902
+Enero-julio 2025,Nuevo León,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,321.83,11483879.46,55.26,177.843258,17.20491265
+Enero-julio 2025,Nuevo León,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Nuevo León,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,710,8613162.1,20.16,143.136,0.0
+Enero-julio 2025,Nuevo León,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,476,2552295.92,15.86,75.4936,0.0
+Enero-julio 2025,Nuevo León,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,145,2076174.45,14.89,21.5905,0.0
+Enero-julio 2025,Nuevo León,APP,APP,APP Matehuala - Saltillo,sin dato,sin dato,355.87,,,,
+Enero-julio 2025,Nuevo León,APP,APP,APP Saltillo - Monterrey-La Gloria,sin dato,sin dato,292.44,,,,
+Enero-julio 2025,Oaxaca,RCP,RCP,Tuxtepec - Valle Nacional (Arroyo Choapan),15.09,sin dato,1,23361186.28,13.18,0.1318,0.0
+Enero-julio 2025,Oaxaca,RCP,RCP,Ramal a San Lorenzo Cacaotepec (San Lorenzo),1.178,sin dato,1,9311558.06,73.81,0.7381,52.49
+Enero-julio 2025,Oaxaca,RCP,RCP,Tlacotepec - El Carrizal (Juxtlahuaca I),101.85,sin dato,1,22678700.2,45.0,0.45,40.1
+Enero-julio 2025,Oaxaca,CP,FCA,Huajuapan de Leon - Llano Verde,4,9.7,5.7,11862223.25,100.0,5.7,94.26
+Enero-julio 2025,Oaxaca,CP,FCA,Lim. Edos. Gro/Oax. - Pinotepa Nacional,219,226,7,15814020.38,80.69,5.6483,70.5
+Enero-julio 2025,Oaxaca,CP,FCA,Oaxaca - La Estancia (Blvd. Simbolos Patrios cpo. A),6.5,14,7.5,22980167.82,94.0,7.05,81.98
+Enero-julio 2025,Oaxaca,CP,FCA,Llano Verde - Oaxaca (Cpo. A),174.4,181,6.6,20377229.77,91.27,6.02382,53.06
+Enero-julio 2025,Oaxaca,CP,FCA,Llano Verde - Oaxaca (Cpo. B),174.4,181,6.6,20581771.32,98.94,6.53004,69.62
+Enero-julio 2025,Oaxaca,CP,RES,Lim. Edos. Pue/Oax. - Huajuapan de Leon,86,96,10,14771317.09,97.37,9.737,64.03
+Enero-julio 2025,Oaxaca,CP,MAG,Oaxaca - El Camaron,87,100,13,10691826.62,57.0,7.41,57.38
+Enero-julio 2025,Oaxaca,CP,MAG,La Ventosa-Salina Cruz,285.6,296.3,10.7,17746088.34,75.96,8.12772,56.39
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,45,56,11,28322308.11,0.1,0.011,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,56,67,11,29008110.81,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,67,75,8,26372394.41,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,75,81,6,26425680.53,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,81,87,6,26009597.49,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,87,94,7,32749809.64,0.46,0.0322,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,San Miguel Tlacotepec-Concepcion-Carrizal,83.6,107,23.4,61846030.44,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,San Miguel Tlacotepec-Concepcion-Carrizal,107,131.3,24.3,64671869.98,0.25,0.06075,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,145,156,11,28858461.27,87.6,9.636,39.53
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,156,167,11,30820817.92,14.88,1.6368,26.46
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,167,178,11,27517634.98,59.83,6.5813,36.32
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,178,189,11,29919657.38,28.85,3.1735,40.69
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,189,200,11,29724658.43,35.94,3.9534,27.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,0,4,4,10808530.93,72.2,2.888,47.02
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Zacatepec - Pinotepa Nacional,200,234,34,88435509.7,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Zacatepec - Pinotepa Nacional,234,268,34,91206061.93,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Lim. Edos. Pue./Oax. - Huajuapan de Leon,96,103,7,22871051.78,30.44,2.1308,20.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Lim. Edos. Pue./Oax. - Huajuapan de Leon,103,109,6,20763701.02,28.28,1.6968,20.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Lim. Edos. Pue./Oax. - Huajuapan de Leon,109,116,7,23601965.04,23.38,1.6366,20.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Lim. Edos. Pue./Oax. - Huajuapan de Leon,116,121.2,5.2,19107149.8,60.63,3.15276,20.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,116,123,7,25926403.53,26.19,1.8333,5.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,123,131,8,26384071.9,49.62,3.9696,20.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,138,145,7,23345881.26,42.9,3.003,32.46
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,9.7,17,7.3,23711747.92,39.32,2.87036,26.77
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,17,24,7,23153279.99,32.15,2.2505,25.16
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,24,31,7,25269112.29,54.06,3.7842,35.37
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,31,36,5,16723983.9,56.46,2.823,31.13
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajuapan de Leon - Llano Verde,36,45,9,30585543.38,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Lim. Edos. Pue./Oax. - Huajuapan de Leon,57.6,86,28.4,92825466.87,0.35,0.0994,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Yucudaa-Zacatepec,131,138,7,23472228.48,6.12,0.4284,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajapan - San Miguel Tlacotepec,0,40,40,66480463.41,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CP,PLAN OAX,Huajapan - San Miguel Tlacotepec,40,83.6,43.6,71547579.85,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,PCO,PCO,Entronque Tehuantepec,246,247,1,5458256.32,3.0,0.03,0.0
+Enero-julio 2025,Oaxaca,AFG,AFG,La Esperanza-Oaxaca,164.5,164.5,1,,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,167.29,5722230.87,38.69,64.724501,0.0
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,166,5658137.68,24.0,39.84,0.0
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,172.76,5262035.22,21.0,36.2796,0.0
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,143.8,5387308.02,22.0,31.636,9.62
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,153.19,5569027.7,23.57,36.106883,17.5
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,159.5,5315338.14,19.0,30.305,10.58
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,165.4,5514187.43,22.0,36.388,9.14
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,150.3,5496309.22,24.0,36.072,9.62
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,155.19,5538077.57,29.96,46.494924,14.76
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,150.8,5560568.98,26.83,40.45964,12.05
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,143.7,5582850.38,21.0,30.177,0.0
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,169,6568803.57,22.0,37.18,8.31
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,149.7,5320452.0,23.0,34.431,6.64
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,155.4,5306925.64,26.59,41.32086,9.13
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,155.2,5421254.95,31.97,49.61744,0.0
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,160.5,6100289.9,21.5,34.5075,4.6
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,155.64,6064613.05,22.0,34.2408,3.71
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,181.3,6558765.98,24.53,44.47289,13.95
+Enero-julio 2025,Oaxaca,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,160.9,6292313.74,22.0,35.398,0.0
+Enero-julio 2025,Oaxaca,FIN,FIN,"Estimacion num. 1 (Construcciones Civiles y Asesoria Tecnica, S.A. de C.V.) finiquito (of. 1156)",sin dato,sin dato,,,,,
+Enero-julio 2025,Oaxaca,FIN,FIN,Operaciones Ajenas finiquito (of. 1156),sin dato,sin dato,,,,,
+Enero-julio 2025,Oaxaca,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Oaxaca,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,624.9,8926609.65,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,639.7,7966375.66,1.0,6.397,0.0
+Enero-julio 2025,Oaxaca,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,632.3,9160743.59,18.0,113.814,0.0
+Enero-julio 2025,Oaxaca,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1483,7353195.62,4.0,59.32,0.0
+Enero-julio 2025,Oaxaca,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,385,4913897.38,15.88,61.138,0.0
+Enero-julio 2025,Oaxaca,EMER,EMER,Ciclon tropical Agatha 2022,sin dato,sin dato,sin dato,,0.0,0.0,0.0
+Enero-julio 2025,Oaxaca,EMER,EMER,Ciclon tropical Agatha 2022,218,237,17,17667395.1,3.0,0.51,0.0
+Enero-julio 2025,Oaxaca,EMER,EMER,Ciclon tropical Agatha 2022,237,247,10,13965683.84,12.0,1.2,5.0
+Enero-julio 2025,Oaxaca,EMER,EMER,Puerto Escondido - Astata,204,230,16,21228503.78,13.0,2.08,0.0
+Enero-julio 2025,Puebla,CP,FCA,Lim de Edos Tlax/Pue - Lim de Edos Pue/Hgo,58.8,69.2,10.4,36964846.54,48.49,5.04296,36.8
+Enero-julio 2025,Puebla,CP,RCR,Oriental - Teziutlan,69,81.5,12.5,10595994.7,80.66,10.0825,83.8
+Enero-julio 2025,Puebla,CP,MAG,Lim. Edos. Tlax./Pue. - Lim.Edos. Pue./Hgo,73.5,81,7.5,6617103.621,90.69,6.80175,0.0
+Enero-julio 2025,Puebla,CP,MAG,Lim. Edos. Hgo./Pue. - Lim. Edos. Pue./Ver,94,101,7,4884412.681,100.0,7.0,59.46
+Enero-julio 2025,CAN,CAN,PCO,Izucar de Matamoros - Lim. Edos. Pue./Oax.,68.5,71.5,1,,,,
+Enero-julio 2025,Puebla,AFG,AFG,Huachinango-Juan Galindo,106.4,106.4,1,4214327.0,0.0,0.0,0.0
+Enero-julio 2025,Puebla,AFG,AFG,Huachinango - Lim de Edos Pue/Ver,140.46,140.46,1,636515.0,100.0,1.0,5.07
+Enero-julio 2025,Puebla,AFG,AFG,Ramal dos Caminos Patla,0.18,0.18,1,305097.2,70.57,0.7057,0.0
+Enero-julio 2025,Puebla,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,334.22,10690557.77,53.31,178.172682,33.29
+Enero-julio 2025,Puebla,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,359.47,11614216.1,42.58,153.062326,19.64
+Enero-julio 2025,Puebla,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,199.04,8404968.52,59.77,118.966208,36.36
+Enero-julio 2025,Puebla,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,193.35,8400100.43,40.1,77.53335,25.46
+Enero-julio 2025,Puebla,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Puebla,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,562.9,10335705.56,10.3,15.73,0.0
+Enero-julio 2025,Puebla,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,2030,5171618.37,29.8,604.94,1.41
+Enero-julio 2025,Puebla,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,208,3218689.76,26.44,54.9952,5.46
+Enero-julio 2025,Querétaro,CP,FCA,Lim. de Edos. Mex./Qro.-Entr. Toluca,128.1,130,3.8,8705133.534,56.53,2.14814,56.53
+Enero-julio 2025,Querétaro,CP,FCA,Lim. Edos. Qro./Mic. - Mic./Gto.,49,55.8,6.8,12741673.65,99.0,6.732,99.0
+Enero-julio 2025,Querétaro,CP,FCA,La Noria - Lim. Edos. Qro./Mic.,0,2,2,3687343.028,100.0,2.0,100.0
+Enero-julio 2025,Querétaro,CP,BCA,Cuesta China,2.2,4.4,2.2,4663973.105,100.0,2.2,100.0
+Enero-julio 2025,Querétaro,CP,MAG,Tanque Blanco,0.5,1.5,1,1300000.0,27.61,0.2761,27.61
+Enero-julio 2025,Querétaro,CP,MAG,T. Huimilpan-T. Sta. Rosa Jauregui (Cpo B),20,23,3,3523266.02,27.61,0.8283,27.61
+Enero-julio 2025,Querétaro,FIN,FIN,PAGO DE ADEUDOS (OF. ),sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Querétaro,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,214.29,8774810.26,15.3,32.78637,0.0
+Enero-julio 2025,Querétaro,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,244,8280157.26,14.76,36.0144,0.0
+Enero-julio 2025,Querétaro,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,210.6,7190553.48,20.0,42.12,0.0
+Enero-julio 2025,Querétaro,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Querétaro,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,411,6094841.46,0.0,0.0,0.0
+Enero-julio 2025,Querétaro,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,333,1684322.34,67.5,224.775,0.0
+Enero-julio 2025,Querétaro,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,105,1447652.91,16.56,17.388,0.0
+Enero-julio 2025,Quintana Roo,CP,BMIC,Playa de carmen- Puerto Juarez (Cpo. B),336,339,3,6450000.0,100.0,3.0,95.0
+Enero-julio 2025,Quintana Roo,CP,BMIC,Lazaro Cardenas - Polyuc,36.5,41.5,5,12139061.35,0.0,0.0,5.0
+Enero-julio 2025,Quintana Roo,CP,BMIC,Lim. Edos. Yuc./Qoo. - Puerto Juarez,255,260,5,10078187.3,0.0,0.0,5.0
+Enero-julio 2025,Quintana Roo,CP,MAG,Felipe Carrillo Puerto-Tulum,215.5,221.5,6,8595403.23,94.0,5.64,20.0
+Enero-julio 2025,Quintana Roo,CP,MAG,Chunhuhub - Polyuc,13,18.7,5.7,7500000.0,8.5,0.4845,5.0
+Enero-julio 2025,Quintana Roo,PCO,PCO,Reforma Agraria – Chetumal,263,264,1,,0.0,0.0,0.0
+Enero-julio 2025,Quintana Roo,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,336.88,7838398.55,27.86,93.854768,16.44
+Enero-julio 2025,Quintana Roo,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,316.5,7750374.96,14.5,45.8925,0.0
+Enero-julio 2025,Quintana Roo,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,337.78,8226826.46,44.3,149.63654,27.34
+Enero-julio 2025,Quintana Roo,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Quintana Roo,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,546.5,9457091.13,4.5,24.5925,0.0
+Enero-julio 2025,Quintana Roo,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,463,2343505.43,42.0,194.46,0.0
+Enero-julio 2025,Quintana Roo,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,45,748788.49,8.88,3.996,0.0
+Enero-julio 2025,San Luis Potosí,CP,RES,Lim. Edos. Qro./S.L.P. - T. Xilitla,263,265,2,2255000.87,98.0,1.96,98.25
+Enero-julio 2025,San Luis Potosí,CP,RES,T. Huizache - Lim. Edos. S.L.P./Tam.,35,41,6,6150151.12,60.0,3.6,49.2
+Enero-julio 2025,San Luis Potosí,CP,RES,T. Huizache - Lim. Edos. S.L.P./Tam.,20,29,9,14850000.0,60.0,5.4,49.2
+Enero-julio 2025,San Luis Potosí,CP,RES,Rio Verde - San Luis Potosi,196,210,14,19384909.43,72.0,10.08,62.22
+Enero-julio 2025,San Luis Potosí,CP,RES,San Luis Potosi - Lim. Edos. S.L.P./Zac. (Cpo. A),26,32,6,8244584.87,62.0,3.72,50.68
+Enero-julio 2025,San Luis Potosí,CP,FCA,Cd. Valles - Lim. Edos. S.L.P./Ver.,80.3,83.6,3.3,8745000.0,100.0,3.3,98.36
+Enero-julio 2025,San Luis Potosí,CP,BMIC,Libramiento Villa de Arriaga,0,5,5,10750000.0,62.0,3.1,50.68
+Enero-julio 2025,San Luis Potosí,CP,MAG,Lim. Edos. Qro./S.L.P. - Rioverde,72,74,2,1068244.14,77.0,1.54,83.28
+Enero-julio 2025,San Luis Potosí,CP,MAG,Lim. Edos. Qro./S.L.P. - Rioverde,52.27,58.27,6,10000000.0,77.0,4.62,83.28
+Enero-julio 2025,San Luis Potosí,PCO,PCO,San Luis Potosi - Matehuala,135,136,1,5745974.31,9.5,0.095,0.0
+Enero-julio 2025,San Luis Potosí,PCO,PCO,Rioverde – San Luis Potosi,250,251,1,3927926.74,2.0,0.02,0.0
+Enero-julio 2025,San Luis Potosí,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,337.89,9859482.61,11.2,38.86,3.54
+Enero-julio 2025,San Luis Potosí,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,462.4,15000847.16,25.0,112.33,11.89
+Enero-julio 2025,San Luis Potosí,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,302.26,10091229.53,7.5,22.67,0.0
+Enero-julio 2025,San Luis Potosí,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,306,9576423.67,22.0,67.32,8.27
+Enero-julio 2025,San Luis Potosí,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,312.48,11425116.2,30.0,94.2,10.36
+Enero-julio 2025,San Luis Potosí,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,San Luis Potosí,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,985,14114762.49,6.5,74.23,0.0
+Enero-julio 2025,San Luis Potosí,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,774,3443280.23,3.0,23.22,0.0
+Enero-julio 2025,San Luis Potosí,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,275,4121992.57,3.0,8.25,0.0
+Enero-julio 2025,San Luis Potosí,APP,APP,APP San Luis Potosi - Matehuala,sin dato,sin dato,379.9,,47.89,181.93,47.89
+Enero-julio 2025,Sinaloa,CP,FCA,Guasave - Los Mochis (Cpo B),150,158,8,25000000.0,32.13,2.5704,20.0
+Enero-julio 2025,Sinaloa,CP,FCA,Guasave - Los Mochis (Cpo A),169.2,170.9,1.7,4510498.14,0.0,0.0,20.0
+Enero-julio 2025,Sinaloa,CP,FCA,Los Mochis-Lim. Edos. Sin/Son. (Cpo. A),22.3,23.35,1.05,3000000.0,100.0,1.05,100.0
+Enero-julio 2025,Sinaloa,CP,FCA,Los Mochis-Lim. Edos. Sin/Son. (Cpo. A),62.88,65.8,2.92,8000000.0,100.0,2.92,100.0
+Enero-julio 2025,Sinaloa,CP,FCA,Los Mochis-Lim. Edos. Sin/Son. (Cpo. B),12.94,15.03,2.09,8224468.67,100.0,2.09,100.0
+Enero-julio 2025,Sinaloa,CP,MAG,Libramiento Sur (Cpo A),0,8.9,8.9,9999586.09,1.32,0.11748,5.0
+Enero-julio 2025,Sinaloa,PCO,PCO,Villa Union - Mazatlan,269500,284500,1,,0.0,0.0,0.0
+Enero-julio 2025,Sinaloa,PCO,PCO,Guamuchil - Ent. Las Brisas,105.95,107,1,,0.0,0.0,0.0
+Enero-julio 2025,Sinaloa,PCO,PCO,Ent. La Cruz - Culiacan,144,145,1,,0.0,0.0,0.0
+Enero-julio 2025,Sinaloa,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,281,10372607.61,57.84,162.5304,3.2
+Enero-julio 2025,Sinaloa,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,275.21,10362734.04,43.74,120.376854,42.6
+Enero-julio 2025,Sinaloa,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,242.45,8104820.55,42.8,103.7686,27.18
+Enero-julio 2025,Sinaloa,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,267.97,8891648.69,39.4,105.58018,38.12
+Enero-julio 2025,Sinaloa,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Sinaloa,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,453,7016125.32,0.0,0.0,0.0
+Enero-julio 2025,Sinaloa,FIN,FIN,Pago de Adeudos,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Sinaloa,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,500,2833961.63,50.0,250.0,0.0
+Enero-julio 2025,Sinaloa,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,220,2874489.8,11.1,24.42,0.0
+Enero-julio 2025,Sonora,RCP,RCP,Moctezuma - Nacozari (Ejido Nacozari Viejo ),68.95,sin dato,1,18798291.86,33.39,0.3339,29.32
+Enero-julio 2025,Sonora,CP,FCA,Moctezuma - Cumpas,19,27,8,21200000.0,62.95,5.036,61.19
+Enero-julio 2025,Sonora,CP,FCA,Magdalena - Nogales (Cpo. B),268,271.6,2.6,,0.0,0.0,0.0
+Enero-julio 2025,Sonora,CP,BMIC,Sonoyta - San Luis Rio Colorado,92,99,7,16800000.0,44.53,3.1171,5.0
+Enero-julio 2025,Sonora,CP,BMIC,Caborca - Sonoyta,136,142,6,13901182.48,96.72,5.8032,47.49
+Enero-julio 2025,Sonora,CP,MAG,Agua Prieta - Cananea (Cpo. B),30.5,37.5,7,,0.0,0.0,0.0
+Enero-julio 2025,Sonora,CP,MAG,Sonoyta - San Luis Rio Colorado,133,135.3,2.3,2135216.198,1.91,0.04393,5.0
+Enero-julio 2025,Sonora,CP,MAG,Hermosillo - Moctezuma,9,20,11,8953776.75,12.62,1.3882,6.03
+Enero-julio 2025,Sonora,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,351.1,10760542.68,21.11,74.11721,7.1
+Enero-julio 2025,Sonora,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,303.82,10943098.6,40.3,122.43946,6.44
+Enero-julio 2025,Sonora,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,316.73,11810119.01,51.13,161.944049,23.3
+Enero-julio 2025,Sonora,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,352.2,13445258.24,42.57,149.93154,5.17
+Enero-julio 2025,Sonora,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,336.63,12355946.14,18.22,61.333986,6.72
+Enero-julio 2025,Sonora,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Sonora,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,1046,14996065.95,14.57,152.4022,0.0
+Enero-julio 2025,Sonora,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,829,4353772.73,1.08,8.9532,0.0
+Enero-julio 2025,Sonora,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,260,,0.0,0.0,0.0
+Enero-julio 2025,Tabasco,RCP,RCP,Entr. Jalapa-Lim. Edos.Tab./Chis. (Emiliano Zapata Obra de Drenaje),29.92,sin dato,1,13240368.57,73.5,,5.0
+Enero-julio 2025,Tabasco,CP,FCA,Villahermosa - Lim. Edos. Tab./Cam.,60,63,3,10091636.92,100.0,3.0,5.0
+Enero-julio 2025,Tabasco,CP,FCA,Villahermosa - Lim. Edos. Tab./Cha.,82,84,2,7240000.0,100.0,2.0,5.0
+Enero-julio 2025,Tabasco,CP,BMIC,Villahermosa - Lim. Edos. Tab./Cha. (Cpo. B),38,42.5,4.5,7429979.85,0.0,0.0,0.0
+Enero-julio 2025,Tabasco,CP,BMIC,Comacalco-El Bellote,165,167.3,2.3,4499184.0,97.26,2.23698,5.0
+Enero-julio 2025,Tabasco,CP,MAG,Comalcalco - El Bellote (Cpo. A),172,179.1,7.1,5606934.12,0.0,0.0,0.0
+Enero-julio 2025,Tabasco,PCO,PCO,lim. Edos. Tab. / Chis – El Bellote.,163.96,167.1,1,5779597.42,35.32,0.3532,0.0
+Enero-julio 2025,Tabasco,CRU,CRT,Conservacion Rutinaria de Tramos,,,204.62,7423970.25,46.76,95.680312,0.0
+Enero-julio 2025,Tabasco,CRU,CRT,Conservacion Rutinaria de Tramos,,,225.34,7900004.38,17.35,39.09649,0.0
+Enero-julio 2025,Tabasco,CRU,CRT,Conservacion Rutinaria de Tramos,,,297.95,7932620.46,41.88,124.78146,0.0
+Enero-julio 2025,Tabasco,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Tabasco,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,409,6400004.33,23.88,97.6692,0.0
+Enero-julio 2025,Tabasco,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,332,1692014.95,22.0,73.04,5.0
+Enero-julio 2025,Tabasco,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,170,2578517.14,47.2,80.24,0.0
+Enero-julio 2025,Tabasco,APP,APP,APP Coatzacoalcos - Villahermosa,sin dato,sin dato,209.58,,,,
+Enero-julio 2025,Tamaulipas,RCP,RCP,La coma - San Fernando (Chorreras Izq. ),144.5,sin dato,1,50413316.93,55.0,0.55,60.5
+Enero-julio 2025,Tamaulipas,CP,RES,Lim. Edos. S.L.P./Tam. - Cd. Mante,69,73,4,11732923.45,80.05,3.202,84.66
+Enero-julio 2025,Tamaulipas,CP,RPC,Libramiento de San Fernando,17,22,5,23100031.2,31.01,1.5505,32.17
+Enero-julio 2025,Tamaulipas,CP,RPC,T. Las Urracas - Reynosa,20,26,6,28311509.84,90.98,5.4588,74.03
+Enero-julio 2025,Tamaulipas,CP,FCA,La Coma - San Fernando (cpo. A),226,231,5,20221878.06,75.31,3.7655,80.25
+Enero-julio 2025,Tamaulipas,CP,MAG,Lim. Edos. N.L./Tam-Reynosa (Cuerpo A),181,194.8,13.8,9929068.72,21.7,2.9946,34.0
+Enero-julio 2025,Tamaulipas,CP,MAG,T. Las Urracas-Tejon-Reynosa,40,45,5,5449680.0,100.0,5.0,100.0
+Enero-julio 2025,Tamaulipas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,356.57,11992823.14,35.0,124.7995,30.0
+Enero-julio 2025,Tamaulipas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,341.07,12499268.48,25.0,85.2675,25.0
+Enero-julio 2025,Tamaulipas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,364.26,13456239.11,30.0,109.278,30.0
+Enero-julio 2025,Tamaulipas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,339.2,10760941.13,30.0,101.76,30.0
+Enero-julio 2025,Tamaulipas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,360,13742185.11,36.0,129.6,36.0
+Enero-julio 2025,Tamaulipas,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,349.14,13303089.37,16.72,58.376208,16.72
+Enero-julio 2025,Tamaulipas,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Tamaulipas,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,609,8364249.6,10.0,60.9,8.32
+Enero-julio 2025,Tamaulipas,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,740,10292216.0,10.0,74.0,7.88
+Enero-julio 2025,Tamaulipas,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1065,5515695.29,10.52,112.038,10.05
+Enero-julio 2025,Tamaulipas,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,220,3468965.13,13.37,29.414,13.37
+Enero-julio 2025,Tamaulipas,APP,APP,APP Tampico - Cd. Victoria,sin dato,sin dato,279.21,,,,
+Enero-julio 2025,Tlaxcala,CP,FCA,Apetatitlan - Apizaco,0,5,5,10139059.44,18.4,0.92,20.0
+Enero-julio 2025,Tlaxcala,CP,FCA,Tlaxcala - Belen (Cpo. A) T.A.,3.8,10.5,4.84,10203459.85,30.7,1.48588,0.0
+Enero-julio 2025,Tlaxcala,CP,MAG,Apetatitlan - Apizaco,5,9,4,3357347.3,26.14,1.0456,5.0
+Enero-julio 2025,Tlaxcala,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,303.35,10737542.78,23.59,71.560265,12.94
+Enero-julio 2025,Tlaxcala,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,296.3,10071673.15,48.8,144.5944,31.76
+Enero-julio 2025,Tlaxcala,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Tlaxcala,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,381,5064783.2,8.56,37.84,0.0
+Enero-julio 2025,Tlaxcala,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,306,1516082.39,0.0,0.0,0.0
+Enero-julio 2025,Tlaxcala,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,145,2370288.29,11.87,17.2115,0.0
+Enero-julio 2025,Tlaxcala,APP,APP,APP Texcoco-Zacatepec,sin dato,sin dato,294.06,,,0.0,
+Enero-julio 2025,Veracruz,RCP,RCP,Coatzacoalcos - Lim. Ver./Oax. (Calzadas II),15.8,sin dato,1,32044418.39,34.49,,29.82
+Enero-julio 2025,Veracruz,CP,FCA,Coatzacoalcos - Lim. Edos. Ver./ Tab. Cpo A,7.7,12,4.3,16993833.12,100.0,4.3,45.53
+Enero-julio 2025,Veracruz,CP,FCA,Xalapa - Cerro Gordo Cpo A.,11.5,22.8,11.3,42000000.0,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,CP,FCA,Xalapa - Cerro Gordo Cpo A.,11.5,14.8,3.3,7229205.98,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,CP,MAG,Orizaba - Zongolica,2.4,12.4,10,11667497.86,61.0,6.1,34.39
+Enero-julio 2025,Veracruz,CP,RPC,Tempoal - T. Canoas,120,140,20,22199218.22,22.68,4.536,5.0
+Enero-julio 2025,Veracruz,CP,MAG,Libramiento Veracruz Cpo. A,8.9,16,7.1,10000000.0,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,CP,MAG,Libramiento Veracruz Cpo. B,8.9,12,3.1,4000000.0,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,CP,MAG,Paso del Toro - Alvarado,10,12,2,3301749.08,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,PCO,PCO,Cordoba - Ent. Boticaria,13,14,1,,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,243.893,8443823.19,41.8,101.947274,14.60355081
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,244,7966180.2,59.47,145.1068,29.15134081
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,240.8,8402473.71,45.91,110.55128,26.66367414
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,234.5,8150534.09,67.22,157.6309,35.12767468
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,243.45,8343999.11,71.89,175.016205,41.8947927
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,200.543,7463452.04,69.38,139.1367334,41.93159845
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,236.423,8233105.98,61.65,145.7547795,23.3354892
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,208.862,7605754.19,30.35,63.389617,20.47903602
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,233.156,8039367.53,57.56,134.2045936,20.4435684
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,219.69,7787725.76,61.19,134.428311,28.39063108
+Enero-julio 2025,Veracruz,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,306.46,10217819.23,39.0,119.5194,28.88781249
+Enero-julio 2025,Veracruz,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Veracruz,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,564.56,5946886.62,41.34,233.389104,0.0
+Enero-julio 2025,Veracruz,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,653.34,12362971.54,41.65,272.11611,0.0
+Enero-julio 2025,Veracruz,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,409.1,6142765.5,45.87,187.65417,0.0
+Enero-julio 2025,Veracruz,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1277,6783237.2,25.99,331.8923,0.0
+Enero-julio 2025,Veracruz,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,375,5526003.75,65.06,243.975,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Ramal: Orizaba - Zongolica,22.3,34,11.7,29627468.36,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Tamarindo - Cabeza Olmeca,84,91.8,7.8,25779738.55,23.29,1.81662,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Libramiento Veracruz Cpo. A,16,24.2,8.2,30298050.42,21.81,1.78842,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Ramal: Orizaba - Zongolica,12.4,22.3,9.2,26124301.25,15.03,1.38276,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Lim. Edos. Pue./Ver. - Cordoba,26.61,38.3,11.69,30362036.83,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Tamarindo - Cabeza Olmeca,96.4,100.1,7.4,28885524.27,21.05,1.5577,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Tamarindo - Cabeza Olmeca,100.1,103.8,7.4,28652517.89,4.42,0.32708,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Fortin - Huatusco,26,31.95,5.95,22566693.13,13.25,0.788375,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,La Tinaja-Santa Cruz,51.2,56,4.8,20958908.63,14.38,0.69024,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Cd. Aleman - Rio Jimba,57,61,4,12430484.31,15.66,0.6264,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Alvarado - Santiago Tuxtla,97,107,7,21306728.81,32.99,2.3093,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Buenavista - Lim. Edos. Ver. / Oax.,67,77,10,28584433.78,13.95,1.395,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Buenavista - Lim. Edos. Ver. / Oax,90,94,4,11884032.73,25.31,1.0124,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,La Tinaja - Santa Cruz,59.5,63.6,4.1,18031466.72,16.67,0.68347,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Santiago Tuxtla - Acayucan,217.3,223.3,6,16305777.34,38.89,2.3334,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Coatzacoalcos - Lim. Edos. Ver./ Tab. Cpo. B,6.5,12.5,6,18951747.66,32.24,1.9344,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,Acayucan - Lim. Edos. Ver. / Oax,87,99,4,16157824.21,25.24,1.0096,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,sin dato,sin dato,sin dato,sin dato,75326587.27,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,sin dato,sin dato,sin dato,sin dato,56754804.98,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,sin dato,sin dato,sin dato,sin dato,23470319.37,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,sin dato,sin dato,sin dato,sin dato,6922432.37,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,sin dato,sin dato,sin dato,sin dato,16072217.34,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,sin dato,sin dato,sin dato,sin dato,9577060.98,0.0,0.0,0.0
+Enero-julio 2025,Veracruz,EMER,EMER,sin dato,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Yucatán,CP,FCA,Teya - Peto - Lim. Edos. Yuc./Q. Roo Cpo. A,0,8.6,8.6,25883515.51,100.0,8.6,100.0
+Enero-julio 2025,Yucatán,CP,FCA,Teya - Peto - Lim. Edos. Yuc./Q. Roo,143,150.2,7.2,21997562.33,100.0,7.2,100.0
+Enero-julio 2025,Yucatán,CP,MAG,Cansahcab - Dzilam de Bravo,0,5.4,5.4,5649131.97,100.0,5.4,100.0
+Enero-julio 2025,Yucatán,CP,MAG,Teya - Peto - Lim. Edos. Yuc./Q. Roo Cpo. A,23,31,8,9086437.03,100.0,8.0,100.0
+Enero-julio 2025,Yucatán,CP,MAG,Teya - Peto - Lim. Edos. Yuc./Q. Roo,72,77,5,9264026.8,100.0,5.0,100.0
+Enero-julio 2025,Yucatán,PCO,PCO,Kantunil - Lim. Edos. Yuc/Q.Roo,157,158,1,2387205.0,67.0,1.34,26.74
+Enero-julio 2025,Yucatán,PCO,PCO,Merida - Puerto Juarez,24,30,1,2445702.99,,0.0,
+Enero-julio 2025,Yucatán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,326.24,9926196.24,48.45,158.06328,25.96
+Enero-julio 2025,Yucatán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,302.39,10078495.6,54.79,165.679481,24.86
+Enero-julio 2025,Yucatán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,300.79,9626102.59,60.8,182.88032,47.46
+Enero-julio 2025,Yucatán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,315.76,13104364.82,55.81,176.225656,29.25
+Enero-julio 2025,Yucatán,CRU,CRT,Conservacion Rutinaria de Tramos,sin dato,sin dato,305,10979530.64,63.58,193.919,37.41
+Enero-julio 2025,Yucatán,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Yucatán,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,922,13684049.53,41.0,378.02,0.0
+Enero-julio 2025,Yucatán,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,665,4067278.76,65.0,432.25,31.79
+Enero-julio 2025,Yucatán,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,25,399387.07,0.0,0.0,0.0
+Enero-julio 2025,Zacatecas,CP,FCA,Zacatecas - Gral Enrique Estrada (Cpo. A),11,16,5,11727286.0,100.0,5.0,100.0
+Enero-julio 2025,Zacatecas,CP,FCA,Zacatecas - Fresnillo (Cpo. B),36.52,41,4.48,10818386.34,0.0,0.0,5.0
+Enero-julio 2025,Zacatecas,CP,FCA,Zacatecas - Fresnillo (Cpo. A),36.52,38,1.48,2861752.12,0.0,0.0,5.0
+Enero-julio 2025,Zacatecas,CP,FCA,Lim. Edos. Jal./Zac. - Lim. Edos. Zac./Jal.,61,65,4,8921980.87,84.21,3.3684,84.9995
+Enero-julio 2025,Zacatecas,CP,FCA,Lim. Edos. Jal./Zac. - Lim. Edos. Zac./Jal.,93,97,4,7042525.93,0.0,0.0,5.0
+Enero-julio 2025,Zacatecas,CP,FCA,Rancho Grande - Lim. Edos. Zac./Dgo. (Cpo. A),22,26,4,4829636.76,100.0,4.0,100.0
+Enero-julio 2025,Zacatecas,CP,MAG,T. Izq. (Guadalajara - Zacatecas) - T. Der. (Ent. La Chicharrona - Cuencame) Cpo. A,66.4,70.8,4.4,4558759.98,50.45,2.2198,52.9275
+Enero-julio 2025,Zacatecas,CP,MAG,Tepetongo - T.C. (Guadalajara - Zacatecas) Cpo. B,264.4,275,10.6,7018012.72,50.0,5.3,52.5
+Enero-julio 2025,Zacatecas,CP,MAG,Ojocaliente - T. Der (San Luis Potosi- Ent. Las Arcinas),83.2,101.5,18.3,16851106.05,58.4,10.6872,60.48
+Enero-julio 2025,Zacatecas,CP,MAG,T. Der. (Ent. La Chicharrona - Cuencame) - Lim. Edos. Zac/Dgo,74.3,84,9.7,7068172.219,3.48,0.33756,8.306
+Enero-julio 2025,Zacatecas,PCO,PCO,Martinez Dominguez - Guadalupe,116.88,119.82,1,4864459.07,49.0,0.49,49.0
+Enero-julio 2025,Zacatecas,PCO,PCO,Enrique Estrada - Fresnillo,54,57,1,2906306.1,100.0,1.0,100.0
+Enero-julio 2025,Zacatecas,PCO,PCO,La Escondida - Morelos,8.2,11,1,1037388.97,63.9,0.639,63.9
+Enero-julio 2025,Zacatecas,CRU,CRT,Conservacion Rutinaria de Tramos,51.3,288,292.96,12556157.91,29.0,84.9584,29.0
+Enero-julio 2025,Zacatecas,CRU,CRT,Conservacion Rutinaria de Tramos,76.5,310.36,301.33,11532544.18,36.96,111.371568,36.96
+Enero-julio 2025,Zacatecas,CRU,CRT,Conservacion Rutinaria de Tramos,62.67,119.82,300.88,10791355.18,35.09,105.578792,35.09
+Enero-julio 2025,Zacatecas,CRU,CRT,Conservacion Rutinaria de Tramos,140,266.5,288.4,11399155.7,9.5,27.398,9.5
+Enero-julio 2025,Zacatecas,CRU,CRT,Conservacion Rutinaria de Tramos,0,140,287.4,10311125.15,24.45,70.2693,24.45
+Enero-julio 2025,Zacatecas,CRU,CRT,Conservacion Rutinaria de Tramos,0,134.66,296.365,9749667.66,20.18,59.806457,20.18
+Enero-julio 2025,Zacatecas,CRU,CRT,Conservacion Rutinaria de Tramos,60,190.08,295.48,10034659.26,34.57,102.147436,34.57
+Enero-julio 2025,Zacatecas,GOP,GOP,Gastos de Operacion,sin dato,sin dato,sin dato,,,,
+Enero-julio 2025,Zacatecas,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,669,10242651.64,17.49,117.0081,17.49
+Enero-julio 2025,Zacatecas,SEH,SEH,Señalamiento Horizontal,sin dato,sin dato,655,10141884.23,19.73,129.2315,19.73
+Enero-julio 2025,Zacatecas,SEV/BP,SEV,Señalamiento Vertical/Barrera de Proteccion,sin dato,sin dato,1042,4978558.27,44.89,467.7538,50.0
+Enero-julio 2025,Zacatecas,CRP,CRP,Conservacion Rutinaria de Puentes,sin dato,sin dato,220,3210119.93,37.66,82.852,37.66

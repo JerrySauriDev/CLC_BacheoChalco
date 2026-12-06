@@ -1,0 +1,21 @@
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/settings.json
+# Entornos y cachés
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+# Datos privados y respaldos
+datos_privados/*
+!datos_privados/.gitkeep
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.log

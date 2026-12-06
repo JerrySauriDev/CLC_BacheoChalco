@@ -1,0 +1,1 @@
+"""Visualización analítica interna."""
