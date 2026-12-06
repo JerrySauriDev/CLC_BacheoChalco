@@ -81,7 +81,7 @@ def mostrar_reporte_demo():
     st.caption('Ubica un desperfecto de práctica; no se envía una solicitud oficial.')
     punto, origen, via, confirmar_via = capturar_ubicacion()
     st.subheader('3. Indica qué observaste')
-    a,b = st.columns(2, wrap=True)
+    a,b = st.columns(2, gap='small',wrap=True)
     with a:
         tipo = st.pills('¿Qué tipo de daño observaste?',m.TIPOS_CIUDADANOS,selection_mode='single',key=P+'tipo')
         if tipo: st.caption(f'**{tipo}:** {descripcion_ciudadana(tipo)}')
