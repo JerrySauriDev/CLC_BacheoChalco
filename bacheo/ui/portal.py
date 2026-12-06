@@ -493,7 +493,7 @@ def pagina_seguimiento():
         from bacheo.demo.vistas import mostrar_seguimiento_demo
         mostrar_seguimiento_demo()
         st.divider()
-        st.caption('La siguiente consulta es independiente: folios CLC o BI anteriores de la copia pública, no folios DEMO.')
+        st.caption('La siguiente consulta es independiente: folios CLC, no folios DEMO.')
     encabezado('Consulta el estado de tu reporte','Estado, semáforo y resultado de la intervención, cuando estén disponibles.')
     with st.form('buscar_folio'):
         folio_txt=st.text_input('Folio',value=st.session_state.get('folio_creado',''),
