@@ -13,10 +13,10 @@ from bacheo.ui.componentes import indicadores_compactos, semaforo_prioridades
 from bacheo.utilidades.catalogo_sict import descripcion_ciudadana, descripcion_percepcion
 
 P = m.PREFIJO
-CONTEXTO_DEMO = ('En la versión en línea puedes practicar como ciudadano y técnico con avisos simulados, '
-                    'temporales y propios de tu sesión. El mapa puede usar ubicaciones reales y el GPS y la fotografía son opcionales; evita domicilios, rostros, placas y datos personales. '
-                    'Los ejercicios no se envían al municipio ni a SQL Server, SSIS o SSAS; '
-                    'pueden perderse al recargar o cerrar la sesión. El análisis de práctica usa Python.')
+CONTEXTO_DEMO = ('Esta demostración interactiva es un espacio de práctica para explorar el flujo técnico de gestión vial. '
+                    'Los registros de práctica se guardan únicamente en la sesión actual. '
+                    'No se envía información a SQL Server ni al archivo municipal. '
+                    'Los folios de práctica son ficticios y no constituyen solicitudes oficiales. ')
 
 # Acceso al estado de la sesión de práctica.
 def _estado():
