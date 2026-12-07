@@ -1,8 +1,6 @@
 # Cuando la calle cuesta: la ciencia de datos en el impacto social
 
-## Bacheo Inteligente · Chalco, Estado de México
-
-Bacheo Inteligente es un prototipo universitario para explorar cómo se puede documentar el camino de un reporte ciudadano: desde ubicar un desperfecto vial hasta registrar su inspección, prioridad y posible mantenimiento. La aplicación combina una interfaz web, cartografía, análisis de datos y, en su ejecución local para Windows, una base de datos SQL Server.
+Es un prototipo universitario para explorar cómo se puede documentar el camino de un reporte ciudadano: desde ubicar un desperfecto vial hasta registrar su inspección, prioridad y posible mantenimiento. La aplicación combina una interfaz web, cartografía, análisis de datos y, en su ejecución local para Windows, una base de datos SQL Server.
 
 > **Importante:** no es un servicio municipal oficial ni sustituye una inspección profesional. Los reportes, prioridades, mediciones y costos del prototipo no demuestran obras realizadas ni impacto social. La prioridad es una decisión documentada de atención; no es una probabilidad de accidente.
 

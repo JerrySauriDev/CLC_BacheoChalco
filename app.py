@@ -1,8 +1,5 @@
 # Cuando la calle cuesta: La ciencia de datos en el impacto social
-# Bacheo Inteligente | UNRC - Unidad Académica Chalco
-# Licenciatura en Ciencias de Datos para Negocios | Edición académica V6.0
-# Punto de entrada: configura la página y conecta la interfaz con los módulos del proyecto.
-
+# UNRC - Licenciatura en Ciencias de Datos para Negocios
 import streamlit as st
 
 # Configuración de la página
