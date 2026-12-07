@@ -152,7 +152,7 @@ def mostrar_seguimiento_demo():
             _estado_folio(r)
             st.write(r['descripcion'])
             mostrar_ubicacion_reporte(r,clave='seguimiento')
-            st.caption('La prioridad es una decisión humana simulada, no un diagnóstico ni una probabilidad de accidente.')
+            st.caption('La prioridad se toma por una decisión con criterios, no un diagnóstico ni una probabilidad de accidente.')
 
 # Formulario de mediciones, severidad y prioridad.
 def _inspeccion(e):

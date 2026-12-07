@@ -96,9 +96,9 @@ def pagina_inicio():
     if os.name != 'nt':
         from bacheo.demo.vistas import mostrar_resumen_ciudadano
         mostrar_resumen_ciudadano()
-    with st.expander('Del aviso al mantenimiento'):
+    with st.expander('Del reporte al mantenimiento'):
         if os.name != 'nt':
-            st.write('Crea un aviso de práctica, conserva el folio DEMO y prueba la inspección, la prioridad y el mantenimiento desde Acerca de.')
+            st.write('Crea un reporte de práctica, conserva el folio DEMO y prueba la inspección, la prioridad y el mantenimiento desde Acerca de.')
         else:
             st.write('Reporta el daño con GPS o mapa, conserva tu folio y consulta su seguimiento. El personal técnico realiza las mediciones, evalúa prioridades y documenta intervenciones preventivas o correctivas.')
 
