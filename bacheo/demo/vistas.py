@@ -10,6 +10,8 @@ from bacheo.demo.mapa_ui import capturar_ubicacion, mostrar_ubicacion_reporte
 from bacheo.ui.fotografias import elegir_fotografia
 from bacheo.datos.integral_analisis import integrar
 from bacheo.ui.componentes import indicadores_compactos, semaforo_prioridades
+from bacheo.datos.priorizacion import priorizacion_demo
+from bacheo.analitica.priorizacion_ui import mostrar_orden
 from bacheo.utilidades.catalogo_sict import descripcion_ciudadana, descripcion_percepcion
 
 P = m.PREFIJO
@@ -81,7 +83,7 @@ def mostrar_reporte_demo():
     st.caption('Ubica un desperfecto de práctica; no se envía una solicitud oficial.')
     punto, origen, via, confirmar_via = capturar_ubicacion()
     st.subheader('3. Indica qué observaste')
-    a,b = st.columns(2, gap='small',wrap=True)
+    a,b = st.columns(2, gap='small')
     with a:
         tipo = st.pills('¿Qué tipo de daño observaste?',m.TIPOS_CIUDADANOS,selection_mode='single',key=P+'tipo')
         if tipo: st.caption(f'**{tipo}:** {descripcion_ciudadana(tipo)}')
@@ -165,7 +167,7 @@ def _inspeccion(e):
     with st.form(P+'inspeccion_form'):
         texto = st.text_area('Secciones transversales: posición (m); área (m²)',value='0;0.030\n0.5;0.050\n1;0.040',max_chars=4000,key=P+'secciones')
         st.caption('Ejemplo ficticio editable. Primera posición 0; las posiciones deben aumentar. Usa punto decimal.')
-        a,b = st.columns(2, wrap=True)
+        a,b = st.columns(2)
         with a: sev = st.selectbox('Severidad técnica simulada',m.NIVELES,index=1,key=P+'sev')
         with b: pri = st.selectbox('Prioridad de atención simulada',m.NIVELES,index=1,key=P+'pri')
         criterio = st.text_area('Justificación de prioridad (mínimo 20 caracteres)',max_chars=800,key=P+'criterio_ins')
@@ -260,6 +262,10 @@ def _operativa(e):
 def _resumen(e):
     st.subheader('Inteligencia de negocios · ejercicio')
     st.caption('Indicadores de práctica calculados en Python, independientes de SQL Server.')
+    # El orden se vuelve a calcular a partir de la información de esta sesión.
+    resultado = priorizacion_demo(e)
+    mostrar_orden(resultado, demo=True)
+    st.divider()
     _kpis(m.resumen(e),'Actividad del ejercicio')
     conteos={n:sum(r['prioridad']==n for r in e['reportes']) for n in (*m.NIVELES,'PENDIENTE')}
     st.markdown(semaforo_prioridades(conteos),unsafe_allow_html=True)
@@ -279,7 +285,7 @@ def _explorar(e):
     st.subheader('Desglose temporal y territorial · ejercicio')
     st.caption('Agrupaciones de los registros de práctica en Python.')
     medida=st.selectbox('Medida',m.MEDIDAS,key=P+'medida')
-    a,b=st.columns(2,wrap=True)
+    a,b=st.columns(2)
     with a: t=st.selectbox('Nivel temporal',('Sin filtro','Año','Trimestre','Mes','Fecha'),key=P+'tiempo')
     with b: z=st.selectbox('Nivel territorial de práctica',('Sin filtro','Sector','Vialidad'),key=P+'territorio')
     filas=m.explorar(e,medida,t,z)
@@ -347,7 +353,7 @@ def mostrar_centro_demo():
             st.session_state[P+'confirmar_reset']=True
     if st.session_state.get(P+'confirmar_reset'):
         st.warning('Se borrarán únicamente los avisos, inspecciones y costos ficticios de esta sesión.')
-        c,d=st.columns(2,wrap=True)
+        c,d=st.columns(2)
         with c:
             if st.button('Confirmar reinicio',type='primary',key=P+'confirmar'):
                 m.reiniciar(st.session_state)
@@ -371,7 +377,7 @@ def mostrar_centro_demo():
             except ValueError as exc:
                 st.warning(str(exc))
     for inicio in (0,2):
-        for indice,col in enumerate(st.columns(2,gap='small',wrap=True),start=inicio):
+        for indice,col in enumerate(st.columns(2,gap='small'),start=inicio):
             with col: _tarjeta(indice)
     with st.container(border=True):
         st.subheader('Resumen de actividad de tu ejercicio')

@@ -88,7 +88,7 @@ def consultar_folio(folio):
                             s.tratamiento_ejecutado, s.fecha_reparacion
                      FROM dbo.v_seguimiento_ciudadano_v31 s
                      JOIN dbo.reporte r ON r.folio=s.folio
-                     WHERE (r.folio=? OR r.folio_clc=?)''', folio, folio)
+                     WHERE r.folio_clc=?''', folio)
         fila = c.fetchone()
         if not fila:
             return None
@@ -194,7 +194,7 @@ def localizacion_por_folio(folio):
                             gr.vialidad_sugerida,gr.confirmado_ciudadano,gr.distancia_m
                      FROM dbo.reporte r LEFT JOIN dbo.georreferencia_reporte_v33 gr
                       ON gr.id_reporte=r.id_reporte
-                     WHERE (r.folio=? OR r.folio_clc=?) AND r.validacion<>N'RECHAZADO' ''', folio, folio)
+                     WHERE r.folio_clc=? AND r.validacion<>N'RECHAZADO' ''', folio)
         x=c.fetchone()
         if not x: return None
         return {'lat':float(x[0]) if x[0] is not None else None,
@@ -206,7 +206,7 @@ def localizacion_por_folio(folio):
 def guardar_georreferencia(folio, vialidad=None, osm_way_id=None, distancia=None, confirmado=False):
     with transaccion() as con:
         c=con.cursor()
-        c.execute('SELECT id_reporte FROM dbo.reporte WHERE folio=? OR folio_clc=?',folio,folio)
+        c.execute('SELECT id_reporte FROM dbo.reporte WHERE folio_clc=?',folio)
         fila=c.fetchone()
         if not fila: raise ValueError('No existe el folio.')
         c.execute('''INSERT dbo.georreferencia_reporte_v33
@@ -224,7 +224,7 @@ def registrar_evidencia(archivo_ruta, *, folio=None, id_observacion=None, id_man
         c=con.cursor()
         id_rep=None
         if folio:
-            c.execute('SELECT id_reporte FROM dbo.reporte WHERE folio=? OR folio_clc=?',folio,folio)
+            c.execute('SELECT id_reporte FROM dbo.reporte WHERE folio_clc=?',folio)
             r=c.fetchone()
             if not r: raise ValueError('No existe el folio de la fotografía.')
             id_rep=int(r[0])
@@ -243,9 +243,9 @@ def foto_final_publicada(folio):
                      JOIN dbo.mantenimiento m ON m.id_mantenimiento=mb.id_mantenimiento
                      JOIN dbo.fuente f ON f.id_fuente=m.id_fuente
                      JOIN dbo.evidencia e ON e.id_mantenimiento=m.id_mantenimiento
-                     WHERE (r.folio=? OR r.folio_clc=?) AND r.estado_atencion=N'FINALIZADO'
+                     WHERE r.folio_clc=? AND r.estado_atencion=N'FINALIZADO'
                        AND m.estado=N'EJECUTADO' AND f.tipo_fuente<>N'SIMULACION'
                        AND e.revision_privacidad=N'APROBADA'
-                     ORDER BY m.fecha_ejecucion DESC,e.id_evidencia DESC''',folio,folio)
+                     ORDER BY m.fecha_ejecucion DESC,e.id_evidencia DESC''',folio)
         r=c.fetchone()
         return str(r[0]) if r else None

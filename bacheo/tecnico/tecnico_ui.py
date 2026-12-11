@@ -273,7 +273,7 @@ def panel_tecnico():
             profundidad_confirmada=False
             puntos=None
             if captar:
-                co1,co2=st.columns(2,wrap=True)
+                co1,co2=st.columns(2)
                 with co1:
                     largo=st.number_input('Largo (m)',min_value=0.0,value=0.0,step=.1,format='%.3f',key=f'largo_{id_r}')
                     ancho=st.number_input('Ancho (m)',min_value=0.0,value=0.0,step=.1,format='%.3f',key=f'ancho_{id_r}')
@@ -485,7 +485,7 @@ def panel_tecnico():
                 st.dataframe(pd.DataFrame([medidas]).astype(str),use_container_width=True,hide_index=True)
                 if medidas.get('largo_m') is None:
                     st.caption('Esta inspección aún no contiene medidas. Regístralas aquí sin reemplazar la inspección.')
-                    a1,a2,a3=st.columns(3, wrap=True)
+                    a1,a2,a3=st.columns(3)
                     with a1:
                         largo2=st.number_input('Largo (m)',min_value=0.0,value=0.0,step=.1,format='%.3f',key='l2')
                         ancho2=st.number_input('Ancho (m)',min_value=0.0,value=0.0,step=.1,format='%.3f',key='a2')

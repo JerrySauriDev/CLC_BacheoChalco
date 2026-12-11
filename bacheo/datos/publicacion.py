@@ -2,7 +2,7 @@
 from __future__ import annotations
 import json
 from pathlib import Path
-from bacheo.utilidades.folios import folio_clc_desde_bi, alias_folio
+from bacheo.utilidades.folios import validar_codigo
 
 ARCHIVO_PUBLICO = Path(__file__).resolve().parents[2] / 'datos_publicos' / 'expedientes_publicos.json'
 
@@ -26,20 +26,25 @@ def leer_copia_publica() -> dict:
                     or item.get('lat') is None or item.get('lon') is None):
                 continue
             try:
+                folio = validar_codigo(str(item['folio']))
                 lat, lon = float(item['lat']), float(item['lon'])
                 if not (18 < lat < 21 and -101 < lon < -97):
                     continue
             except (TypeError, ValueError):
                 continue
-            validos.append({**item, 'folio': folio_clc_desde_bi(item['folio'], item.get('fecha')),
+            validos.append({**item, 'folio': folio,
                             'lat': lat, 'lon': lon})
         return {'generado_utc': datos.get('generado_utc'), 'registros': validos}
     except (OSError, ValueError, TypeError, json.JSONDecodeError):
         return {'generado_utc': None, 'registros': []}
 
-# Búsqueda por folio actual o equivalente histórico.
+# Búsqueda por folio CLC en la copia pública.
 def buscar_folio_en_copia(folio: str) -> dict | None:
+    try:
+        codigo = validar_codigo(folio)
+    except ValueError:
+        return None
     for item in leer_copia_publica()['registros']:
-        if str(folio).strip().upper() in alias_folio(item.get('folio'), item.get('fecha')):
+        if codigo == item['folio']:
             return item
     return None

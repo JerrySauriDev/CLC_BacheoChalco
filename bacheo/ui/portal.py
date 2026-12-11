@@ -232,7 +232,7 @@ def pagina_mapa():
                 fechas = [r['fecha'] for r in todos if r['fecha'] is not None]
                 if fechas:
                     min_fecha, max_fecha = min(fechas), max(fechas)
-                    f1, f2 = st.columns(2, wrap=True)
+                    f1, f2 = st.columns(2)
                     with f1:
                         desde = st.date_input('Desde', value=min_fecha,
                                               key='mapa_fecha_desde')
@@ -546,7 +546,7 @@ def pagina_seguimiento():
                            + str(st.session_state['folio_fuente_copia'])
                            + '. No representa seguimiento en tiempo real.')
             st.success(f"Reporte {res['folio']}")
-            uno,dos=st.columns(2, wrap=True)
+            uno,dos=st.columns(2)
             with uno:
                 st.markdown(indicadores_compactos([
                     ('Estado del reporte', (res.get('estado_atencion') or 'SIN REGISTRO').replace('_', ' ').capitalize()),

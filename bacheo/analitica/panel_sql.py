@@ -7,6 +7,7 @@ import pandas as pd
 import streamlit as st
 from bacheo.datos.resumen_sql import cargar_resumen
 from bacheo.ui.componentes import indicadores_compactos
+from bacheo.analitica.priorizacion_ui import mostrar_orden_local
 
 LOG = logging.getLogger(__name__)
 # Funciones auxiliares para presentar los valores de las consultas.
@@ -27,6 +28,9 @@ def porcentaje(valor):
 def mostrar_panel_sql():
     st.header('Inteligencia de negocios')
     st.info('Los indicadores incluyen registros de prueba. No equivalen a estadísticas municipales ni a impacto social demostrado.')
+    # El orden de atención utiliza las evaluaciones técnicas vigentes.
+    mostrar_orden_local()
+    st.divider()
     clave = 'bi_sql_resultados'
     if st.button('Consultar / actualizar indicadores'):
         st.session_state.pop(clave, None)
@@ -88,7 +92,7 @@ def mostrar_panel_sql():
         st.metric('Volumen técnico agregado', formato(medida(integral, 'Volumen Tecnico m3'), 6, ' m³'))
         st.caption('La suma de cálculos puede incluir varias mediciones del mismo bache. No representa material utilizado ni volumen físico único.')
         st.subheader('Calidad de evidencia')
-        a, b = st.columns(2, wrap=True)
+        a, b = st.columns(2)
         a.metric('Inspecciones observadas y validadas', porcentaje(calidad['inspecciones']), border=True)
         b.metric('Cálculos observados y validados', porcentaje(calidad['calculos']), border=True)
         st.caption('Los porcentajes expresan proporciones de registros observados y validados respecto al total. No miden exactitud matemática ni cobertura territorial. Sin registros, la proporción no está definida.')

@@ -39,7 +39,7 @@ def capturar_ubicacion():
                 st.caption('No se obtuvo la ubicación. Revisa el permiso o selecciona el punto en el mapa.')
             if gps and s.get(P+'origen')=='DISPOSITIVO' and gps[2] is not None:
                 st.caption(f'Precisión estimada: ±{gps[2]:.0f} m. Revisa el marcador.')
-    a,b=st.columns([1.8,1],gap='medium',wrap=True)
+    a,b=st.columns([1.8,1],gap='medium')
     with a:
         punto=s.get(P+'punto')
         retorno=mapa_clic(crear_mapa(centro=punto or CHALCO_CENTRO,zoom=15,seleccion=punto),

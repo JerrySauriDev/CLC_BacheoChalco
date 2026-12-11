@@ -9,7 +9,7 @@ from __future__ import annotations
 from collections import Counter
 from datetime import date, datetime
 from typing import Iterable
-from bacheo.utilidades.folios import alias_folio, BI_RE, CLC_RE
+from bacheo.utilidades.folios import CLC_RE
 
 # Interpretación de las fechas sin completar valores ausentes.
 def interpretar_fecha(valor):
@@ -76,21 +76,14 @@ def filtrar_registros(registros, *, folio='', estados=None, prioridades=None, zo
     zonas = set(zonas or [])
     salida = []
     for r in registros:
-        # Solo los folios del prototipo tienen equivalencias CLC y BI.
-        if r['origen'] == 'Prototipo':
-            codigos = alias_folio(r['folio'], r.get('fecha'))
-        else:
-            codigos = (r['folio'].upper(),)
+        # El folio completo del prototipo se compara de forma exacta.
+        codigo = r['folio'].upper()
         if folio:
-            completo = r['origen'] == 'Prototipo' and (BI_RE.fullmatch(folio) or CLC_RE.fullmatch(folio))
+            completo = r['origen'] == 'Prototipo' and CLC_RE.fullmatch(folio)
             if completo:
-                coincide = folio in codigos
+                coincide = folio == codigo
             else:
-                coincide = False
-                for codigo in codigos:
-                    if folio in codigo:
-                        coincide = True
-                        break
+                coincide = folio in codigo
             if not coincide:
                 continue
         # Se descartan los registros que no cumplen los filtros activos.
