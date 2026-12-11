@@ -97,7 +97,7 @@ def mostrar_panel_sql():
         b.metric('Cálculos observados y validados', porcentaje(calidad['calculos']), border=True)
         st.caption('Los porcentajes expresan proporciones de registros observados y validados respecto al total. No miden exactitud matemática ni cobertura territorial. Sin registros, la proporción no está definida.')
         with st.expander('Desglose por tiempo y territorio'):
-            st.caption('Reportes por mes, vialidad vinculada y fuente. Son avisos, no daños únicos.')
+            st.caption('Reportes por mes, vialidad vinculada y fuente. No equivalen a daños únicos.')
             if datos['desglose']:
                 st.dataframe(pd.DataFrame(datos['desglose']), hide_index=True, width='stretch')
             else:

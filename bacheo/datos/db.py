@@ -47,7 +47,7 @@ def comprobar_conexion():
             raise RuntimeError('Faltan el procedimiento de reportes o la vista de seguimiento V3.1.')
     return True
 
-# Guardado del aviso y recuperación del folio asignado por la base.
+# Guardado del reporte y recuperación del folio asignado por la base.
 def registrar_reporte(datos):
     """SQL Server crea la identidad; devuelve su folio CLC en la misma transacción."""
     with transaccion() as db:
@@ -202,7 +202,7 @@ def localizacion_por_folio(folio):
                 'referencia':x[2], 'vialidad_sugerida':x[3],
                 'confirmado_ciudadano':bool(x[4]), 'distancia_m':x[5]}
 
-# Guardado de los datos de ubicación asociados al aviso.
+# Guardado de los datos de ubicación asociados al reporte.
 def guardar_georreferencia(folio, vialidad=None, osm_way_id=None, distancia=None, confirmado=False):
     with transaccion() as con:
         c=con.cursor()

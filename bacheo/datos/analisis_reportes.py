@@ -112,7 +112,7 @@ def serie_mensual(registros):
     return sorted(c.items())
 
 def resumen(registros):
-    # Contadores independientes: los avisos no equivalen a daños físicos únicos.
+    # Contadores independientes: los reportes no equivalen a daños físicos únicos.
     total = len(registros)
     finalizados = 0
     alta = 0

@@ -3,7 +3,7 @@
 from .priorizacion import ordenar_atencion
 from .resumen_sql import _filas
 
-# Un daño vinculado se cuenta una sola vez; un aviso sin vínculo se revisa por separado.
+# Un daño vinculado se cuenta una sola vez; un reporte sin vínculo se revisa por separado.
 # La evaluación debe ser observada, validada y corresponder a la última inspección
 # no simulada del mismo daño. Una inspección posterior obliga a revisar la prioridad.
 SQL_PRIORIZACION = '''WITH activos AS (
@@ -15,12 +15,12 @@ SQL_PRIORIZACION = '''WITH activos AS (
            ) AS fila,
            COUNT(*) OVER (
                PARTITION BY r.id_bache, CASE WHEN r.id_bache IS NULL THEN r.id_reporte ELSE 0 END
-           ) AS avisos
+           ) AS reportes
     FROM dbo.reporte r JOIN dbo.fuente f ON f.id_fuente=r.id_fuente
     WHERE r.validacion<>N'RECHAZADO' AND f.tipo_fuente<>N'SIMULACION'
       AND r.estado_atencion NOT IN (N'FINALIZADO',N'DESCARTADO')
 )
-SELECT a.folio_clc AS folio, a.fecha_recepcion AS fecha, a.avisos,
+SELECT a.folio_clc AS folio, a.fecha_recepcion AS fecha, a.reportes,
        a.id_bache, b.estado_fisico,
        COALESCE(v.nombre, a.ubicacion_referencia, N'Sin vialidad confirmada') AS vialidad,
        o.id_observacion, o.naturaleza AS naturaleza_obs, o.validacion AS validacion_obs,

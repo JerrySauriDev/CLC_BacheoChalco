@@ -85,10 +85,10 @@ def panel_tecnico():
     id_r=st.selectbox('Reporte que deseas trabajar',list(nombres),format_func=lambda k:nombres[k])
     reporte=next(r for r in reportes if r['id_reporte']==id_r)
     st.caption(f"Validación: {reporte['validacion']} | Bache vinculado: {reporte['id_bache'] or 'pendiente'}")
-    st.write('Descripción del aviso:',reporte['descripcion'] or 'Sin descripción')
+    st.write('Descripción del reporte:',reporte['descripcion'] or 'Sin descripción')
     tabs=st.tabs(['Bandeja','Semáforo','Vialidad y bache','Inspección y medidas','Integral por secciones','Medidas registradas','Mantenimiento y cierre'])
 
-    # Bandeja: datos del aviso y ubicación ciudadana.
+    # Bandeja: datos del reporte y ubicación ciudadana.
     with tabs[0]:
         st.write('**Ubicación del reporte**')
         if reporte['latitud_reportada'] is not None and reporte['longitud_reportada'] is not None:
@@ -117,7 +117,7 @@ def panel_tecnico():
         etapa=st.selectbox('Etapa de la evaluación',['PRELIMINAR','TECNICA'])
         nivel=st.pills('Prioridad de atención', ['BAJA','MEDIA','ALTA'],
                         selection_mode='single', key=f'prioridad_nivel_elegido_{id_r}',
-                        help='La prioridad la decide y justifica el encargado; no se calcula desde el aviso ciudadano.')
+                        help='La prioridad la decide y justifica el encargado; no se calcula desde el reporte ciudadano.')
         prioridad_naturaleza=st.radio('Procedencia de la evaluación',['SIMULADO','OBSERVADO'],horizontal=True,
                     help='SIMULADO: solo para pruebas académicas. OBSERVADO: exige evidencia y revisión reales.')
         observacion=None
@@ -156,7 +156,7 @@ def panel_tecnico():
         if historial:
             st.dataframe(historial,hide_index=True,use_container_width=True)
 
-    # Vialidad y bache: vinculación del aviso a la referencia operativa.
+    # Vialidad y bache: vinculación del reporte a la referencia operativa.
     with tabs[2]:
         st.write('**Confirmación del daño físico**')
         if reporte['id_bache']:
@@ -284,9 +284,9 @@ def panel_tecnico():
                     metodo_med=st.text_input('Método de medición',max_chars=120,
                         placeholder='Ej. cinta métrica y perfil de secciones',key=f'metodo_{id_r}')
                 medidas=(largo,ancho,prof_media,prof_max,area,metodo_med)
-                aviso=tdb.advertencia_profundidad(prof_max)
-                if aviso:
-                    st.warning(aviso)
+                advertencia=tdb.advertencia_profundidad(prof_max)
+                if advertencia:
+                    st.warning(advertencia)
                     profundidad_confirmada=st.checkbox('Revisé las unidades y confirmo esta profundidad',
                         key=f'revisar_prof_{id_r}_{prof_max:.4f}')
                 if area>0 and prof_media>0:
@@ -496,9 +496,9 @@ def panel_tecnico():
                         area2=st.number_input('Área delimitada (m²)',min_value=0.0,value=0.0,step=.01,format='%.4f',key='ar2')
                     metodo2=st.text_input('Método de medición',key='met2')
                     confirmar_med2=False
-                    aviso2=tdb.advertencia_profundidad(max2)
-                    if aviso2:
-                        st.warning(aviso2)
+                    advertencia2=tdb.advertencia_profundidad(max2)
+                    if advertencia2:
+                        st.warning(advertencia2)
                         confirmar_med2=st.checkbox('Revisé las unidades y confirmo esta profundidad',
                             key=f'revisar_med_{id_obs}_{max2:.4f}')
                     if st.button('Guardar mediciones verificadas'):

@@ -55,7 +55,7 @@ def _limite(filas):
     if len(filas) >= LIMITE:
         raise ValueError('Se alcanzó el límite de 40 registros de esta clase. Reinicia el ejercicio si deseas continuar.')
 
-# Validación y creación del aviso ficticio.
+# Validación y creación del reporte ficticio.
 def crear_reporte(e, zona, via, tipo, grado, fecha, *, punto=None, origen=None,
                     foto=None, observacion='', confirmar_via=False):
     if punto is None:
@@ -73,10 +73,10 @@ def crear_reporte(e, zona, via, tipo, grado, fecha, *, punto=None, origen=None,
         zona = 'Sin sector asignado'  # No inferir colonia por coordenadas.
     imagen = foto_temporal(foto)
     if fecha_valida(fecha) > date.today().isoformat():
-        raise ValueError('El aviso de práctica no puede tener una fecha futura.')
+        raise ValueError('El reporte de práctica no puede tener una fecha futura.')
     descripcion = componer_descripcion_ciudadana(tipo, grado, observacion)
     datos = {'zona': zona, 'via': via, 'tipo': tipo, 'grado': grado, 'fecha': fecha_valida(fecha), 'descripcion': descripcion, 'punto': punto, 'origen': origen, 'foto': imagen}
-    # Un doble clic idéntico no crea otro aviso. Es una regla del ejercicio, no del portal real.
+    # Un doble clic idéntico no crea otro reporte. Es una regla del ejercicio, no del portal real.
     for r in e['reportes']:
         if all(r.get(k) == v for k,v in datos.items()) and r['estado'] != 'FINALIZADO':
             e['ultimo'] = r['folio']

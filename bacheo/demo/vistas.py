@@ -58,7 +58,7 @@ def _seleccionar(e, clave, filtro=lambda r: True):
         if filtro(registro):
             opciones.append(registro['folio'])
     if not opciones:
-        st.caption('No hay folios disponibles para esta operación. Crea un aviso de práctica o revisa su estado.')
+        st.caption('No hay folios disponibles para esta operación. Crea un reporte de práctica o revisa su estado.')
         return None
     return st.selectbox('Folio de práctica', opciones, key=P+clave,
                         format_func=lambda f: f'{f} · {m.reporte(e,f)["via"]}')
@@ -70,8 +70,8 @@ def mostrar_resumen_ciudadano():
         return
     with st.container(border=True):
         st.subheader('Tu ejercicio de demostración')
-        st.caption('Avisos de práctica de esta sesión; no se mezclan con el archivo municipal ni el extracto público.')
-        _kpis([('Avisos de práctica',len(e['reportes'])), ('Finalizados de prueba',sum(r['estado']=='FINALIZADO' for r in e['reportes']))], 'Tu sesión de práctica')
+        st.caption('Reportes de práctica de esta sesión; no se mezclan con el archivo municipal ni el extracto público.')
+        _kpis([('Reportes de práctica',len(e['reportes'])), ('Finalizados de prueba',sum(r['estado']=='FINALIZADO' for r in e['reportes']))], 'Tu sesión de práctica')
         conteos = {n:sum(r['prioridad']==n for r in e['reportes']) for n in (*m.NIVELES,'PENDIENTE')}
         st.markdown(semaforo_prioridades(conteos), unsafe_allow_html=True)
         st.caption('Prioridades simuladas del ejercicio, no semáforos públicos.')
@@ -94,20 +94,20 @@ def mostrar_reporte_demo():
     st.caption('Fotografía temporal: evita rostros, placas y datos personales. La imagen se carga al servidor de práctica, no se publica.')
     foto=elegir_fotografia(P+'foto_ciudadana',titulo='Fotografía del daño (opcional)')
     with st.form(P+'reporte_form'):
-        fecha = st.date_input('Fecha del aviso de práctica',value=date.today(),max_value=date.today(),key=P+'fecha_reporte')
-        acepta = st.checkbox('Entiendo que este aviso es ficticio y no constituye una solicitud oficial.',key=P+'acepta')
-        guardar = st.form_submit_button('Registrar aviso de práctica',type='primary')
+        fecha = st.date_input('Fecha del reporte de práctica',value=date.today(),max_value=date.today(),key=P+'fecha_reporte')
+        acepta = st.checkbox('Entiendo que este reporte es ficticio y no constituye una solicitud oficial.',key=P+'acepta')
+        guardar = st.form_submit_button('Registrar reporte de práctica',type='primary')
     if guardar:
         try:
-            if not acepta: raise ValueError('Confirma el carácter demostrativo del aviso.')
+            if not acepta: raise ValueError('Confirma el carácter demostrativo del reporte.')
             if punto is None: raise ValueError('Selecciona el daño en el mapa antes de registrar.')
             f, nuevo = m.crear_reporte(e,None,via,tipo,grado,fecha,punto=punto,origen=origen,
                                         confirmar_via=confirmar_via,observacion=observacion,
                                         foto=foto.getvalue() if foto is not None else None)
             if nuevo:
-                st.success('Aviso de práctica registrado: '+f)
+                st.success('Reporte de práctica registrado: '+f)
             else:
-                st.warning('El aviso ya existe en tu sesión: '+f)
+                st.warning('El reporte ya existe en tu sesión: '+f)
         except ValueError as exc: st.warning(str(exc))
     if e['ultimo']:
         st.caption('Tu último folio de prueba (consérvalo mientras la sesión esté abierta):')
@@ -132,12 +132,12 @@ def _estado_folio(r):
         unsafe_allow_html=True,
     )
 
-# Consulta y seguimiento del aviso ficticio.
+# Consulta y seguimiento del reporte ficticio.
 def mostrar_seguimiento_demo():
     e = _estado()
     st.subheader('Seguimiento de tu ejercicio')
     if not e['reportes']:
-        st.caption('Todavía no tienes avisos de práctica. Puedes crear uno en Reportar daño.')
+        st.caption('Todavía no tienes reportes de práctica. Puedes crear uno en Reportar daño.')
         return
     with st.form(P+'buscar_form'):
         f = st.text_input('Folio DEMO',value=e['ultimo'],max_chars=40,key=P+'buscar_folio')
@@ -352,7 +352,7 @@ def mostrar_centro_demo():
         if st.button('Reiniciar mi demostración',key=P+'reset'):
             st.session_state[P+'confirmar_reset']=True
     if st.session_state.get(P+'confirmar_reset'):
-        st.warning('Se borrarán únicamente los avisos, inspecciones y costos ficticios de esta sesión.')
+        st.warning('Se borrarán únicamente los reportes, inspecciones y costos ficticios de esta sesión.')
         c,d=st.columns(2)
         with c:
             if st.button('Confirmar reinicio',type='primary',key=P+'confirmar'):
@@ -367,13 +367,13 @@ def mostrar_centro_demo():
         st.markdown('Espacio técnico · Demostración interactiva')
     if not e['reportes']:
         st.caption('Empieza con Reportar daño en el menú o crea un ejemplo ficticio aquí.')
-        if st.button('Crear aviso de ejemplo',key=P+'ejemplo'):
+        if st.button('Crear reporte de ejemplo',key=P+'ejemplo'):
             try:
                 f,nuevo=m.crear_reporte(e,m.ZONAS[0],m.VIAS[0],'Bache','Moderado',date.today())
                 if nuevo:
-                    st.success('Aviso ficticio listo: '+f)
+                    st.success('Reporte ficticio listo: '+f)
                 else:
-                    st.warning('El aviso ya existe en tu sesión: '+f)
+                    st.warning('El reporte ya existe en tu sesión: '+f)
             except ValueError as exc:
                 st.warning(str(exc))
     for inicio in (0,2):

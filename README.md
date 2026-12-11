@@ -17,11 +17,11 @@ El panel público y el mapa pueden mostrar por separado una copia histórica de 
 
 ## Cómo funciona el flujo
 
-### 1. La ciudadanía registra un aviso
+### 1. La ciudadanía registra un reporte
 
 La persona ubica el desperfecto en el mapa, usa opcionalmente el GPS o introduce coordenadas. Puede revisar una sugerencia de vialidad cercana, corregirla y confirmarla; la cercanía del punto no comprueba por sí sola cuál calle es la correcta. Después describe lo que observa y, si lo desea, adjunta una fotografía.
 
-En Windows, el aviso se envía a SQL Server y la aplicación muestra el folio CLC que devuelve la base. En la demostración, se genera un folio DEMO y el aviso solo existe en esa sesión. La descripción ciudadana representa una observación, no un diagnóstico técnico.
+En Windows, el reporte se envía a SQL Server y la aplicación muestra el folio CLC que devuelve la base. En la demostración, se genera un folio DEMO-CLC y el reporte solo existe en esa sesión. La descripción ciudadana representa una observación, no un diagnóstico técnico.
 
 ### 2. El personal técnico revisa el reporte
 
@@ -41,7 +41,7 @@ Aquí, `A` es el área de cada sección y `x` su posición longitudinal. Es una 
 
 El portal permite consultar un folio y mostrar los datos autorizados disponibles. La publicación distingue registros operativos de evidencia observada, validada y aprobada; una foto o una medición pendiente de revisión no se presenta como evidencia aprobada.
 
-El centro de gestión local incluye cuatro áreas: gestión de reportes e intervenciones, inteligencia de negocios, inspección y cálculo integral, y análisis de mantenimiento y costos. Los indicadores SQL se consultan cuando la persona los solicita. Las lecturas relacionadas usan una transacción con aislamiento `SERIALIZABLE` para procurar un corte consistente durante la consulta; ese nivel controla el comportamiento de lectura y bloqueo de SQL Server (Microsoft, 2026).
+El centro de gestión local incluye cuatro áreas: gestión de reportes e intervenciones, inteligencia de negocios, inspección y cálculo integral, y análisis de mantenimiento y costos. Los indicadores SQL se consultan cuando la persona los solicita. En Inteligencia de negocios, el orden de atención reúne los daños con prioridad técnica vigente, primero alta, después media y baja; la antigüedad del reporte desempata. Se distinguen los casos por verificar y los trabajos programados. En la demostración se aplica el mismo orden únicamente a los registros ficticios de la sesión. Las lecturas relacionadas usan una transacción con aislamiento `SERIALIZABLE` para procurar un corte consistente durante la consulta; ese nivel controla el comportamiento de lectura y bloqueo de SQL Server (Microsoft, 2026).
 
 El resumen cuenta cada tabla por separado. Sus conteos no deben sumarse como si tuvieran la misma granularidad. Las proporciones de calidad se calculan sobre registros observados y validados; si no hay denominador, se muestran como no disponibles, no como 0 %. El Data Warehouse se mantiene aparte de la interfaz: no se requiere SSAS, OLAP ni MDX para iniciar la aplicación.
 

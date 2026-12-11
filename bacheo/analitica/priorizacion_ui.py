@@ -17,8 +17,8 @@ def _tabla(filas, con_orden=False):
             registro['Orden'] = fila['orden']
         registro['Folio de referencia'] = fila['folio']
         registro['Vialidad'] = fila['vialidad']
-        registro['Fecha del aviso'] = str(fila['fecha'])
-        registro['Avisos agrupados'] = fila['avisos']
+        registro['Fecha del reporte'] = str(fila['fecha'])
+        registro['Reportes agrupados'] = fila['reportes']
         registro['Prioridad'] = fila['prioridad']
         registro['Justificación'] = fila['criterio'] or fila['motivo']
         if con_orden:
@@ -36,8 +36,8 @@ def mostrar_orden(resultado, *, demo=False):
     if demo:
         st.caption('Propuesta de práctica por folio ficticio; no corresponde a obras ni diagnósticos reales.')
     else:
-        st.caption('Propuesta por daño vinculado, con datos técnicos observados y validados. Los avisos sin vínculo se revisan individualmente.')
-    st.caption('Orden: alta → media → baja. A igual prioridad, primero el aviso activo más antiguo; el folio desempata coincidencias de fecha.')
+        st.caption('Propuesta por daño vinculado, con datos técnicos observados y validados. Los reportes sin vínculo se revisan individualmente.')
+    st.caption('Orden: alta → media → baja. A igual prioridad, primero el reporte activo más antiguo; el folio desempata coincidencias de fecha.')
     atencion = resultado['atencion']
     verificar = resultado['verificar']
     seguimiento = resultado['seguimiento']
@@ -48,12 +48,12 @@ def mostrar_orden(resultado, *, demo=False):
             st.markdown(f"**{primero['folio']} · Prioridad {primero['prioridad'].lower()}**")
             st.write(primero['vialidad'])
             st.write('Justificación:', primero['criterio'])
-            st.caption(f"Fecha del aviso de referencia: {primero['fecha']}. Folio de la evaluación: {primero['folio_evaluado']}.")
+            st.caption(f"Fecha del reporte de referencia: {primero['fecha']}. Folio de la evaluación: {primero['folio_evaluado']}.")
         _tabla(atencion, con_orden=True)
     else:
         st.caption('No hay casos con prioridad técnica vigente disponibles para ordenar.')
     if verificar:
-        st.warning('Hay avisos por verificar. Su riesgo no se conoce; revisar si requieren atención urgente antes de autorizar obras.')
+        st.warning('Hay reportes por verificar. Su riesgo no se conoce; revisar si requieren atención urgente antes de autorizar obras.')
     with st.expander(f'Por verificar ({len(verificar)})', expanded=bool(verificar)):
         _tabla(verificar)
     with st.expander(f'Intervenciones en seguimiento ({len(seguimiento)})'):

@@ -86,4 +86,4 @@ def mostrar_dashboard_publico():
                 niveles['PENDIENTE'] = len(registros)-sum(niveles.values())
                 st.markdown(semaforo_prioridades(niveles), unsafe_allow_html=True)
                 st.caption('Solo el extracto público revisado; no equivale al total de la base operativa.')
-        st.caption('No se consultan inspecciones, evaluaciones ni costos internos. La copia debe revisarse antes de publicar para excluir avisos ciudadanos de prueba.')
+        st.caption('No se consultan inspecciones, evaluaciones ni costos internos. La copia debe revisarse antes de publicar para excluir reportes ciudadanos de prueba.')

@@ -59,7 +59,7 @@ def priorizacion_demo(estado):
 
         fila = dict(folio=reporte['folio'], vialidad=reporte['via'], fecha=reporte['fecha'],
                     prioridad='PENDIENTE', criterio='', programada=programada,
-                    motivo='Requiere inspección de práctica', folio_evaluado=None, avisos=1)
+                    motivo='Requiere inspección de práctica', folio_evaluado=None, reportes=1)
         if ultima is not None:
             fila['prioridad'] = ultima['prioridad']
             fila['criterio'] = ultima['criterio']

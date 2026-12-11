@@ -102,7 +102,7 @@ def mostrar_mapa_sesion():
     filas=[r for r in (e or {}).get('reportes',[]) if r.get('punto')]
     if not filas: return
     with st.expander('Mapa de mi ejercicio',expanded=False):
-        st.caption('Únicamente tus avisos de práctica; no forman parte del mapa público.')
+        st.caption('Únicamente tus reportes de práctica; no forman parte del mapa público.')
         mapa=folium.Map(location=filas[-1]['punto'],zoom_start=15,control_scale=True)
         colores={'ALTA':'red','MEDIA':'orange','BAJA':'green','PENDIENTE':'blue'}
         for r in filas:

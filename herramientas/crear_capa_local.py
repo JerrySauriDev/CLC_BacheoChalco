@@ -112,7 +112,7 @@ def exportar_gpkg(archivo, salida, *, capa=None):
             except Exception as exc:
                 invalidas += 1
                 if invalidas <= 3:
-                    print(f'Aviso: geometría {index} omitida: {exc}', flush=True)
+                    print(f'Advertencia: geometría {index} omitida: {exc}', flush=True)
         if not elementos:
             raise ValueError('No quedaron calles con nombre. Comprueba la capa y sus atributos.')
         salida.parent.mkdir(parents=True, exist_ok=True)

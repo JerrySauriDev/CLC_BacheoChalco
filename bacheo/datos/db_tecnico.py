@@ -23,9 +23,9 @@ def advertencia_profundidad(profundidad_maxima):
     return None
 
 def revisar_profundidad(profundidad_maxima, confirmada=False):
-    aviso = advertencia_profundidad(profundidad_maxima)
-    if aviso and not confirmada:
-        raise ValueError(aviso + ' Confirma expresamente la revisión.')
+    advertencia = advertencia_profundidad(profundidad_maxima)
+    if advertencia and not confirmada:
+        raise ValueError(advertencia + ' Confirma expresamente la revisión.')
 
 def _validar_importe(valor, etiqueta):
     if valor is not None and (not math.isfinite(float(valor)) or float(valor) < 0):

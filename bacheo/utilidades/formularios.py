@@ -27,9 +27,9 @@ def _limpiar(texto):
     """Reúne los espacios para un registro compacto y sin saltos accidentales."""
     return ' '.join(str(texto or '').split())
 
-# Construimos la descripción del aviso a partir de las opciones seleccionadas.
+# Construimos la descripción del reporte a partir de las opciones seleccionadas.
 def componer_descripcion_ciudadana(tipo, grado, observacion=''):
-    """Descripción original del aviso, no clasificación de ingeniería.
+    """Descripción original del reporte, no clasificación de ingeniería.
 
     La estructura se almacena en dbo.reporte.descripcion existente; no necesita
     una migración SQL, y queda identificada como percepción ciudadana.
@@ -41,7 +41,7 @@ def componer_descripcion_ciudadana(tipo, grado, observacion=''):
     nota = _limpiar(observacion)
     if len(nota) > 700:
         raise ValueError('La observación debe tener como máximo 700 caracteres.')
-    resultado = (f'Aviso ciudadano · Tipo observado: {tipo}. '
+    resultado = (f'Reporte ciudadano · Tipo observado: {tipo}. '
                     f'Estado percibido: {grado}.')
     if nota:
         resultado += f' Observación: {nota}'
