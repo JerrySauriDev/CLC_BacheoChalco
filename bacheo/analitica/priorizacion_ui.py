@@ -80,5 +80,7 @@ def mostrar_orden_local():
         resultado, hora = st.session_state[clave]
         st.caption(f'Corte de consulta: {hora}. Actualiza después de registrar cambios.')
         mostrar_orden(resultado)
+        from bacheo.analitica.contexto_ui import mostrar_contexto_local
+        mostrar_contexto_local(resultado)
     else:
         st.caption('Consulta el orden de atención para ver la primera recomendación.')

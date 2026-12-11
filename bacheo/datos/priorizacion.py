@@ -60,6 +60,10 @@ def priorizacion_demo(estado):
         fila = dict(folio=reporte['folio'], vialidad=reporte['via'], fecha=reporte['fecha'],
                     prioridad='PENDIENTE', criterio='', programada=programada,
                     motivo='Requiere inspección de práctica', folio_evaluado=None, reportes=1)
+        # Coordenadas del ejercicio, si se registraron en el mapa.
+        punto = reporte.get('punto')
+        if punto is not None:
+            fila['latitud'], fila['longitud'] = punto
         if ultima is not None:
             fila['prioridad'] = ultima['prioridad']
             fila['criterio'] = ultima['criterio']

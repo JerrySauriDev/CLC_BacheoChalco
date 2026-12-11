@@ -12,6 +12,7 @@ from bacheo.datos.integral_analisis import integrar
 from bacheo.ui.componentes import indicadores_compactos, semaforo_prioridades
 from bacheo.datos.priorizacion import priorizacion_demo
 from bacheo.analitica.priorizacion_ui import mostrar_orden
+from bacheo.analitica.contexto_ui import mostrar_contexto_demo
 from bacheo.utilidades.catalogo_sict import descripcion_ciudadana, descripcion_percepcion
 
 P = m.PREFIJO
@@ -265,6 +266,7 @@ def _resumen(e):
     # El orden se vuelve a calcular a partir de la información de esta sesión.
     resultado = priorizacion_demo(e)
     mostrar_orden(resultado, demo=True)
+    mostrar_contexto_demo(resultado)
     st.divider()
     _kpis(m.resumen(e),'Actividad del ejercicio')
     conteos={n:sum(r['prioridad']==n for r in e['reportes']) for n in (*m.NIVELES,'PENDIENTE')}

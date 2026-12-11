@@ -8,7 +8,7 @@ from .resumen_sql import _filas
 # no simulada del mismo daño. Una inspección posterior obliga a revisar la prioridad.
 SQL_PRIORIZACION = '''WITH activos AS (
     SELECT r.id_reporte, r.id_bache, r.folio_clc, r.fecha_recepcion,
-           r.validacion, r.ubicacion_referencia,
+           r.validacion, r.ubicacion_referencia, r.latitud_reportada, r.longitud_reportada,
            ROW_NUMBER() OVER (
                PARTITION BY r.id_bache, CASE WHEN r.id_bache IS NULL THEN r.id_reporte ELSE 0 END
                ORDER BY r.fecha_recepcion, r.id_reporte
@@ -21,7 +21,9 @@ SQL_PRIORIZACION = '''WITH activos AS (
       AND r.estado_atencion NOT IN (N'FINALIZADO',N'DESCARTADO')
 )
 SELECT a.folio_clc AS folio, a.fecha_recepcion AS fecha, a.reportes,
-       a.id_bache, b.estado_fisico,
+       a.id_bache, b.estado_fisico, a.ubicacion_referencia,
+       COALESCE(b.latitud, a.latitud_reportada) AS latitud,
+       COALESCE(b.longitud, a.longitud_reportada) AS longitud,
        COALESCE(v.nombre, a.ubicacion_referencia, N'Sin vialidad confirmada') AS vialidad,
        o.id_observacion, o.naturaleza AS naturaleza_obs, o.validacion AS validacion_obs,
        o.estado AS estado_obs,
