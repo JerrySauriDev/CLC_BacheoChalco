@@ -5,7 +5,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 from bacheo.datos.integral_analisis import listar_inspecciones_integral, detalle_integral, integrar, comparar
-from bacheo.ui.componentes import indicadores_compactos
+from bacheo.ui.componentes import encabezado_modulo, indicadores_modulo
 
 LOG = logging.getLogger(__name__)
 
@@ -15,7 +15,7 @@ def fmt(v, n=6):
 
 # Consulta del expediente técnico y representación de las áreas y volúmenes.
 def mostrar_integral():
-    st.header('Inspecciones y cálculo integral')
+    encabezado_modulo(st, 'Inspección técnica', 'Mediciones y cálculo integral')
     st.caption('Detalle operacional SQL Server. Puede diferir del almacén de datos hasta su siguiente carga. Uso interno local.')
     try:
         opciones = listar_inspecciones_integral()
@@ -42,11 +42,11 @@ def mostrar_integral():
     st.write(f"Deterioro: {o['tipo_deterioro']} · Intervención técnica: {o['tipo_intervencion'] or 'Sin dato'}")
     if o['naturaleza'] != 'OBSERVADO' or o['validacion'] != 'VALIDADO' or o['tipo_fuente'] == 'SIMULACION':
         st.warning('Inspección no acreditada como evidencia observada y validada de campo.')
-    st.markdown(indicadores_compactos([
+    indicadores_modulo(st, [
         ('Largo (m)', fmt(o['largo_m'], 3)),
         ('Área superficial (m²)', fmt(o['area_m2'], 4)),
         ('Profundidad máxima (m)', fmt(o['prof_max_m'], 4)),
-    ], titulo='Mediciones de la inspección'), unsafe_allow_html=True)
+    ], titulo='Mediciones de la inspección')
     st.latex(r'V=\int_a^b A(x)\,dx\approx\sum_{i=0}^{n-1}\frac{A_i+A_{i+1}}{2}(x_{i+1}-x_i)')
     st.caption('A(x): área transversal en m²; x: posición longitudinal en m. No confundir con área superficial.')
     st.subheader('Secciones transversales actuales')
@@ -71,9 +71,9 @@ def mostrar_integral():
         st.altair_chart(chart, width="stretch")
         st.caption('Área bajo la interpolación lineal de las secciones; representa una estimación geométrica en m³.')
         st.dataframe(pd.DataFrame(tramos),hide_index=True)
-        st.markdown(indicadores_compactos([
+        indicadores_modulo(st, [
             ('Integral recalculada (m³)', fmt(total, 8)),
-        ], titulo='Resultado de la integral'), unsafe_allow_html=True)
+        ], titulo='Resultado de la integral')
     except ValueError as e:
         st.info(str(e))
     st.subheader('Comparación con cálculos almacenados')
@@ -84,11 +84,11 @@ def mostrar_integral():
         cid = st.selectbox('Cálculo registrado',list(por_id),format_func=lambda k:f"Cálculo {k} · {por_id[k]['fecha_calculo']}",key=f'integral_calculo_{i}')
         r = por_id[cid]
         st.write(f"{r['metodo']} · {r['naturaleza']} / {r['validacion']}")
-        st.markdown(indicadores_compactos([
+        indicadores_modulo(st, [
             ('Automático SQL (m³)', fmt(r['volumen_automatico_m3'])),
             ('Técnico (m³)', fmt(r['volumen_tecnico_m3'])),
             ('Diferencia registrada (%)', fmt(r['diferencia_pct'], 4)),
-        ], titulo='Comparación de volúmenes'), unsafe_allow_html=True)
+        ], titulo='Comparación de volúmenes')
         if total is not None:
             delta = comparar(total,r,s[0]['naturaleza'])
             if delta is None:

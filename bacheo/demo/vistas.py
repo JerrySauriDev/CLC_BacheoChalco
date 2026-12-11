@@ -9,7 +9,7 @@ from bacheo.demo import modelo as m
 from bacheo.demo.mapa_ui import capturar_ubicacion, mostrar_ubicacion_reporte
 from bacheo.ui.fotografias import elegir_fotografia
 from bacheo.datos.integral_analisis import integrar
-from bacheo.ui.componentes import indicadores_compactos, semaforo_prioridades
+from bacheo.ui.componentes import indicadores_compactos, semaforo_prioridades, encabezado_modulo, indicadores_modulo
 from bacheo.datos.priorizacion import priorizacion_demo
 from bacheo.analitica.priorizacion_ui import mostrar_orden
 from bacheo.analitica.contexto_ui import mostrar_contexto_demo as mostrar_contexto_territorial_demo
@@ -186,7 +186,7 @@ def _inspeccion(e):
 
 # Detalle de las secciones y de la aproximación trapezoidal.
 def _integral(e):
-    st.subheader('Inspecciones y cálculo integral')
+    encabezado_modulo(st, 'Inspección técnica', 'Mediciones y cálculo integral', demo=True)
     st.latex(r'V=\int_a^b A(x)\,dx\approx\sum_{i=0}^{n-1}\frac{A_i+A_{i+1}}{2}(x_{i+1}-x_i)')
     st.caption('A(x) es área transversal, no área superficial. El volumen geométrico no equivale al material consumido.')
     if not e['inspecciones']:
@@ -196,7 +196,7 @@ def _integral(e):
     i=next(x for x in e['inspecciones'] if x['id']==i)
     st.caption(i['folio']+' · '+i['fecha']+' · SIMULADO')
     tramos,total=integrar(i['secciones'])
-    _kpis([('Volumen integral (m³)',f'{total:.6f}'),('Secciones',len(i['secciones'])),('Prioridad simulada',i['prioridad'])],'Integral de práctica')
+    indicadores_modulo(st, [('Volumen integral (m³)',f'{total:.6f}'),('Secciones',len(i['secciones'])),('Prioridad simulada',i['prioridad'])], titulo='Integral de práctica')
     df=pd.DataFrame([{'Posición (m)':float(s['posicion_m']),'Área (m²)':float(s['area_m2'])} for s in i['secciones']])
     chart=alt.Chart(df).mark_area(line=True,point=True,color='#A94D61',opacity=.45).encode(x='Posición (m):Q',y='Área (m²):Q',tooltip=['Posición (m):Q','Área (m²):Q']).properties(height=210)
     st.altair_chart(chart,width='stretch')
@@ -250,25 +250,27 @@ def _ejecucion(e):
 
 # Navegación entre actividades operativas.
 def _operativa(e):
-    st.subheader('Gestión operativa')
+    encabezado_modulo(st, 'Gestión operativa', 'Reportes e intervenciones', demo=True)
     # Reserva el espacio superior; se llena después de procesar el formulario.
     # Así el listado queda actualizado en la misma ejecución, sin st.rerun().
     listado = st.empty()
     accion=st.selectbox('Actividad',('Inspeccionar y priorizar','Planificar mantenimiento','Simular ejecución'),key=P+'accion')
     {'Inspeccionar y priorizar':_inspeccion,'Planificar mantenimiento':_plan,'Simular ejecución':_ejecucion}[accion](e)
     with listado.container():
+        indicadores_modulo(st, m.resumen(e), titulo='Actividad operativa')
         _tabla([{'Folio':r['folio'],'Vialidad de práctica':r['via'],'Estado':r['estado'],'Prioridad simulada':r['prioridad']} for r in e['reportes']])
 
 # Indicadores y desglose del ejercicio.
 def _resumen(e):
-    st.subheader('Inteligencia de negocios · ejercicio')
+    encabezado_modulo(st, 'Inteligencia de negocios', 'Indicadores y resultados', demo=True)
     st.caption('Indicadores de práctica calculados en Python, independientes de SQL Server.')
     # El orden se vuelve a calcular a partir de la información de esta sesión.
     resultado = priorizacion_demo(e)
     mostrar_orden(resultado, demo=True)
     mostrar_contexto_territorial_demo(resultado)
     st.divider()
-    _kpis(m.resumen(e),'Actividad del ejercicio')
+    st.subheader('Resumen operativo')
+    indicadores_modulo(st, m.resumen(e), titulo='Actividad del ejercicio')
     conteos={n:sum(r['prioridad']==n for r in e['reportes']) for n in (*m.NIVELES,'PENDIENTE')}
     st.markdown(semaforo_prioridades(conteos),unsafe_allow_html=True)
     if e['reportes']:
@@ -292,14 +294,17 @@ def _explorar(e):
     with b: z=st.selectbox('Nivel territorial de práctica',('Sin filtro','Sector','Vialidad'),key=P+'territorio')
     filas=m.explorar(e,medida,t,z)
     _tabla(filas)
-    _kpis([('Registros en el desglose',sum(f[medida] for f in filas))],'Total de práctica')
+    indicadores_modulo(st, [('Registros en el desglose',sum(f[medida] for f in filas))], titulo='Total de práctica')
     st.caption('Son conteos de registros, no baches únicos. Para mostrar el total general usa ambos niveles Sin filtro.')
 
 # Análisis de los importes hipotéticos registrados.
 def _economico(e):
-    st.subheader('Mantenimiento y análisis económico · ejercicio')
+    encabezado_modulo(st, 'Análisis económico', 'Mantenimiento y recursos', demo=True)
     st.caption('Importes hipotéticos, no gasto municipal ni ahorro comprobado.')
+    indicadores_modulo(st, [('Intervenciones', len(e['intervenciones']))], titulo='Actividad económica')
+    st.subheader('Resumen económico')
     _tabla(m.economia(e))
+    st.subheader('Detalle de intervenciones')
     _tabla([{'ID':x['id'],'Folio':x['folio'],'Finalidad':x['finalidad'],'Estado':x['estado'],'Programada':x['fecha'],'Estimado (MXN)':x['estimado'],'Importe de ejercicio (MXN)':x['importe_ejercicio'],'Variación (MXN)':x['importe_ejercicio']-x['estimado'] if x['importe_ejercicio'] is not None and x['estimado'] is not None else None} for x in e['intervenciones']])
     st.caption('La variación compara dos importes hipotéticos de una misma intervención ejecutada; no prueba un ahorro.')
 
@@ -318,7 +323,7 @@ def _tarjeta(indice, ancho='stretch'):
     with st.container(border=True, key=f'bi_tarjeta_demo_{indice}', width=ancho,
                         horizontal=True, horizontal_alignment='distribute',
                         vertical_alignment='center', gap='small'):
-        with st.container(width='content',gap='xxsmall'):
+        with st.container(key=f'bi_modulo_texto_demo_{indice}', width='content',gap='xxsmall'):
             st.markdown(f'{icono}  **{titulo}**')
             st.caption(descripcion)
         st.button('Abrir módulo',icon=':material/arrow_forward:',width='content',
@@ -383,5 +388,5 @@ def mostrar_centro_demo():
             with col: _tarjeta(indice)
     with st.container(border=True):
         st.subheader('Resumen de actividad de tu ejercicio')
-        _kpis(m.resumen(e),'Actividad de práctica')
+        indicadores_modulo(st, m.resumen(e), titulo='Actividad de práctica')
         st.caption('Se actualiza al registrar cambios de esta sesión; no consulta SQL Server.')

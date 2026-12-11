@@ -6,7 +6,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 from bacheo.datos.resumen_sql import cargar_resumen
-from bacheo.ui.componentes import indicadores_compactos
+from bacheo.ui.componentes import encabezado_modulo, indicadores_modulo
 from bacheo.analitica.priorizacion_ui import mostrar_orden_local
 
 LOG = logging.getLogger(__name__)
@@ -26,7 +26,7 @@ def porcentaje(valor):
 
 # Lectura de indicadores, comprobación de consistencia y presentación de resultados.
 def mostrar_panel_sql():
-    st.header('Inteligencia de negocios')
+    encabezado_modulo(st, 'Inteligencia de negocios', 'Indicadores y resultados')
     st.info('Los indicadores incluyen registros de prueba. No equivalen a estadísticas municipales ni a impacto social demostrado.')
     # El orden de atención utiliza las evaluaciones técnicas vigentes.
     mostrar_orden_local()
@@ -60,10 +60,10 @@ def mostrar_panel_sql():
             ('Evaluaciones de prioridad', 'Cantidad Evaluaciones'),
             ('Intervenciones', 'Total Intervenciones'),
         )
-        st.markdown(indicadores_compactos([
+        indicadores_modulo(st, [
             (etiqueta, formato(medida(resumen, nombre)))
             for etiqueta, nombre in indicadores
-        ], titulo='Resumen operativo'), unsafe_allow_html=True)
+        ], titulo='Resumen operativo')
         st.subheader('Naturaleza de las inspecciones')
         if naturaleza:
             tabla = pd.DataFrame(naturaleza)
@@ -86,15 +86,17 @@ def mostrar_panel_sql():
             st.caption('No hay categorías con resultados.')
         st.caption('La distribución describe registros de inspección, no el número de baches distintos.')
         st.subheader('Estimaciones mediante cálculo integral')
-        a, b = st.columns(2)
-        a.metric('Suma histórica de estimaciones', formato(medida(integral, 'Volumen Automatico m3'), 6, ' m³'))
-        b.metric('Promedio por cálculo', formato(medida(integral, 'Volumen Promedio por Calculo'), 6, ' m³'))
-        st.metric('Volumen técnico agregado', formato(medida(integral, 'Volumen Tecnico m3'), 6, ' m³'))
+        indicadores_modulo(st, [
+            ('Suma histórica de estimaciones', formato(medida(integral, 'Volumen Automatico m3'), 6, ' m³')),
+            ('Promedio por cálculo', formato(medida(integral, 'Volumen Promedio por Calculo'), 6, ' m³')),
+            ('Volumen técnico agregado', formato(medida(integral, 'Volumen Tecnico m3'), 6, ' m³')),
+        ], titulo='Estimaciones mediante cálculo integral')
         st.caption('La suma de cálculos puede incluir varias mediciones del mismo bache. No representa material utilizado ni volumen físico único.')
         st.subheader('Calidad de evidencia')
-        a, b = st.columns(2)
-        a.metric('Inspecciones observadas y validadas', porcentaje(calidad['inspecciones']), border=True)
-        b.metric('Cálculos observados y validados', porcentaje(calidad['calculos']), border=True)
+        indicadores_modulo(st, [
+            ('Inspecciones observadas y validadas', porcentaje(calidad['inspecciones'])),
+            ('Cálculos observados y validados', porcentaje(calidad['calculos'])),
+        ], titulo='Calidad de evidencia')
         st.caption('Los porcentajes expresan proporciones de registros observados y validados respecto al total. No miden exactitud matemática ni cobertura territorial. Sin registros, la proporción no está definida.')
         with st.expander('Desglose por tiempo y territorio'):
             st.caption('Reportes por mes, vialidad vinculada y fuente. No equivalen a daños únicos.')

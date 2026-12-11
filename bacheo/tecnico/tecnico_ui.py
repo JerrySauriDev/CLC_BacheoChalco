@@ -6,6 +6,7 @@ import pandas as pd
 from bacheo.cartografia.mapas_ui import crear_mapa, mapa_clic
 from bacheo.utilidades.archivos import guardar_fotografia, obtener_foto_segura, borrar_foto
 from bacheo.ui.fotografias import elegir_fotografia
+from bacheo.ui.componentes import indicadores_modulo
 from bacheo.datos.db import registrar_evidencia
 from bacheo.tecnico.tecnico_logica import comprobar_clave, analizar_secciones, volumen_secciones, volumen_preliminar
 from bacheo.utilidades.formularios import (HALLAZGOS_TECNICOS, CRITERIOS_PRIORIDAD, componer_criterio_inspeccion, componer_criterio_prioridad,)
@@ -291,7 +292,7 @@ def panel_tecnico():
                         key=f'revisar_prof_{id_r}_{prof_max:.4f}')
                 if area>0 and prof_media>0:
                     aprox=volumen_preliminar(area,prof_media)
-                    st.metric('Estimación inicial (no es integral)',f'{aprox:.6f} m³')
+                    indicadores_modulo(st, [('Estimación inicial (no es integral)', f'{aprox:.6f} m³')], titulo='Estimación inicial')
                     st.caption('Es una aproximación geométrica. No equivale a la integral por secciones ni al material requerido.')
                 else:
                     st.caption('Al introducir área y profundidad media positivas aparecerá el volumen preliminar.')
@@ -310,7 +311,7 @@ def panel_tecnico():
                         except ValueError as exc:
                             st.warning(f'Secciones por corregir: {exc}')
                         else:
-                            st.metric('Integral por secciones · cálculo automático',f'{estimado_integral:.6f} m³')
+                            indicadores_modulo(st, [('Integral por secciones · cálculo automático', f'{estimado_integral:.6f} m³')], titulo='Cálculo automático')
                             st.caption('El cálculo se guardará en SQL Server al guardar la inspección.')
                     else:
                         st.caption('Introduce al menos dos pares posición–área medidos. El cálculo es automático; la geometría no se inventa.')
@@ -376,7 +377,7 @@ def panel_tecnico():
                         else:
                             st.success('Fotografía guardada para revisión, sin publicación automática.')
                     if resultado['volumen_integral_m3'] is not None:
-                        st.metric('Volumen integral guardado',f"{resultado['volumen_integral_m3']:.6f} m³")
+                        indicadores_modulo(st, [('Volumen integral guardado', f"{resultado['volumen_integral_m3']:.6f} m³")], titulo='Resultado guardado')
                     if resultado['id_evaluacion'] is not None:
                         st.write('Prioridad guardada:',nivel_ins,'· Evaluación',resultado['id_evaluacion'])
                     st.caption('La prioridad SIMULADA no se publica como semáforo real.')
@@ -456,7 +457,7 @@ def panel_tecnico():
             try:
                 puntos=analizar_secciones(valores)
                 volumen=volumen_secciones(puntos)
-                st.metric('Volumen geométrico estimado',f'{volumen:.6f} m³')
+                indicadores_modulo(st, [('Volumen geométrico estimado', f'{volumen:.6f} m³')], titulo='Volumen geométrico')
                 st.line_chart(pd.DataFrame({'Posición (m)':[float(x) for x,_ in puntos], 'Área (m²)':[float(a) for _,a in puntos]}), x='Posición (m)',y='Área (m²)')
                 listo=True
             except ValueError as exc:

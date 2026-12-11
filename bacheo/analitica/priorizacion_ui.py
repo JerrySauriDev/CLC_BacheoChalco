@@ -4,6 +4,7 @@ import logging
 from datetime import datetime
 import pandas as pd
 import streamlit as st
+from bacheo.ui.componentes import indicadores_modulo
 
 LOG = logging.getLogger(__name__)
 
@@ -41,9 +42,11 @@ def mostrar_orden(resultado, *, demo=False):
     atencion = resultado['atencion']
     verificar = resultado['verificar']
     seguimiento = resultado['seguimiento']
+    indicadores_modulo(st, [('Por atender', len(atencion)), ('Por verificar', len(verificar)),
+                            ('En seguimiento', len(seguimiento))], titulo='Orden de atención', breve=True)
     if atencion:
         primero = atencion[0]
-        with st.container(border=True):
+        with st.container(border=True, key='clc_primera_atencion'):
             st.markdown('**Primera atención sugerida entre los daños evaluados**' if not demo else '**Primera atención sugerida en el ejercicio**')
             st.markdown(f"**{primero['folio']} · Prioridad {primero['prioridad'].lower()}**")
             st.write(primero['vialidad'])

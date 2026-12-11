@@ -340,3 +340,70 @@ CSS += r"""
   }
 }
 """
+
+# Identidad visual de los cuatro módulos técnicos. Se conservan los estilos públicos,
+# los controles nativos, la navegación y la configuración de tema de Streamlit.
+CSS += r"""
+.clc-modulo-cabecera {
+  background: #601B2A; color: #fff; border-radius: 12px;
+  padding: 16px 20px; margin: 0 0 .3rem;
+}
+.clc-modulo-cabecera h2 {
+  color: #fff !important; font-size: 1.55rem !important;
+  line-height: 1.25; margin: .25rem 0 !important; padding: 0 !important;
+}
+.clc-modulo-cabecera p {
+  color: #F5E8EB !important; font-size: .9rem;
+  margin: 0 !important; line-height: 1.4;
+}
+.clc-modulo-entorno {font-size: .76rem; color: #F5E8EB; line-height: 1.4;}
+.clc-kpi-grid {
+  grid-template-columns: repeat(var(--bi-kpi-cols,3),minmax(0,1fr));
+  gap: .55rem; margin: .15rem 0 .55rem;
+}
+.clc-kpi-grid .bi-mini-kpi {
+  min-width: 0; padding: .72rem .85rem; border-radius: 10px;
+  display:flex; flex-direction:column; justify-content:space-between; gap:.2rem;
+  background: var(--st-secondary-background-color, rgba(128,137,146,.055));
+  border: 1px solid rgba(140,145,150,.18);
+}
+.clc-kpi-grid .bi-mini-kpi-label {font-size: .84rem; font-weight: 550; opacity: .84; line-height: 1.35;}
+.clc-kpi-grid .bi-mini-kpi-value {
+  font-size: 1.45rem; font-weight: 700; line-height: 1.25;
+  color: var(--st-primary-color, #A94D61); overflow-wrap: anywhere;
+}
+/* Se destaca la primera recomendación sin cambiar sus datos ni su clasificación. */
+.st-key-clc_primera_atencion [data-testid="stVerticalBlockBorderWrapper"] {
+  border-radius: 10px;
+}
+.st-key-clc_primera_atencion {border-left: 4px solid var(--st-primary-color,#862536); border-radius: 10px;}
+/* Radio de contexto: siguen siendo opciones nativas, con acceso por teclado. */
+.st-key-clc_radio_contexto [role="radiogroup"] {display:flex; gap:.5rem; width:100%;}
+.st-key-clc_radio_contexto [role="radiogroup"] > label {
+  flex: 1 1 0; min-width: 0; margin: 0; padding: .55rem .65rem;
+  border: 1px solid rgba(140,145,150,.3); border-radius: 9px;
+  background: var(--st-secondary-background-color, transparent);
+  justify-content: center;
+}
+.st-key-clc_radio_contexto [role="radiogroup"] > label:has(input:checked) {
+  background: #702437; color: #fff; border-color: #702437;
+}
+.st-key-clc_radio_contexto [role="radiogroup"] > label:has(input:checked) p {color:#fff !important;}
+.st-key-clc_radio_contexto [role="radiogroup"] > label:focus-within {outline:2px solid #A94D61; outline-offset:2px;}
+/* Uniformidad de los contenedores nativos solo dentro de una vista técnica. */
+[data-testid="stMainBlockContainer"]:has(.clc-modulo-cabecera) [data-testid="stExpander"] details,
+[data-testid="stMainBlockContainer"]:has(.clc-modulo-cabecera) [data-testid="stDataFrame"] {
+  border-radius: 10px;
+}
+[data-testid="stMainBlockContainer"]:has(.clc-modulo-cabecera) [data-testid="stExpander"] summary {min-height: 42px;}
+@media (max-width:700px) {
+  .clc-modulo-cabecera {padding: 13px 14px;}
+  .clc-modulo-cabecera h2 {font-size: 1.35rem !important;}
+  .clc-kpi-grid {grid-template-columns:repeat(min(var(--bi-kpi-cols,3),2),minmax(0,1fr));gap:.42rem;}
+  .clc-kpi-grid--breve {grid-template-columns:repeat(var(--bi-kpi-cols,3),minmax(0,1fr));}
+  .clc-kpi-grid .bi-mini-kpi {padding:.55rem .55rem;}
+  .clc-kpi-grid .bi-mini-kpi-label {font-size:.76rem;}
+  .clc-kpi-grid .bi-mini-kpi-value {font-size:1.25rem;}
+  .clc-kpi-grid--breve > .bi-mini-kpi:last-child:nth-child(odd) {grid-column:auto;}
+}
+"""

@@ -3,6 +3,7 @@
 import logging
 import pandas as pd
 import streamlit as st
+from bacheo.ui.componentes import encabezado_modulo, indicadores_modulo
 from bacheo.datos.mantenimiento_analisis import (cargar_mantenimiento, resumen, comparar_costos,
     procedencia)
 LOG = logging.getLogger(__name__)
@@ -19,7 +20,7 @@ def dinero(v):
 
 # Consulta de mantenimiento y presentación de costos y cantidades registradas.
 def mostrar_mantenimiento():
-    st.header('Mantenimiento y análisis económico')
+    encabezado_modulo(st, 'Análisis económico', 'Mantenimiento y recursos')
     st.caption('Vista interna local · SQL Server operacional.')
     st.info('Los registros simulados no acreditan trabajos realizados ni gasto municipal. No se calcula ahorro ni provisión contable.')
     if st.button('Consultar / actualizar mantenimiento') or 'mant_v556' not in st.session_state:
@@ -32,7 +33,7 @@ def mostrar_mantenimiento():
     if 'mant_v556' in st.session_state:
         ms,cs,materiales,baches = st.session_state['mant_v556']
         st.subheader('Intervenciones y recursos — SQL Server')
-        st.metric('Intervenciones registradas (incluye simulaciones)',len(ms))
+        indicadores_modulo(st, [('Intervenciones registradas (incluye simulaciones)', len(ms))], titulo='Actividad económica')
         st.caption('Las ejecutadas simuladas son estados de prueba. La procedencia de costos considera tanto la fuente de la intervención como la del importe. No simulación no equivale a auditoría financiera.')
         tabla(resumen(ms,cs))
         if ms:
@@ -47,7 +48,7 @@ def mostrar_mantenimiento():
             st.markdown('**Costos por intervención (MXN)**'); tabla(costos)
             try:
                 delta,pct=comparar_costos(elegido,costos)
-                st.metric('Variación real registrado − estimado',dinero(delta))
+                indicadores_modulo(st, [('Variación real registrado − estimado', dinero(delta))], titulo='Variación de costos')
                 st.caption('Variación porcentual: '+('Sin dato' if pct is None else f'{pct:.2f}%')+' · No representa ahorro preventivo.')
             except ValueError as e:
                 st.warning(str(e))

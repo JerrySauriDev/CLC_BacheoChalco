@@ -60,7 +60,7 @@ def _actividad(st):
             return
         fila, hora = datos
         from bacheo.datos.resumen_sql import ACTIVIDAD
-        from bacheo.ui.componentes import indicadores_compactos
+        from bacheo.ui.componentes import indicadores_modulo
         # Preparar las tarjetas sin confundir un dato ausente con un conteo cero.
         valores = []
         for etiqueta, k in ACTIVIDAD:
@@ -69,7 +69,7 @@ def _actividad(st):
             else:
                 valor = fila[k]
             valores.append((etiqueta, valor))
-        st.markdown(indicadores_compactos(valores, titulo='Actividad interna'), unsafe_allow_html=True)
+        indicadores_modulo(st, valores, titulo='Actividad interna')
         st.caption(f'Hora de consulta: {hora}. Fuente: base operativa; no es el corte del DW.')
 
 # Tarjetas de acceso a los cuatro módulos del centro técnico.
@@ -113,7 +113,8 @@ def seleccionar_modulo(st):
         return False
     st.button('Volver al panel de trabajo', icon=':material/arrow_back:', key='bi_modulo_interno_volver', on_click=_ir, args=(st,INICIO))
     if vista == GESTION:
-        st.header('Gestión de reportes e intervenciones')
+        from bacheo.ui.componentes import encabezado_modulo
+        encabezado_modulo(st, 'Gestión operativa', 'Reportes e intervenciones')
         return True
     modulo, funcion = VISTAS[vista]
     try:

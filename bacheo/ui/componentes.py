@@ -5,7 +5,7 @@ from __future__ import annotations
 from html import escape
 
 # Construimos las tarjetas de resultados con los valores recibidos.
-def indicadores_compactos(valores, *, titulo="Resumen de reportes") -> str:
+def indicadores_compactos(valores, *, titulo="Resumen de reportes", modulo=False, breve=False) -> str:
     """Tarjetas que mantienen indicadores alineados, incluso a 320 px."""
     tarjetas = []
     for etiqueta, valor in valores:
@@ -17,8 +17,13 @@ def indicadores_compactos(valores, *, titulo="Resumen de reportes") -> str:
             f'<div class="bi-mini-kpi-value">{valor_seguro}</div>'
             '</div>'
         )
+    clases = "bi-mini-kpi-grid"
+    if modulo:
+        clases += " clc-kpi-grid"
+    if modulo and breve:
+        clases += " clc-kpi-grid--breve"
     return (
-        f'<div class="bi-mini-kpi-grid" style="--bi-kpi-cols:{min(len(tarjetas), 3)}" '
+        f'<div class="{clases}" style="--bi-kpi-cols:{max(1, min(len(tarjetas), 3))}" '
         f'role="group" aria-label="{escape(titulo, quote=True)}">'
         + ''.join(tarjetas) + '</div>'
     )
@@ -74,3 +79,23 @@ def semaforo_prioridades(conteos: dict) -> str:
         + ''.join(filas) + '</div>'
         '</section>'
     )
+
+
+# Encabezado común para las vistas técnicas; el entorno permanece visible.
+def encabezado_modulo(st, titulo, descripcion, *, demo=False):
+    entorno = 'Demostración · Sesión independiente' if demo else 'Espacio técnico · Entorno local'
+    titulo_seguro = escape(titulo, quote=True)
+    descripcion_segura = escape(descripcion, quote=True)
+    st.markdown(
+        '<section class="clc-modulo-cabecera">'
+        f'<div class="clc-modulo-entorno">{entorno}</div>'
+        f'<h2>{titulo_seguro}</h2>'
+        f'<p>{descripcion_segura}</p></section>',
+        unsafe_allow_html=True,
+    )
+
+
+# Indicadores técnicos con la misma tarjeta en SQL Server y en la demostración.
+def indicadores_modulo(st, valores, *, titulo, breve=False):
+    tarjetas = indicadores_compactos(valores, titulo=titulo, modulo=True, breve=breve)
+    st.markdown(tarjetas, unsafe_allow_html=True)
