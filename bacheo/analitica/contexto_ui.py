@@ -94,7 +94,7 @@ def mostrar_contexto_local(resultado):
         datos = cargar_contexto_sql()
     except Exception:
         LOG.exception('No se pudo consultar el contexto territorial')
-        st.caption('Contexto territorial no disponible. Revisa la conexión o ejecuta sql/08_cargar_contexto_territorial.sql en SSMS.')
+        st.caption('Contexto territorial no disponible. Revisa la conexión o revisa Contexto territorial.sql en SSMS.')
         return
     mostrar_contexto(datos, resultado)
 

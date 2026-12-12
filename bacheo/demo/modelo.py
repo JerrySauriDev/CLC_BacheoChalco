@@ -8,8 +8,8 @@ from bacheo.tecnico.tecnico_logica import analizar_secciones, validar_criterio
 from bacheo.datos.integral_analisis import integrar
 from bacheo.utilidades.formularios import TIPOS_CIUDADANOS, GRADOS_CIUDADANOS, componer_descripcion_ciudadana
 
-CLAVE = 'demo_v5513_datos'
-PREFIJO = 'demo_v5513_'
+CLAVE = 'demo_clc_datos'
+PREFIJO = 'demo_clc_'
 ZONAS = ('Sector ficticio A', 'Sector ficticio B', 'Sector ficticio C')
 VIAS = ('Vialidad de práctica 1', 'Vialidad de práctica 2', 'Vialidad de práctica 3')
 NIVELES = ('BAJA', 'MEDIA', 'ALTA')

@@ -127,7 +127,7 @@ def exportar_gpkg(archivo, salida, *, capa=None):
         salida.write_text(json.dumps(contenido, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         resumen = {'capa': tabla, 'total_registros': total, 'vialidades_con_nombre': len(elementos),
                     'sin_nombre': sin_nombre, 'geometrias_omitidas': invalidas,
-                    'archivo_generado': str(salida), 'segmentos_con_nombre': len(elementos),
+                    'archivo_generado': salida.name, 'segmentos_con_nombre': len(elementos),
                     'recorte_municipal_con_poligono': True}
         salida.with_name('metadatos_capa_local.json').write_text(
             json.dumps(resumen, ensure_ascii=False, indent=2), encoding='utf-8')
@@ -136,7 +136,7 @@ def exportar_gpkg(archivo, salida, *, capa=None):
     finally:
         conexion.close()
 
-# Compatibilidad con la interfaz de preparación y pruebas anteriores.
+# Extensión geográfica de referencia.
 BBOX_ESTUDIO = (-99.04, 19.13, -98.73, 19.39)
 
 # Flujo de preparación de los archivos locales.

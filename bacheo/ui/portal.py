@@ -2,7 +2,7 @@
 
 """Portal público con gestión técnica aislada por ruta.
 Streamlit + SQL Server + complemento geográfico.
-Mantiene las operaciones existentes; se cambia presentación y navegación.
+Organiza la navegación y las operaciones del portal.
 """
 import logging
 import os
@@ -270,7 +270,7 @@ def pagina_mapa():
         st.caption('Pulsa un marcador para ver el estado del reporte y los datos aprobados.')
         mapa_clic(
             crear_mapa(centro=CHALCO_CENTRO, zoom=13, marcadores=visibles, municipales=muni_mapa),
-            key='mapa_reportes_v36', height=605,
+            key='mapa_reportes', height=605,
         )
 
     st.divider()
@@ -468,7 +468,7 @@ def pagina_reportar():
                         confirme_calle)
                 except Exception:
                     log.exception('Folio creado pero falta guardar ficha cartográfica')
-                    st.warning('El reporte se guardó, aunque no se registró la sugerencia cartográfica. Revisa la migración SQL V3.3.')
+                    st.warning('El reporte se guardó, aunque no se registró la sugerencia cartográfica. Revisa la tabla de georreferencia en Database Chalco.sql.')
                 if foto:
                     ruta=None
                     try:
@@ -528,13 +528,13 @@ def pagina_seguimiento():
                              if item else None)
                 fotografia = None
                 st.session_state['folio_fuente_copia'] = copia['generado_utc']
-            st.session_state['resultado_folio_v3']=(res,ubicacion,fotografia)
+            st.session_state['resultado_folio']=(res,ubicacion,fotografia)
         except ValueError as exc: st.warning(str(exc))
         except Exception:
             log.exception('Error consultando folio')
             st.error('No se pudo consultar el seguimiento. Comprueba la conexión SQL o la copia pública.')
-    if 'resultado_folio_v3' in st.session_state:
-        res,ubicacion,fotografia=st.session_state.resultado_folio_v3
+    if 'resultado_folio' in st.session_state:
+        res,ubicacion,fotografia=st.session_state.resultado_folio
         if not res:
             if st.session_state.get('folio_fuente_copia'):
                 st.info('Ese folio no aparece en la última copia pública disponible. Puede haberse registrado después de la exportación.')
@@ -592,7 +592,7 @@ def pagina_acerca():
             st.subheader('Para el personal técnico')
             st.write('Inspecciones, mediciones, clasificación, cálculos integrales de volumen por secciones y registro de intervenciones preventivas o correctivas. La gestión se realiza en una ruta separada y protegida.')
             st.subheader('Alcance actual')
-            st.write('Se trata de un **prototipo local de carácter académico**. La cartografía procede de OpenStreetMap y los registros municipales visibles son una copia histórica de datos abiertos. No existe integración oficial con el Ayuntamiento.')
+            st.write('Se trata de un **prototipo local de carácter académico**. La red vial de referencia procede del INEGI, el mapa base utiliza OpenStreetMap y los reportes municipales visibles son una copia histórica de datos abiertos. No existe integración oficial con el Ayuntamiento.')
     st.info('La identificación automática de una vialidad es una sugerencia cartográfica; el técnico debe verificar el tramo y la intervención.')
     st.divider()
     if os.name != 'nt':
@@ -639,6 +639,6 @@ def iniciar_portal():
     st.divider()
     st.caption('Bacheo Inteligente · Investigación universitaria · Chalco, Estado de México · Mapas © OpenStreetMap contributors.')
     if os.name != 'nt':
-        st.caption('No es un servicio oficial. Las pruebas DEMO permanecen únicamente en la sesión temporal del navegador.')
+        st.caption('No es un servicio oficial. Los registros DEMO permanecen únicamente en la sesión temporal del navegador.')
     else:
         st.caption('No es un servicio oficial; los reportes permanecen en esta instalación local.')

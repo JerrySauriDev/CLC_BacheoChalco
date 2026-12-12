@@ -3,17 +3,20 @@
 .env.*
 !.env.example
 .streamlit/secrets.toml
-.vscode/settings.json
-# Entornos y cachés
+.vscode/
+# Entornos y archivos generados
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .coverage
-# Datos privados y respaldos
+# Evidencias privadas y respaldos
 datos_privados/*
 !datos_privados/.gitkeep
+!datos_privados/evidencias/
+datos_privados/evidencias/*
+!datos_privados/evidencias/.gitkeep
 *.bak
 *.trn
 *.mdf

@@ -340,9 +340,9 @@ def mostrar_centro_demo():
             st.rerun()
         return
     actual=st.session_state.get(P+'modulo')
-    # Los índices de tarjetas cambiaron respecto de V5.5.18; no reutilizar navegación antigua.
-    if st.session_state.get(P+'edicion') != 6:
-        st.session_state[P+'edicion'] = 6
+    # Inicializamos la navegación técnica de la sesión.
+    if not st.session_state.get(P+'navegacion_inicializada'):
+        st.session_state[P+'navegacion_inicializada'] = True
         st.session_state.pop(P+'modulo',None)
         actual = None
     st.caption('Área técnica · Demostración · Sesión independiente')

@@ -55,7 +55,7 @@ def acceso():
     with alcance:
         st.markdown('**¿Qué encontrarás en este espacio?**')
         st.markdown('Gestión de reportes e inspecciones, análisis multidimensional, cálculo integral y seguimiento de mantenimiento y costos.')
-        st.caption('Uso interno local. Los registros de prueba no constituyen evidencia de campo ni gasto municipal.')
+        st.caption('Uso interno local. Los registros simulados no constituyen evidencia de campo ni gasto municipal.')
     if aceptar:
         if comprobar_clave(clave):
             st.session_state['acceso_tecnico']=True
@@ -120,7 +120,7 @@ def panel_tecnico():
                         selection_mode='single', key=f'prioridad_nivel_elegido_{id_r}',
                         help='La prioridad la decide y justifica el encargado; no se calcula desde el reporte ciudadano.')
         prioridad_naturaleza=st.radio('Procedencia de la evaluación',['SIMULADO','OBSERVADO'],horizontal=True,
-                    help='SIMULADO: solo para pruebas académicas. OBSERVADO: exige evidencia y revisión reales.')
+                    help='SIMULADO: solo para ejercicios académicos. OBSERVADO: exige evidencia y revisión reales.')
         observacion=None
         inspecciones=accion_carga(lambda:tdb.listar_inspecciones(id_r)) or []
         if etapa=='TECNICA':
@@ -382,7 +382,7 @@ def panel_tecnico():
                         st.write('Prioridad guardada:',nivel_ins,'· Evaluación',resultado['id_evaluacion'])
                     st.caption('La prioridad SIMULADA no se publica como semáforo real.')
 
-            # Las fotografías de una simulación también pueden guardarse para las pruebas locales, pero NUNCA aprobarse para publicación pública.
+            # Las fotografías de una simulación también pueden guardarse para los ejercicios locales, pero NUNCA aprobarse para publicación pública.
             with st.expander('Fotografías de inspecciones guardadas', expanded=False):
                 actuales = accion_carga(lambda: tdb.listar_inspecciones(id_r)) or []
                 if not actuales:
@@ -565,7 +565,7 @@ def panel_tecnico():
                                 id_material,cantidad if cantidad>0 else None))
                             if rv is not None:
                                 if rv['cierre_publico']:
-                                    st.success('La operación correctiva observada puede cerrar el folio conforme al procedimiento SQL V3.1.')
+                                    st.success('La operación correctiva observada puede cerrar el folio conforme al procedimiento de cierre de reportes.')
                                 else:
                                     st.info('Se conserva como registro técnico. No se marca el reporte público como reparado.')
                 with st.expander('Añadir un material al catálogo interno'):

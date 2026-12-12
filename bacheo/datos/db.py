@@ -9,7 +9,7 @@ FUENTE_NOMBRE = 'Ciudadania - formulario web Bacheo Inteligente'
 
 # Configuración de la conexión con la instancia local.
 def conexion_sql():
-    # El modo demostrativo y las pruebas de lógica no necesitan cargar ODBC.
+    # El modo demostrativo no se necesita cargar ODBC.
     import pyodbc
     servidor = os.getenv('SQL_SERVER', '').strip()
     base = os.getenv('SQL_DATABASE', '').strip()
@@ -44,7 +44,7 @@ def comprobar_conexion():
         c.execute("SELECT OBJECT_ID(N'dbo.sp_registrar_reporte',N'P'), OBJECT_ID(N'dbo.v_seguimiento_ciudadano_v31',N'V')")
         fila = c.fetchone()
         if fila[0] is None or fila[1] is None:
-            raise RuntimeError('Faltan el procedimiento de reportes o la vista de seguimiento V3.1.')
+            raise RuntimeError('Faltan el procedimiento de reportes o la vista de seguimiento ciudadano.')
     return True
 
 # Guardado del reporte y recuperación del folio asignado por la base.
@@ -56,7 +56,7 @@ def registrar_reporte(datos):
                      WHERE nombre=? AND tipo_fuente=N'CIUDADANA' ORDER BY id_fuente''', FUENTE_NOMBRE)
         fuente = c.fetchone()
         if not fuente:
-            raise RuntimeError('Ejecuta antes sql/00_configuracion_inicial.sql en SSMS.')
+            raise RuntimeError('No se encontró la fuente ciudadana. Revisa Database Chalco.sql en SSMS.')
         c.execute('''EXEC dbo.sp_registrar_reporte
                     @id_fuente=?, @canal=?, @descripcion=?, @latitud=?, @longitud=?, @ubicacion=?''',
                     int(fuente[0]), 'FORMULARIO', datos['descripcion'],
@@ -80,7 +80,7 @@ def registrar_reporte(datos):
 
 # Seguimiento ciudadano a partir de la vista pública.
 def consultar_folio(folio):
-    """Solo información autorizada por la vista pública V3.1."""
+    """Solo información autorizada por la vista pública."""
     with transaccion() as db:
         c = db.cursor()
         c.execute('''SELECT r.folio_clc AS folio, s.fecha_recepcion, s.estado_atencion, s.prioridad_semaforo,
@@ -112,7 +112,7 @@ def listar_reportes_mapa(maximos=350):
 def listar_expedientes_mapa(maximos=250):
     """Fichas públicas verificadas sobre los reportes locales georreferenciados.
 
-    El semáforo, la severidad y los mantenimientos salen de la vista pública V3.1,
+    El semáforo, la severidad y los mantenimientos salen de la vista pública,
     que excluye evaluaciones simuladas. Solo se añaden medidas de inspecciones
     OBSERVADAS y VALIDADAS y archivos explícitamente APROBADOS.
     """

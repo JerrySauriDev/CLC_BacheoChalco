@@ -9,7 +9,7 @@ COLUMNAS = {'FOLIO', 'LATITUD', 'LONGITUD', 'ESTATUS', 'COMUNIDAD DEL SERVICIO',
 def leer_archivo_municipal(archivo=None):
     """Incluye filas sin coordenadas; no deduplica ni corrige datos de origen."""
     filas = []
-    # Se puede utilizar otro CSV para pruebas sin alterar el archivo municipal.
+    # Permite consultar otro CSV sin alterar el archivo municipal.
     if archivo is None:
         archivo = ARCHIVO
     ruta = Path(archivo)

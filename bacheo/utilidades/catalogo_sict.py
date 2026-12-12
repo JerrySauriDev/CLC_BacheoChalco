@@ -128,10 +128,9 @@ def descripcion_deterioro_sict(clave):
             'seccion': ficha['seccion'], 'pagina': ficha['pagina']}
 
 def leer_manual_sict():
-    """PDF local aportado por el usuario; evita enlaces externos que fallen."""
     from functools import lru_cache
     from pathlib import Path
-    ruta = Path(__file__).resolve().parents[2] / 'referencias' / 'M-CSV-CAR-1-03-008-23.pdf'
+    ruta = Path(__file__).resolve().parents[2] / 'docs' / 'Referencias' / 'M-CSV-CAR-1-03-008-23.pdf'
     if not ruta.is_file():
         return None
     return _leer_bytes(ruta)

@@ -15,7 +15,7 @@ def leer_copia_publica() -> dict:
         with ARCHIVO_PUBLICO.open(encoding='utf-8') as archivo:
             datos = json.load(archivo)
         if not isinstance(datos, dict) or datos.get('version') != 1:
-            raise ValueError('Versión de copia pública desconocida')
+            raise ValueError('Formato de copia pública no reconocido')
         filas = datos.get('registros')
         if not isinstance(filas, list) or len(filas) > 350:
             raise ValueError('Cantidad de registros no válida')

@@ -48,7 +48,7 @@ def exportar():
     datos = {
         'version': 1,
         'generado_utc': datetime.now(timezone.utc).isoformat(timespec='seconds'),
-        'origen': 'SQL Server / vista pública v_seguimiento_ciudadano_v31',
+        'origen': 'SQL Server / seguimiento ciudadano',
         'nota': 'Prototipo universitario; copia de solo lectura, no datos municipales oficiales ni tiempo real',
         'registros': salida,
     }

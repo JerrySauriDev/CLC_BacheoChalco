@@ -78,7 +78,7 @@ def seleccionar_fuente(cursor):
     cursor.execute('SELECT TOP(1) id_fuente FROM dbo.fuente WHERE nombre=? AND tipo_fuente=N\'INSPECCION\'', FUENTE_TECNICA)
     row=cursor.fetchone()
     if not row:
-        raise RuntimeError('Ejecuta sql/01_configuracion_tecnica.sql para registrar la fuente INSPECCION.')
+        raise RuntimeError('No se encontró la fuente de inspección. Revisa Database Chalco.sql en SSMS.')
     return int(row[0])
 
 # Consultas operativas: reportes, tramos y baches disponibles.
@@ -274,7 +274,7 @@ def _fuente_para_intervencion(cur,naturaleza):
     if naturaleza=='SIMULADO':
         cur.execute("SELECT TOP 1 id_fuente FROM dbo.fuente WHERE tipo_fuente=N'SIMULACION' AND nombre=N'Bacheo Inteligente - simulaciones de mantenimiento'")
         row=cur.fetchone()
-        if row is None: raise RuntimeError('Ejecuta sql/02_habilitar_mapa_v33.sql para habilitar simulaciones separadas.')
+        if row is None: raise RuntimeError('No se encontró la fuente de simulación. Revisa Database Chalco.sql en SSMS.')
         return int(row[0])
     return seleccionar_fuente(cur)
 
@@ -329,7 +329,7 @@ def planificar_mantenimiento(id_reporte,tratamiento,finalidad,motivo,fecha_progr
                   fecha_programada,str(tratamiento).strip()[:80],fuente,tecnico,finalidad,str(motivo).strip()[:600])
         id_m=int(c.fetchone()[0])
         c.execute('INSERT dbo.mantenimiento_bache(id_mantenimiento,id_bache,nota) VALUES(?,?,?)',
-                  id_m,id_bache,'Registrado desde el prototipo Streamlit v3')
+                  id_m,id_bache,'Registrado desde Bacheo Inteligente')
         if costo_estimado is not None and float(costo_estimado)>0:
             c.execute('''INSERT dbo.mantenimiento_costo(id_mantenimiento,naturaleza,monto_mxn,id_fuente,nota)
                          VALUES(?,N'ESTIMADO',?,?,N'Escenario de planeación')''',id_m,float(costo_estimado),fuente)
@@ -369,7 +369,7 @@ def finalizar_mantenimiento(id_reporte,id_mantenimiento,fecha_ejecucion,resultad
                       naturaleza,cantidad,metodo_cantidad,id_fuente)
                       VALUES(?,?,?,N'REAL',?,N'Registro del personal encargado',?)''',
                       int(id_mantenimiento),int(row.id_bache),int(id_material),float(cantidad_real),int(row.id_fuente))
-        # No cerrar un bache ciudadano a partir de pruebas simuladas.
+        # No cerrar un bache ciudadano a partir de intervenciones simuladas.
         # Un mantenimiento preventivo tampoco cierra automáticamente un reporte de bache.
         if row.finalidad=='CORRECTIVO' and row.tipo_fuente!='SIMULACION':
             c.execute('EXEC dbo.sp_cerrar_reportes_por_mantenimiento @id_mantenimiento=?',int(id_mantenimiento))

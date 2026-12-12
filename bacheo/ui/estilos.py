@@ -33,8 +33,7 @@ CSS = r"""
 /* Las métricas utilizan el fondo y el contraste de la configuración de Streamlit. */
 [data-testid="stMetric"] {min-width:0;}
 div[data-testid="stPageLink"] a {font-weight:600; text-align:center; border-radius:8px; padding:.3rem .4rem;}
-/* V3.6: navegación nativa de Streamlit en la barra superior.
-   Ya no se intenta fijar un st.container dentro de la zona desplazable. */
+/* Navegación nativa de Streamlit en la barra superior. */
 .bi-blog-kicker {font-size:.86rem; font-weight:750; letter-spacing:.085em;
   color:#238c95; text-transform:uppercase; margin:3px 0 10px;}
 .bi-blog-intro {font-size:1.05rem; line-height:1.72; max-width:760px;
@@ -128,8 +127,7 @@ div[data-testid="stPageLink"] a {font-weight:600; text-align:center; border-radi
   h1,h2,h3,h4,p,li {overflow-wrap:break-word; word-break:normal; hyphens:auto;}
 }
 
-/* V4.1: indicadores y ranking que no se rompen en móviles.
-   Todos sus textos heredan el tema claro/oscuro; sin tarjetas blancas forzadas. */
+/* Indicadores y ranking adaptables a móviles y al tema claro u oscuro. */
 .bi-mini-kpi-grid {
   display:grid; grid-template-columns:repeat(var(--bi-kpi-cols,3),minmax(0,1fr));
   gap:.62rem; margin:.25rem 0 .9rem;

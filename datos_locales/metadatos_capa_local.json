@@ -4,7 +4,7 @@
   "vialidades_con_nombre": 10408,
   "sin_nombre": 3192,
   "geometrias_omitidas": 0,
-  "archivo_generado": "C:\\Users\\gejxi\\Desktop\\CLC_BacheoChalco\\datos_locales\\vialidades_chalco.geojson",
+  "archivo_generado": "vialidades_chalco.geojson",
   "segmentos_con_nombre": 10408,
   "recorte_municipal_con_poligono": true
 }
