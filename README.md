@@ -1,97 +1,98 @@
-# Cuando la calle cuesta: la ciencia de datos en el impacto social
+# Cuando la calle cuesta
 
-Es un prototipo universitario para explorar cómo se puede documentar el camino de un reporte ciudadano: desde ubicar un desperfecto vial hasta registrar su inspección, prioridad y posible mantenimiento. La aplicación combina una interfaz web, cartografía, análisis de datos y, en su ejecución local para Windows, una base de datos SQL Server.
+## Ciencia de datos en el impacto social
 
-> **Importante:** no es un servicio municipal oficial ni sustituye una inspección profesional. Los reportes, prioridades, mediciones y costos del prototipo no demuestran obras realizadas ni impacto social. La prioridad es una decisión documentada de atención; no es una probabilidad de accidente.
+Aplicación universitaria desarrollada con **Streamlit** para documentar el recorrido de reportes de baches en Chalco, Estado de México: ubicación ciudadana, seguimiento por folio, inspección técnica, cálculo integral de secciones, priorización y mantenimiento.
 
-## Dos formas de usar el proyecto
+El proyecto combina un portal ciudadano, cartografía local, análisis estadístico, SQL Server y una demostración por sesión. Es un prototipo académico: no es un servicio municipal oficial, no acredita la existencia de obras ni sustituye una inspección profesional.
 
-El comportamiento depende del sistema operativo:
+## Estado de la aplicación
 
-| Entorno | Qué ofrece | Dónde quedan los datos |
+La aplicación selecciona su modo según el sistema operativo:
+
+| Entorno | Comportamiento | Persistencia |
 |---|---|---|
-| **Windows local** | Portal ciudadano, mapa, reportes con folio CLC, seguimiento y centro técnico conectado a SQL Server. | Los registros operativos se guardan en la base SQL Server configurada. |
-| **No Windows** | Recorrido de demostración para practicar reportes, inspecciones, cálculos e intervenciones. | Datos ficticios en la sesión actual; no se guardan en SQL Server ni en disco. Los folios llevan el prefijo `DEMO-CLC`. |
+| Windows | Intenta conectar el portal y el centro técnico con SQL Server mediante la configuración de `.env`. | Reportes y operaciones registradas en la base configurada. |
+| Otro sistema operativo | Activa el recorrido de demostración con datos ficticios. | Datos temporales en `st.session_state`; se pierden al reiniciar o cambiar de sesión. |
 
-El panel público y el mapa pueden mostrar por separado una copia histórica de datos municipales y una exportación pública del prototipo. Son fuentes independientes, no una consulta en tiempo real de la base operativa.
+En Windows local, el acceso técnico es un módulo separado del portal público y solo está habilitado al ejecutar Streamlit en `127.0.0.1`.
 
-## Cómo funciona el flujo
+## Funcionalidades
 
-### 1. La ciudadanía registra un reporte
+- Captura de ubicación mediante mapa, coordenadas o geolocalización.
+- Sugerencia aproximada de vialidad a partir de la capa cartográfica local.
+- Registro de observaciones ciudadanas y fotografías temporales.
+- Consulta pública de seguimiento por folio.
+- Gestión técnica de reportes, validación, severidad y prioridad.
+- Clasificación orientativa con referencias del catálogo SICT.
+- Estimación de volumen mediante integración trapezoidal con secciones transversales.
+- Programación y seguimiento de intervenciones de mantenimiento.
+- Indicadores operativos, costos hipotéticos y análisis territorial y temporal.
+- Vista separada de la copia histórica municipal en formato CSV.
 
-La persona ubica el desperfecto en el mapa, usa opcionalmente el GPS o introduce coordenadas. Puede revisar una sugerencia de vialidad cercana, corregirla y confirmarla; la cercanía del punto no comprueba por sí sola cuál calle es la correcta. Después describe lo que observa y, si lo desea, adjunta una fotografía.
+La prioridad es una decisión documentada y no una probabilidad de accidente. Las imágenes, mediciones y registros simulados no deben presentarse como evidencia física aprobada.
 
-En Windows, el reporte se envía a SQL Server y la aplicación muestra el folio CLC que devuelve la base. En la demostración, se genera un folio DEMO-CLC y el reporte solo existe en esa sesión. La descripción ciudadana representa una observación, no un diagnóstico técnico.
+## Tecnologías
 
-### 2. El personal técnico revisa el reporte
+- Python y Streamlit.
+- Pandas y Altair para análisis y visualización.
+- Folium y Streamlit-Folium para mapas.
+- Shapely y Pyproj para la preparación geoespacial.
+- PyODBC y Microsoft SQL Server para el modo local.
+- Python-dotenv para la configuración local.
 
-En el entorno local, el acceso técnico está separado del portal ciudadano. El flujo permite revisar reportes, asociarlos con un bache o tramo, registrar una inspección y documentar una prioridad. La interfaz también contempla mediciones, evidencia fotográfica, materiales e intervenciones preventivas o correctivas.
+## Requisitos
 
-La severidad del daño y la prioridad de atención son conceptos distintos. Las referencias abreviadas del catálogo SICT ayudan a documentar la clasificación del deterioro, pero el catálogo no diagnostica el pavimento ni asigna automáticamente una prioridad. Algunas claves internas del prototipo tampoco son códigos normativos publicados por la SICT (Secretaría de Infraestructura, Comunicaciones y Transportes [SICT], 2023).
+### Demostración en otro sistema operativo
 
-### 3. Se estiman volúmenes por secciones
+- Python compatible con las dependencias de `requirements.txt`.
+- Una ejecución local de Streamlit.
+- No se requiere SQL Server ni archivo `.env`.
 
-Cuando se registran áreas de secciones transversales a lo largo de una distancia, el módulo estima el volumen sumando prismas trapezoidales:
+### Modo local en Windows
 
-`V = Σ [(Aᵢ + Aᵢ₊₁) / 2] × (xᵢ₊₁ − xᵢ)`
+- Windows.
+- Python compatible con las dependencias del proyecto.
+- Microsoft SQL Server con una base preparada.
+- Microsoft ODBC Driver for SQL Server instalado.
+- Acceso de Windows integrado a la instancia y base configuradas.
+- Archivos SQL de configuración y objetos requeridos por el esquema existente.
 
-Aquí, `A` es el área de cada sección y `x` su posición longitudinal. Es una aproximación numérica de la integral definida mediante trapecios (OpenStax, s. f.). El resultado es una estimación basada en las mediciones ingresadas: no certifica el volumen real de material utilizado. Si hay varias mediciones de un mismo bache, sumarlas tampoco equivale necesariamente a contar volumen físico único.
+Esta carpeta no contiene un instalador automático de una base vacía. Los scripts SQL deben aplicarse y revisarse sobre una base administrada.
 
-### 4. Se consulta el seguimiento y los indicadores
+## Instalación
 
-El portal permite consultar un folio y mostrar los datos autorizados disponibles. La publicación distingue registros operativos de evidencia observada, validada y aprobada; una foto o una medición pendiente de revisión no se presenta como evidencia aprobada.
-
-El centro de gestión local incluye cuatro áreas: gestión de reportes e intervenciones, inteligencia de negocios, inspección y cálculo integral, y análisis de mantenimiento y costos. Los indicadores SQL se consultan cuando la persona los solicita. En Inteligencia de negocios, el orden de atención reúne los daños con prioridad técnica vigente, primero alta, después media y baja; la antigüedad del reporte desempata. Se distinguen los casos por verificar y los trabajos programados. En la demostración se aplica el mismo orden únicamente a los registros ficticios de la sesión. Las lecturas relacionadas usan una transacción con aislamiento `SERIALIZABLE` para procurar un corte consistente durante la consulta; ese nivel controla el comportamiento de lectura y bloqueo de SQL Server (Microsoft, 2026).
-
-El resumen cuenta cada tabla por separado. Sus conteos no deben sumarse como si tuvieran la misma granularidad. Las proporciones de calidad se calculan sobre registros observados y validados; si no hay denominador, se muestran como no disponibles, no como 0 %. El Data Warehouse se mantiene aparte de la interfaz: no se requiere SSAS, OLAP ni MDX para iniciar la aplicación.
-
-## Arquitectura, en breve
-
-```mermaid
-flowchart LR
-    U[Portal ciudadano] --> P[Aplicación Streamlit]
-    P -->|Windows local| S[(SQL Server operativo)]
-    S --> T[Gestión técnica e indicadores]
-    P -->|No Windows| D[Demostración por sesión]
-    D --> D1[Estado temporal y ficticio]
-    M[CSV histórico y copia pública JSON] --> P
-    G[GeoJSON y GeoPackage local] --> P
-    S -. ETL y Data Warehouse existentes, independientes .-> W[(Data Warehouse)]
-```
-
-Streamlit vuelve a ejecutar el script cuando hay interacciones; la aplicación usa el estado de sesión para conservar selecciones y datos temporales entre esas ejecuciones (Streamlit, s. f.). En particular, el ejercicio de demostración mantiene sus registros separados por sesión y no los convierte en reportes reales.
-
-## Requisitos para el modo local
-
-- Windows y Python compatible con las dependencias del proyecto (el código requiere Python 3.10 o posterior).
-- SQL Server con la base operativa del proyecto ya configurada y las versiones de esquema que requieren sus módulos. Esta carpeta **no es un instalador de una base vacía**.
-- Un controlador ODBC de Microsoft para SQL Server instalado en Windows; el nombre del controlador debe coincidir con `SQL_DRIVER`.
-- Acceso de Windows a la instancia y base configuradas. La conexión del código usa autenticación integrada de Windows.
-
-La aplicación inicia en `127.0.0.1`, es decir, en la computadora local. La gestión analítica local está condicionada a esa ejecución en Windows; no publiques el servidor ni cambies su dirección para exponer el área técnica.
-
-## Instalación y ejecución en Windows
-
-Abre en VS Code la carpeta que contiene `app.py`. En PowerShell:
+Desde la carpeta del repositorio, abre una terminal de PowerShell:
 
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 Copy-Item .env.example .env
 ```
 
-Edita `.env` con el nombre de tu instancia y base, además del controlador ODBC instalado:
+Edita `.env` con los datos de tu equipo:
 
 ```dotenv
-SQL_SERVER=MI_EQUIPO\SQLEXPRESS
+SQL_SERVER=DESKTOP-TU_EQUIPO\SQLEXPRESS
 SQL_DATABASE=BacheoChalco
 SQL_DRIVER=ODBC Driver 17 for SQL Server
 TECH_USER_ID=
 TECH_PASSWORD_HASH=
 ```
 
-Los valores anteriores son ejemplos: usa los de tu instalación. Para crear el hash de la contraseña técnica, ejecuta `python herramientas\generar_clave.py` y pega en `.env` únicamente la línea `TECH_PASSWORD_HASH` que imprime la herramienta. El identificador técnico se obtiene al preparar la configuración SQL correspondiente.
+`SQL_SERVER`, `SQL_DATABASE` y `SQL_DRIVER` son utilizados por la conexión a SQL Server.
+
+Para crear el hash de una contraseña técnica:
+
+```powershell
+python herramientas\generar_clave.py
+```
+
+La herramienta solicita la contraseña y genera una línea que debe asignarse a `TECH_PASSWORD_HASH`. `TECH_USER_ID` debe corresponder a un usuario técnico o administrador registrado en la base.
+
+## Ejecución
 
 Inicia la aplicación:
 
@@ -99,94 +100,134 @@ Inicia la aplicación:
 python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501
 ```
 
-Después abre [http://127.0.0.1:8501](http://127.0.0.1:8501).
+Abre:
 
-### Antes de conectar una base
-
-Los scripts de `sql/` preparan objetos o funciones concretos sobre una base existente; no constituyen una migración automática desde cero. Por ejemplo, `sql/00_configuracion_inicial.sql` presupone tablas y objetos anteriores, y la configuración técnica también comprueba requisitos de esquema. Los archivos de `sql/historico/` y los scripts del Data Warehouse son referencias de versiones previas, no pasos que deban ejecutarse a ciegas.
-
-Confirma primero la versión y el estado de tu base con quien la administre. No ejecutes scripts históricos, DDL del Data Warehouse ni reinicios de identidad sobre una base en uso sin revisar su contenido y contar con un respaldo.
+[http://127.0.0.1:8501](http://127.0.0.1:8501)
 
 ### Ejecutar la demostración
 
-La demostración no requiere SQL Server ni configurar `.env`. Puede iniciarse en Windows o en otro sistema operativo compatible con las dependencias:
+En Windows, instala las dependencias y inicia la aplicación normalmente. Para el recorrido ficticio sin SQL Server, ejecútala desde un sistema operativo distinto de Windows:
 
 ```powershell
 python -m pip install -r requirements.txt
 python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501
 ```
 
-La aplicación detecta `os.name` y activa automáticamente el recorrido temporal con datos ficticios. Los reportes, inspecciones y cambios de esta sesión no se guardan en SQL Server ni en disco.
+En demostración aparecen folios con prefijo `DEMO-CLC`. Los reportes, inspecciones, prioridades e intervenciones se conservan únicamente durante la sesión actual.
 
-### Dependencias opcionales
+## Base de datos
 
-Para regenerar la capa local desde un GeoPackage:
+Los archivos SQL se encuentran en `sql/`:
+
+- `Database Chalco.sql`: creación o preparación del modelo principal.
+- `Procedimientos y vistas.sql`: procedimientos y vistas operativas.
+- `Reportes municipales.sql`: referencias de reportes municipales.
+- `Contexto territorial.sql`: contexto territorial y tablas relacionadas.
+- `Data Warehouse Chalco.sql`: esquema analítico opcional.
+- `Consultas de verificacion.sql`: verificaciones de la configuración.
+
+Estos archivos no forman una migración automática y pueden depender unos de otros. Confirma su versión y ejecuta únicamente los objetos que correspondan a tu entorno, contando con un respaldo y con autorización del administrador.
+
+La aplicación comprueba que existan, al menos:
+
+- `dbo.sp_registrar_reporte`.
+- `dbo.v_seguimiento_ciudadano_v31`.
+- Las tablas y procedimientos técnicos y analíticos requeridos por los módulos abiertos.
+
+No publiques `server.address = 0.0.0.0` ni cambies la dirección local si deseas mantener aislada la gestión técnica.
+
+## Preparación cartográfica
+
+El repositorio ya incluye una copia de la red vial en `datos_locales/vialidades_chalco.geojson`.
+
+Para regenerarla desde un GeoPackage recortado:
 
 ```powershell
 python -m pip install -r requirements-cartografia.txt
 python herramientas\crear_capa_local.py --archivo datos_locales\red_vial_chalco.gpkg
 ```
 
-Para preparar una copia pública desde una base operativa:
+El comando puede aceptar `--capa` para seleccionar una de las capas lineales del GeoPackage y `--salida` para cambiar el archivo de destino.
+
+## Copia pública
+
+Para generar `datos_publicos/expedientes_publicos.json` desde una base operativa:
 
 ```powershell
 python herramientas\exportar_publico.py
 ```
 
-Revisa manualmente `datos_publicos/expedientes_publicos.json` antes de compartirlo: el exportador aplica una lista blanca de campos, pero los datos deben seguir una revisión institucional.
+El exportador usa una lista blanca de campos y excluye descripciones, datos de contacto, rutas privadas y fotografías. Antes de compartir el JSON debes revisar manualmente su contenido y confirmar que los registros son publicables.
+
+La copia pública es de solo lectura. Su fecha `generado_utc` indica cuándo se creó; no representa una actualización en tiempo real.
 
 ## Verificación básica
 
-Instala las dependencias de desarrollo y cartografía:
-
-```powershell
-python -m pip install -r requirements-dev.txt
-```
-
-Comprueba que los archivos Python tengan una sintaxis válida:
+Comprueba la sintaxis de Python:
 
 ```powershell
 python -m compileall app.py bacheo herramientas
 ```
 
-Si el repositorio incorpora una suite de pruebas, puede ejecutarse con:
+El repositorio no incluye actualmente un manifiesto `requirements-dev.txt` ni una suite de pruebas automatizadas configurada. Usa la aplicación y los flujos principales como verificación manual hasta incorporar una suite formal.
 
-```powershell
-python -m pytest
+## Arquitectura
+
+```mermaid
+flowchart LR
+    C[Ciudadanía] --> P[Portal Streamlit]
+    T[Técnico local] --> G[Centro de gestión]
+    P -->|Windows| S[(SQL Server)]
+    G --> S
+    P -->|Otro sistema operativo| D[Estado ficticio por sesión]
+    L[GeoJSON local] --> P
+    CSV[CSV histórico municipal] --> P
+    S --> J[Exportación pública JSON]
 ```
+
+Las fuentes municipal histórica, prototipo operativo y demostración permanecen separadas. Los indicadores no deben compararse ni sumarse como si representaran el mismo universo de registros.
+
+## Cálculo integral
+
+Para mediciones con posición longitudinal `x` y área transversal `A`, el volumen se aproxima con la regla del trapecio:
+
+```text
+V = Σ [(Aᵢ + Aᵢ₊₁) / 2] × (xᵢ₊₁ − xᵢ)
+```
+
+El resultado es una estimación geométrica basada en las secciones ingresadas. No certifica material utilizado ni volumen físico de un bache.
 
 ## Estructura del repositorio
 
 | Ruta | Contenido |
 |---|---|
-| `app.py` | Configura la página y abre el portal. |
-| `bacheo/ui/` | Navegación, portal ciudadano, formularios, componentes y estilos. |
-| `bacheo/cartografia/` | Mapas, utilidades GPS y lectura de geometrías viales. |
-| `bacheo/datos/` | Conexión SQL Server, consultas, publicación y análisis. |
-| `bacheo/tecnico/` | Reglas y pantallas de inspección y gestión técnica. |
-| `bacheo/analitica/` | Paneles de indicadores, integral y mantenimiento. |
-| `bacheo/demo/` | Ejercicio de demostración con estado temporal por sesión. |
-| `bacheo/utilidades/` | Validaciones, folios, formularios y referencias de clasificación. |
-| `datos_publicos/` | CSV histórico, datos de referencia y copia JSON destinada a publicación. |
-| `datos_locales/` | Capa geográfica y metadatos de vialidades. |
-| `sql/` | Scripts de configuración, lecturas del Data Warehouse y referencias históricas. |
-| `herramientas/` | Utilidades locales de configuración y migración de archivos. |
+| `app.py` | Configuración principal y arranque de Streamlit. |
+| `bacheo/ui/` | Portal, navegación, componentes, estilos y fotografías. |
+| `bacheo/cartografia/` | Mapas, GPS y servicios de vialidades. |
+| `bacheo/datos/` | SQL Server, publicaciones, reportes históricos y análisis. |
+| `bacheo/tecnico/` | Acceso técnico y lógica de gestión e inspección. |
+| `bacheo/analitica/` | Paneles SQL, integral y mantenimiento. |
+| `bacheo/demo/` | Recorrido ficticio con estado temporal por sesión. |
+| `bacheo/utilidades/` | Folios, formularios, validaciones y catálogo SICT. |
+| `datos_publicos/` | CSV histórico y datos preparados para publicación. |
+| `datos_locales/` | Capa vial y metadatos locales. |
+| `sql/` | Scripts SQL del modelo operativo y analítico. |
+| `herramientas/` | Generación de claves, preparación cartográfica y migración/exportación. |
+| `docs/` | Referencias y documentación auxiliar. |
 
 ## Datos, seguridad y límites
 
-- `.env` contiene configuración local y está excluido del repositorio. No publiques credenciales, hashes, fotografías privadas ni datos de conexión. `.env.example` solo sirve de plantilla.
-- El modo de demostración es ficticio y temporal. No uses sus resultados como datos de campo.
-- El CSV municipal es una copia histórica, no una conexión en vivo. Sus cifras y comunidades se analizan aparte de los registros operativos.
-- El mapa puede combinar capas visuales, pero eso no convierte fuentes distintas en un único conjunto comparable. La capa de vialidades ofrece sugerencias geográficas; la persona usuaria debe confirmarlas.
-- Los indicadores describen registros disponibles en la base configurada. No acreditan por sí mismos cobertura municipal, exactitud de cálculos, ahorro, reducción de accidentes ni ejecución de obras.
-- Las consultas de la interfaz no sustituyen el control de acceso, respaldo, revisión de cambios ni políticas de privacidad que requiere un despliegue institucional.
+- `.env` contiene configuración local y no debe compartirse ni versionarse.
+- No publiques contraseñas, hashes técnicos, fotografías privadas ni cadenas de conexión.
+- El CSV municipal es una copia histórica; no representa el seguimiento en tiempo real.
+- La capa vial ofrece una sugerencia geográfica que debe confirmarse.
+- Los registros observados pueden separarse de los simulados según su procedencia y validación.
+- Los indicadores no acreditan por sí mismos cobertura municipal, ahorro, reducción de accidentes o ejecución de obras.
+- La aplicación requiere controles institucionales de acceso, respaldo, privacidad y auditoría para un despliegue real.
 
 ## Referencias
 
-Microsoft. (2026, 2 de noviembre). *SET TRANSACTION ISOLATION LEVEL (Transact-SQL)*. Microsoft Learn. https://learn.microsoft.com/en-us/sql/t-sql/statements/set-transaction-isolation-level-transact-sql
-
-OpenStax. (s. f.). *3.6 Numerical integration*. En *Calculus volume 2*. Rice University. https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration
-
-Secretaría de Infraestructura, Comunicaciones y Transportes. (2023, 6 de diciembre). *Manual M-CSV-CAR-1-03-008/23* [Referencia de catálogo de deterioros de pavimentos usada por el prototipo].
-
-Streamlit. (s. f.). *Session state*. Streamlit documentation. https://docs.streamlit.io/develop/concepts/architecture/session-state
+- Microsoft. (2026). *SET TRANSACTION ISOLATION LEVEL (Transact-SQL)*. Microsoft Learn. https://learn.microsoft.com/en-us/sql/t-sql/statements/set-transaction-isolation-level-transact-sql
+- OpenStax. (s. f.). *3.6 Numerical integration*. *Calculus Volume 2*. https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration
+- Secretaría de Infraestructura, Comunicaciones y Transportes. (2023). *Manual M-CSV-CAR-1-03-008/23*.
+- Streamlit. (s. f.). *Session state*. https://docs.streamlit.io/develop/concepts/architecture/session-state

@@ -1,0 +1,201 @@
+﻿-- Carga los 75 reportes publicados por el Gobierno de Chalco (02/06/2026).
+-- Fuente: https://datosabiertos.chalco.gob.mx/repositorio/reportes-de-bacheo/
+-- SHA-256 del CSV: 8a34a00a2fa675776e4e696fa0b75387b2deaf6e988b884c5213e2d4db0a1730
+-- @Aplicar = 0 muestra la vista previa; 1 realiza la carga sin duplicar registros.
+USE [BacheoChalco];
+GO
+IF DB_NAME() <> N'BacheoChalco'
+    THROW 51000, N'Base de datos incorrecta.', 1;
+SET NOCOUNT ON;
+SET XACT_ABORT ON;
+SET ANSI_NULLS ON;
+SET QUOTED_IDENTIFIER ON;
+SET ANSI_PADDING ON;
+SET ANSI_WARNINGS ON;
+SET CONCAT_NULL_YIELDS_NULL ON;
+SET ARITHABORT ON;
+SET NUMERIC_ROUNDABORT OFF;
+DECLARE @Aplicar bit = 0;
+DECLARE @NombreFuente nvarchar(150) = N'Reportes de bacheo de Chalco - corte 2026-06-02';
+DECLARE @Referencia nvarchar(500) = N'https://datosabiertos.chalco.gob.mx/repositorio/reportes-de-bacheo/';
+DECLARE @IdFuente int;
+DECLARE @Insertados int = 0;
+
+-- Se conserva el contenido original para revisar los datos antes de cargarlos.
+DECLARE @Reportes TABLE (
+    id_origen int PRIMARY KEY,
+    referencia_origen nvarchar(40) UNIQUE,
+    comunidad nvarchar(120),
+    latitud decimal(12,8) NULL,
+    longitud decimal(12,8) NULL,
+    estado_origen nvarchar(30),
+    origen nvarchar(30),
+    fecha_recepcion datetime2(0),
+    ubicacion_estado nvarchar(30)
+);
+INSERT INTO @Reportes VALUES
+    (1, N'BACH-1', N'PASEOS DE CHALCO', 19.25001269, -98.89309822, N'FINALIZADO', N'SISTEMA', N'2025-01-20T20:47:00', N'REPORTADA'),
+    (2, N'BACH-2', N'SAN MATEO HUITZILZINGO', 19.22785722, -98.92024965, N'FINALIZADO', N'SISTEMA', N'2025-02-20T12:42:00', N'REPORTADA'),
+    (3, N'BACH-3', N'VILLAS DE SAN MARTIN', 19.26973104, -98.83381989, N'FINALIZADO', N'SISTEMA', N'2025-04-28T18:34:00', N'REPORTADA'),
+    (4, N'BACH-4', N'VILLAS DE SAN MARTIN', 19.2664586, -98.83297145, N'FINALIZADO', N'SISTEMA', N'2025-05-05T22:42:00', N'REPORTADA'),
+    (5, N'BACH-5', N'CHALCO CENTRO', 19.25600285, -98.90553473, N'FINALIZADO', N'SISTEMA', N'2025-05-06T13:17:00', N'REPORTADA'),
+    (6, N'BACH-6', N'NUEVA SAN ANTONIO', 19.27348342, -98.89505679, N'FINALIZADO', N'SISTEMA', N'2025-05-07T17:27:00', N'REPORTADA'),
+    (7, N'BACH-7', N'SANTA CATARINA AYOTZINGO (RANCHO SAN MIGUEL)', 19.26621701, -98.88805947, N'FINALIZADO', N'SISTEMA', N'2025-05-19T12:54:00', N'REPORTADA'),
+    (8, N'BACH-8', N'SANTA CATARINA AYOTZINGO (RANCHO SAN MIGUEL)', 19.26621701, -98.88805947, N'FINALIZADO', N'SISTEMA', N'2025-05-19T12:59:00', N'REPORTADA'),
+    (9, N'BACH-9', N'PUEBLO NUEVO', 19.64065754, -98.91098144, N'FINALIZADO', N'SISTEMA', N'2025-06-17T10:03:00', N'REVISAR_UBICACION'),
+    (10, N'BACH-10', N'CHALCO CENTRO', 19.26012243, -98.89772701, N'FINALIZADO', N'SISTEMA', N'2025-06-26T07:47:00', N'REPORTADA'),
+    (11, N'BACH-11', N'COVADONGA', 19.2715416, -98.90909588, N'NUEVO', N'SISTEMA', N'2025-06-27T12:00:00', N'REPORTADA'),
+    (12, N'BACH-12', N'COVADONGA', 19.27148228, -98.90902561, N'NUEVO', N'SISTEMA', N'2025-07-01T09:00:00', N'REPORTADA'),
+    (13, N'BACH-13', N'SANTA CATARINA AYOTZINGO', 19.21049322, -98.9396758, N'NUEVO', N'SISTEMA', N'2025-07-01T14:53:00', N'REPORTADA'),
+    (14, N'BACH-14', N'BARRIO SAN ANTONIO', NULL, NULL, N'FINALIZADO', N'SISTEMA', N'2025-07-17T20:21:00', N'SIN_COORDENADAS'),
+    (15, N'BACH-15', N'SANTA CATARINA AYOTZINGO', 19.2076415, -98.92646546, N'NUEVO', N'SISTEMA', N'2025-07-24T14:39:00', N'REPORTADA'),
+    (16, N'BACH-16', N'CULTURAS DE MÉXICO', 19.26763686, -98.90641901, N'FINALIZADO', N'SISTEMA', N'2025-07-28T17:37:00', N'REPORTADA'),
+    (17, N'BACH-17', N'CULTURAS DE MÉXICO', 19.2655379, -98.90488428, N'FINALIZADO', N'SISTEMA', N'2025-07-28T17:48:00', N'REPORTADA'),
+    (18, N'BACH-18', N'CULTURAS DE MÉXICO', 19.26538742, -98.90476942, N'FINALIZADO', N'SISTEMA', N'2025-07-28T17:57:00', N'REPORTADA'),
+    (19, N'BACH-19', N'CULTURAS DE MÉXICO', 19.26512534, -98.90459356, N'FINALIZADO', N'SISTEMA', N'2025-07-28T18:14:00', N'REPORTADA'),
+    (20, N'BACH-20', N'CULTURAS DE MÉXICO', 19.2651324, -98.90459718, N'FINALIZADO', N'SISTEMA', N'2025-07-28T18:24:00', N'REPORTADA'),
+    (21, N'BACH-21', N'CULTURAS DE MÉXICO', 19.26487115, -98.90444765, N'FINALIZADO', N'SISTEMA', N'2025-07-28T18:33:00', N'REPORTADA'),
+    (22, N'BACH-22', N'PUEBLO NUEVO', 19.26937129, -98.85279616, N'FINALIZADO', N'SISTEMA', N'2025-08-02T08:06:00', N'REPORTADA'),
+    (23, N'BACH-23', N'PUEBLO NUEVO', 19.2692445, -98.85255047, N'FINALIZADO', N'SISTEMA', N'2025-08-06T12:51:00', N'REPORTADA'),
+    (24, N'BACH-24', N'BARRIO LA CONCHITA', 19.25091821, -98.89184474, N'FINALIZADO', N'SISTEMA', N'2025-08-07T15:56:00', N'REPORTADA'),
+    (25, N'BACH-25', N'SAN LUCAS AMALINALCO', 19.26341571, -98.8669415, N'FINALIZADO', N'SISTEMA', N'2025-08-19T23:44:00', N'REPORTADA'),
+    (26, N'BACH-26', N'LOS HEROES CHALCO III', 19.27818505, -98.84817034, N'NUEVO', N'SISTEMA', N'2025-08-30T11:56:00', N'REPORTADA'),
+    (27, N'BACH-27', N'SAN PABLO ATLAZALPAN (EL RECODO  SAN JOSÉ AXALCO)', 19.20801982, -98.91474958, N'NUEVO', N'SISTEMA', N'2025-08-30T16:57:00', N'REPORTADA'),
+    (28, N'BACH-28', N'SAN PABLO ATLAZALPAN (EL RECODO  SAN JOSÉ AXALCO)', 19.20801801, -98.91472597, N'NUEVO', N'SISTEMA', N'2025-08-30T17:01:00', N'REPORTADA'),
+    (29, N'BACH-29', N'BARRIO SAN ANTONIO', NULL, NULL, N'FINALIZADO', N'SISTEMA', N'2025-09-10T19:47:00', N'SIN_COORDENADAS'),
+    (30, N'BACH-30', N'UNIÓN DE GUADALUPE', 19.27961375, -98.91042252, N'FINALIZADO', N'SISTEMA', N'2025-09-18T17:25:00', N'REPORTADA'),
+    (31, N'BACH-31', N'LOS ALAMOS', 19.24345272, -98.85756348, N'FINALIZADO', N'SISTEMA', N'2025-09-20T15:22:00', N'REPORTADA'),
+    (32, N'BACH-32', N'LOS ALAMOS', 19.243532, -98.85756273, N'FINALIZADO', N'SISTEMA', N'2025-09-20T15:26:00', N'REPORTADA'),
+    (33, N'BACH-33', N'SAN MARCOS HUIXTOCO', 19.30400912, -98.85708463, N'FINALIZADO', N'SISTEMA', N'2025-09-23T09:35:00', N'REPORTADA'),
+    (34, N'BACH-34', N'SAN MARCOS HUIXTOCO', 19.30417243, -98.85592093, N'FINALIZADO', N'SISTEMA', N'2025-09-23T09:42:00', N'REPORTADA'),
+    (35, N'BACH-35', N'SAN MARCOS HUIXTOCO', 19.30405627, -98.85533925, N'FINALIZADO', N'SISTEMA', N'2025-09-23T09:50:00', N'REPORTADA'),
+    (36, N'BACH-36', N'SAN MARCOS HUIXTOCO', 19.30327323, -98.85420009, N'FINALIZADO', N'SISTEMA', N'2025-09-23T09:53:00', N'REPORTADA'),
+    (37, N'BACH-37', N'SAN MARCOS HUIXTOCO', 19.30322953, -98.85419003, N'FINALIZADO', N'SISTEMA', N'2025-09-23T09:57:00', N'REPORTADA'),
+    (38, N'BACH-38', N'VILLAS DE SAN MARTIN', 19.26711767, -98.83299899, N'NUEVO', N'SISTEMA', N'2025-09-27T11:52:00', N'REPORTADA'),
+    (39, N'BACH-39', N'LOS HEROES CHALCO', 19.26280743, -98.84839726, N'FINALIZADO', N'SISTEMA', N'2025-09-29T13:08:00', N'REPORTADA'),
+    (40, N'BACH-40', N'CHALCO CENTRO', 19.26013353, -98.89772655, N'FINALIZADO', N'SISTEMA', N'2025-09-29T15:36:00', N'REPORTADA'),
+    (41, N'BACH-41', N'BARRIO SAN ANTONIO', 19.26014042, -98.89770031, N'FINALIZADO', N'SISTEMA', N'2025-09-29T17:42:00', N'REPORTADA'),
+    (42, N'BACH-42', N'SAN GREGORIO CUAUTZINGO', 19.26545275, -98.85415087, N'FINALIZADO', N'SISTEMA', N'2025-09-30T12:39:00', N'REPORTADA'),
+    (43, N'BACH-43', N'CASCO DE SAN JUAN', 19.27094496, -98.88299274, N'FINALIZADO', N'SISTEMA', N'2025-10-03T16:22:00', N'REPORTADA'),
+    (44, N'BACH-44', N'SAN PABLO ATLAZALPAN', 19.21982101, -98.90936152, N'NUEVO', N'SISTEMA', N'2025-10-08T21:36:00', N'REPORTADA'),
+    (45, N'BACH-45', N'BARRIO LA CONCHITA', 19.2593162, -98.8936714, N'FINALIZADO', N'SISTEMA', N'2025-10-09T18:40:00', N'REPORTADA'),
+    (46, N'BACH-46', N'BARRIO LA CONCHITA', 19.25928823, -98.893766, N'FINALIZADO', N'SISTEMA', N'2025-10-09T18:45:00', N'REPORTADA'),
+    (47, N'BACH-47', N'BARRIO SAN ANTONIO', 19.25516803, -98.9032661, N'FINALIZADO', N'SISTEMA', N'2025-10-11T09:18:00', N'REPORTADA'),
+    (48, N'BACH-48', N'SANTA CATARINA AYOTZINGO', 19.20888353, -98.93269006, N'FINALIZADO', N'SISTEMA', N'2025-10-16T12:08:00', N'REPORTADA'),
+    (49, N'BACH-49', N'SANTA CATARINA AYOTZINGO', 19.20888353, -98.93269006, N'FINALIZADO', N'SISTEMA', N'2025-10-16T12:08:00', N'REPORTADA'),
+    (50, N'BACH-50', N'PASEOS DE CHALCO', 19.24997625, -98.89294192, N'FINALIZADO', N'SISTEMA', N'2025-10-28T16:27:00', N'REPORTADA'),
+    (51, N'BACH-51', N'LOS HEROES CHALCO', 19.25503385, -98.84242201, N'NUEVO', N'SISTEMA', N'2025-10-30T14:25:00', N'REPORTADA'),
+    (52, N'BACH-52', N'PASEOS DE CHALCO', 19.24078793, -98.89090947, N'FINALIZADO', N'SISTEMA', N'2025-11-05T22:07:00', N'REPORTADA'),
+    (53, N'BACH-53', N'PORTAL DE CHALCO', 19.24873901, -98.90374325, N'FINALIZADO', N'SISTEMA', N'2025-11-10T05:19:00', N'REPORTADA'),
+    (54, N'BACH-54', N'UNIÓN DE GUADALUPE', 19.28114199, -98.9082731, N'NUEVO', N'SISTEMA', N'2025-11-20T17:01:00', N'REPORTADA'),
+    (55, N'BACH-55', N'UNIÓN DE GUADALUPE', 19.28099264, -98.90788174, N'NUEVO', N'SISTEMA', N'2025-11-20T17:05:00', N'REPORTADA'),
+    (56, N'BACH-56', N'CULTURAS DE MÉXICO', 19.27145652, -98.90751432, N'NUEVO', N'SISTEMA', N'2025-11-24T20:12:00', N'REPORTADA'),
+    (57, N'BACH-57', N'BARRIO LA CONCHITA', NULL, NULL, N'FINALIZADO', N'SISTEMA', N'2025-12-08T19:36:00', N'SIN_COORDENADAS'),
+    (58, N'BACH-58', N'BARRIO LA CONCHITA', NULL, NULL, N'FINALIZADO', N'SISTEMA', N'2025-12-08T19:39:00', N'SIN_COORDENADAS'),
+    (59, N'BACH-59', N'BARRIO LA CONCHITA', 19.25813786, -98.89290186, N'FINALIZADO', N'SISTEMA', N'2025-12-15T13:24:00', N'REPORTADA'),
+    (60, N'BACH-60', N'SANTA CATARINA AYOTZINGO', 19.21129588, -98.92090037, N'NUEVO', N'SISTEMA', N'2026-01-15T11:50:00', N'REPORTADA'),
+    (61, N'BACH-61', N'EJIDAL', NULL, NULL, N'EN PROCESO', N'SISTEMA', N'2026-02-19T05:21:00', N'SIN_COORDENADAS'),
+    (62, N'BACH-62', N'CHALCO VILLAS DE SAN MARTIN', NULL, NULL, N'NUEVO', N'SISTEMA', N'2026-04-21T17:28:00', N'SIN_COORDENADAS'),
+    (63, N'BACH-63', N'UNION DE GUADALUPE', 19.28697717, -98.91345738, N'NUEVO', N'SISTEMA', N'2026-04-28T15:03:00', N'REPORTADA'),
+    (64, N'BACH-64', N'SAN PABLO ATLAZALPAN', 19.21995862, -98.90951503, N'NUEVO', N'SISTEMA', N'2026-04-30T23:03:00', N'REPORTADA'),
+    (65, N'BACH-65', N'SAN PABLO ATLAZALPAN', 19.21989706, -98.90943881, N'NUEVO', N'SISTEMA', N'2026-04-30T23:07:00', N'REPORTADA'),
+    (66, N'BACH-66', N'SAN ANTONIO', 19.2573606, -98.90124113, N'NUEVO', N'SISTEMA', N'2026-05-05T09:59:00', N'REPORTADA'),
+    (67, N'BACH-67', N'CHALCO CENTRO', 19.26013755, -98.8977341, N'NUEVO', N'SISTEMA', N'2026-05-09T07:17:00', N'REPORTADA'),
+    (68, N'BACH-68', N'SAN MIGUEL JACALONES II', 19.27119277, -98.90231625, N'NUEVO', N'SISTEMA', N'2026-05-12T08:31:00', N'REPORTADA'),
+    (69, N'BACH-69', N'LOS ALAMOS', 19.24748729, -98.8597578, N'NUEVO', N'SISTEMA', N'2026-05-16T23:46:00', N'REPORTADA'),
+    (70, N'BACH-70', N'SANTA CATARINA AYOTZINGO', 19.20605088, -98.92836802, N'NUEVO', N'SISTEMA', N'2026-05-26T15:47:00', N'REPORTADA'),
+    (71, N'BACH-71', N'CULTURAS DE MEXICO', 19.26492573, -98.90962259, N'NUEVO', N'SISTEMA', N'2026-05-26T17:02:00', N'REPORTADA'),
+    (72, N'BACH-72', N'CULTURAS DE MEXICO', 19.26725696, -98.90484507, N'NUEVO', N'SISTEMA', N'2026-05-26T17:05:00', N'REPORTADA'),
+    (73, N'BACH-73', N'CULTURAS DE MEXICO', 19.26747131, -98.90455159, N'NUEVO', N'SISTEMA', N'2026-05-26T17:09:00', N'REPORTADA'),
+    (74, N'BACH-74', N'SANTA CATARINA AYOTZINGO', 19.20483717, -98.92873062, N'NUEVO', N'SISTEMA', N'2026-05-30T13:02:00', N'REPORTADA'),
+    (75, N'BACH-75', N'SAN PABLO ATLAZALPAN', 19.21946052, -98.90792275, N'NUEVO', N'SISTEMA', N'2026-06-01T18:15:00', N'REPORTADA');
+
+-- Se adapta únicamente el estado administrativo al catálogo de CLC.
+-- EN PROCESO no demuestra que exista una reparación programada o ejecutada.
+DECLARE @Carga TABLE (
+    id_origen int PRIMARY KEY,
+    descripcion nvarchar(1000),
+    comunidad nvarchar(300),
+    latitud decimal(9,6) NULL,
+    longitud decimal(9,6) NULL,
+    fecha_recepcion datetime2(0),
+    estado_atencion nvarchar(25),
+    nota_tecnica nvarchar(500)
+);
+INSERT INTO @Carga
+SELECT id_origen,
+       N'Reporte municipal. Referencia de origen: ' + referencia_origen,
+       comunidad,
+       CASE WHEN ubicacion_estado=N'REPORTADA' THEN latitud END,
+       CASE WHEN ubicacion_estado=N'REPORTADA' THEN longitud END,
+       fecha_recepcion,
+       CASE estado_origen WHEN N'NUEVO' THEN N'RECIBIDO'
+            WHEN N'EN PROCESO' THEN N'EN_REVISION'
+            WHEN N'FINALIZADO' THEN N'FINALIZADO' END,
+       CONCAT(N'Corte 02/06/2026. Estado municipal: ',estado_origen,
+              N'. Origen: ',origen,N'. Ubicación: ',ubicacion_estado,
+              CASE WHEN ubicacion_estado=N'REVISAR_UBICACION' THEN
+                CONCAT(N' (coordenadas originales: ',latitud,N', ',longitud,N')') ELSE N'' END,
+              N'. Sin inspección técnica comprobada.')
+FROM @Reportes;
+
+SELECT estado_atencion, COUNT(*) AS cantidad FROM @Carga GROUP BY estado_atencion;
+SELECT ubicacion_estado, COUNT(*) AS cantidad FROM @Reportes GROUP BY ubicacion_estado;
+SELECT * FROM @Carga ORDER BY id_origen;
+
+IF @Aplicar = 0
+BEGIN
+    SELECT N'Vista previa: no se modificó ninguna tabla de la base.' AS resultado;
+    RETURN;
+END;
+
+BEGIN TRY
+    BEGIN TRANSACTION;
+    -- Se verifica el esquema y la identidad antes de insertar.
+    IF OBJECT_ID(N'dbo.reporte',N'U') IS NULL OR OBJECT_ID(N'dbo.fuente',N'U') IS NULL
+        THROW 51030, N'No se encontró el esquema operativo de CLC.', 1;
+    IF (SELECT COUNT(*) FROM sys.computed_columns WHERE object_id=OBJECT_ID(N'dbo.reporte')
+        AND name IN (N'folio',N'folio_clc') AND definition LIKE N'%CLC-%') <> 2
+        THROW 51031, N'Verifica que ambas columnas de folio utilicen CLC antes de cargar.', 1;
+    -- Se detiene una posible duplicación si existen importaciones municipales de otra procedencia.
+    IF EXISTS (SELECT 1 FROM dbo.reporte r WITH (TABLOCKX,HOLDLOCK)
+               JOIN dbo.fuente f ON f.id_fuente=r.id_fuente
+               WHERE f.tipo_fuente=N'MUNICIPAL' AND f.nombre<>@NombreFuente)
+        THROW 51032, N'Existen otras cargas municipales. Revisa coincidencias antes de continuar.', 1;
+    IF (SELECT COUNT(*) FROM dbo.fuente WITH (TABLOCKX,HOLDLOCK) WHERE nombre=@NombreFuente)>1
+        THROW 51033, N'La fuente municipal aparece duplicada. Revisa su registro.', 1;
+    SELECT @IdFuente=id_fuente FROM dbo.fuente WHERE nombre=@NombreFuente AND tipo_fuente=N'MUNICIPAL';
+    IF @IdFuente IS NULL
+    BEGIN
+        IF EXISTS(SELECT 1 FROM dbo.fuente WHERE nombre=@NombreFuente)
+            THROW 51034, N'El tipo de fuente existente no coincide.', 1;
+        INSERT INTO dbo.fuente(nombre,institucion,referencia,fecha_consulta,tipo_fuente)
+        VALUES(@NombreFuente,N'Gobierno de Chalco - Dirección de Obras Públicas',@Referencia,CONVERT(date,GETDATE()),N'MUNICIPAL');
+        SET @IdFuente=CONVERT(int,SCOPE_IDENTITY());
+    END;
+    -- La referencia externa identifica la fila de origen, no sustituye al folio CLC.
+    -- No se vuelve a insertar una fila si ya fue cargada por este procedimiento.
+    INSERT INTO dbo.reporte(id_fuente,id_bache,fecha_recepcion,canal,descripcion,
+        latitud_reportada,longitud_reportada,ubicacion_referencia,validacion,estado_atencion,nota_tecnica)
+    SELECT @IdFuente,NULL,c.fecha_recepcion,N'DATOS_PUBLICOS',c.descripcion,
+        c.latitud,c.longitud,c.comunidad,N'PENDIENTE',c.estado_atencion,c.nota_tecnica
+    FROM @Carga c
+    WHERE NOT EXISTS (SELECT 1 FROM dbo.reporte r WHERE r.id_fuente=@IdFuente AND r.descripcion=c.descripcion);
+    SET @Insertados=@@ROWCOUNT;
+    IF (SELECT COUNT(*) FROM dbo.reporte WHERE id_fuente=@IdFuente)<>75
+       OR EXISTS (SELECT 1 FROM @Carga c WHERE (SELECT COUNT(*) FROM dbo.reporte r
+          WHERE r.id_fuente=@IdFuente AND r.descripcion=c.descripcion)<>1)
+        THROW 51035, N'No coincide el total o hay duplicados. Se revierte la carga.', 1;
+    IF EXISTS(SELECT 1 FROM dbo.reporte WHERE id_fuente=@IdFuente AND (folio_clc IS NULL OR folio_clc NOT LIKE N'CLC-%' OR folio<>folio_clc))
+        THROW 51036, N'El formato de los folios no coincide. Se revierte la carga.', 1;
+    COMMIT TRANSACTION;
+    SELECT @Insertados AS reportes_insertados, 75 AS reportes_de_la_fuente;
+    SELECT estado_atencion, COUNT(*) AS cantidad FROM dbo.reporte WHERE id_fuente=@IdFuente GROUP BY estado_atencion;
+    SELECT folio_clc AS folio,fecha_recepcion,ubicacion_referencia,validacion,estado_atencion,descripcion
+    FROM dbo.reporte WHERE id_fuente=@IdFuente ORDER BY fecha_recepcion,id_reporte;
+END TRY
+BEGIN CATCH
+    IF @@TRANCOUNT>0 ROLLBACK TRANSACTION;
+    THROW;
+END CATCH;
+GO

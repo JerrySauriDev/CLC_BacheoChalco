@@ -1,6 +1,5 @@
-﻿/* V5.4 Fase 1. Crear exclusivamente el DW y vistas de extraccion.
-   Base operativa: BacheoChalco V2 + V3.1. No ejecutar scripts historicos.
-   No carga hechos: SSIS realizara la carga. Sin DROP, DELETE ni TRUNCATE. */
+﻿-- Crea el almacén de datos: dimensiones, hechos, vistas de extracción y bitácora.
+-- Requiere la base operativa. La carga de datos se realiza mediante SSIS.
 USE master;
 GO
 IF DB_ID(N'BacheoChalco') IS NULL
@@ -155,7 +154,7 @@ BEGIN TRY
  FROM BacheoChalco.dbo.bache b JOIN BacheoChalco.dbo.tramo t ON t.id_tramo=b.id_tramo JOIN BacheoChalco.dbo.vialidad v ON v.id_vialidad=t.id_vialidad
  UNION ALL SELECT 0,NULL,NULL,N''Sin confirmar'',N''Sin confirmar'',NULL,NULL,NULL');
  EXEC(N'CREATE OR ALTER VIEW dbo.src_DimReporte AS
- SELECT r.id_reporte AS ReporteKey,CAST(r.folio AS nvarchar(30)) AS Folio,r.canal AS Canal,r.estado_atencion AS EstadoAtencion,r.validacion AS Validacion,CAST(COALESCE(v.prioridad_semaforo,N''NO_PUBLICABLE'') AS nvarchar(20)) AS PrioridadPublica
+ SELECT r.id_reporte AS ReporteKey,CAST(r.folio_clc AS nvarchar(30)) AS Folio,r.canal AS Canal,r.estado_atencion AS EstadoAtencion,r.validacion AS Validacion,CAST(COALESCE(v.prioridad_semaforo,N''NO_PUBLICABLE'') AS nvarchar(20)) AS PrioridadPublica
  FROM BacheoChalco.dbo.reporte r LEFT JOIN BacheoChalco.dbo.v_seguimiento_ciudadano_v31 v ON v.folio=r.folio');
  EXEC(N'CREATE OR ALTER VIEW dbo.src_DimInspeccion AS
  SELECT id_observacion AS InspeccionKey,tipo_pavimento AS Pavimento,tipo_deterioro AS Deterioro,tipo_intervencion AS TratamientoPrevisto,severidad_tecnica AS Severidad,naturaleza AS Naturaleza,validacion AS Validacion FROM BacheoChalco.dbo.observacion
@@ -181,6 +180,27 @@ BEGIN TRY
  EXEC(N'CREATE OR ALTER VIEW dbo.src_FactCosto AS
  SELECT c.id_costo AS CostoKey,c.id_mantenimiento AS MantenimientoKey,c.id_fuente AS FuenteKey,CONVERT(int,CONVERT(char(8),CAST(m.fecha_programada AS date),112)) AS FechaProgramadaKey,CONVERT(int,CONVERT(char(8),CAST(m.fecha_ejecucion AS date),112)) AS FechaEjecucionKey,c.naturaleza AS NaturalezaCosto,c.monto_mxn AS MontoMXN,CASE WHEN c.naturaleza=N''ESTIMADO'' AND fc.tipo_fuente<>N''SIMULACION'' AND fm.tipo_fuente<>N''SIMULACION'' THEN c.monto_mxn END AS CostoEstimadoNoSimuladoMXN,CASE WHEN c.naturaleza=N''REAL'' AND fc.tipo_fuente<>N''SIMULACION'' AND fm.tipo_fuente<>N''SIMULACION'' THEN c.monto_mxn END AS CostoRealNoSimuladoMXN,1 AS CantidadCostos
  FROM BacheoChalco.dbo.mantenimiento_costo c JOIN BacheoChalco.dbo.mantenimiento m ON m.id_mantenimiento=c.id_mantenimiento JOIN BacheoChalco.dbo.fuente fc ON fc.id_fuente=c.id_fuente JOIN BacheoChalco.dbo.fuente fm ON fm.id_fuente=m.id_fuente');
+ -- Registro de ejecuciones de la integración de datos.
+ IF OBJECT_ID(N'dbo.BitacoraETL', N'U') IS NULL
+BEGIN
+
+    CREATE TABLE dbo.BitacoraETL
+    (
+        IdEjecucion BIGINT IDENTITY(1,1) PRIMARY KEY,
+        NombrePaquete NVARCHAR(100) NOT NULL,
+        FechaEjecucion DATETIME2(0) NOT NULL
+            DEFAULT SYSDATETIME(),
+        Estado NVARCHAR(20) NOT NULL,
+        CantidadReportes BIGINT NOT NULL,
+        CantidadInspecciones BIGINT NOT NULL,
+        CantidadCalculos BIGINT NOT NULL,
+        CantidadEvaluaciones BIGINT NOT NULL,
+        CantidadMantenimientos BIGINT NOT NULL,
+        CantidadCostos BIGINT NOT NULL,
+        Mensaje NVARCHAR(1000) NULL
+    );
+
+END;
  COMMIT TRANSACTION;
 END TRY
 BEGIN CATCH
